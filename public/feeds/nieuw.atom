@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-11-28T15:54:27.738Z</updated>
+    <updated>2026-11-29T15:57:15.276Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -42,18 +42,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De eekhoorn legt een ei]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000376353/de-eekhoorn-legt-een-ei-janneke-schotveld</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000376353/de-eekhoorn-legt-een-ei-janneke-schotveld"/>
-        <updated>2026-11-26T17:27:47.491Z</updated>
-        <summary type="html"><![CDATA[en andere fabels]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000376353?aid=kb-online-bibliotheek&sid=24&dts=1795714067116&sig=05e247e6c9813758f72f2e1f0a0cd90156520cba0deefb2d6ea0f7bf804f9839&width=320" alt="Omslag van 'De eekhoorn legt een ei'" title="Omslag van 'De eekhoorn legt een ei'">
-<p>Kunnen kraaien zingen? Mag je liegen om je liefje voor je te winnen? Vijftien dierenverhalen, deels gebaseerd op bekende fabels, worden op eigentijdse wijze en met veel grapjes verteld. Ze gaan over o.a. echte vrienden, anders zijn, vrijheid en roddels. Met kleurrijke illustraties. Voorlezen vanaf ca. 6 jaar.</p>]]></content>
-        <author>
-            <name>Janneke Schotveld</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Sint zit vast]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000375141/sint-zit-vast-janneke-schotveld</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000375141/sint-zit-vast-janneke-schotveld"/>
@@ -61,6 +49,18 @@
         <summary type="html"><![CDATA[Een avontuur van de dappere ridster]]></summary>
         <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000375141?aid=kb-online-bibliotheek&sid=24&dts=1795714066655&sig=f20676943eb5de27dbac103d5f5d892de6ace8e4ff652569452e9d4701e88931&width=320" alt="Omslag van 'Sint zit vast'" title="Omslag van 'Sint zit vast'">
 <p>De dappere ridster heeft haar schoen gezet en kan niet slapen. Ze rijdt op haar fiets door de stad en hoort iemand om hulp roepen. Sinterklaas zit vast in de schoorsteen! Voorlezen vanaf ca. 6 jaar, zelf lezen vanaf ca. 8 jaar.</p>]]></content>
+        <author>
+            <name>Janneke Schotveld</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De eekhoorn legt een ei]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000376353/de-eekhoorn-legt-een-ei-janneke-schotveld</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000376353/de-eekhoorn-legt-een-ei-janneke-schotveld"/>
+        <updated>2026-11-26T17:27:47.491Z</updated>
+        <summary type="html"><![CDATA[en andere fabels]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000376353?aid=kb-online-bibliotheek&sid=24&dts=1795714067116&sig=05e247e6c9813758f72f2e1f0a0cd90156520cba0deefb2d6ea0f7bf804f9839&width=320" alt="Omslag van 'De eekhoorn legt een ei'" title="Omslag van 'De eekhoorn legt een ei'">
+<p>Kunnen kraaien zingen? Mag je liegen om je liefje voor je te winnen? Vijftien dierenverhalen, deels gebaseerd op bekende fabels, worden op eigentijdse wijze en met veel grapjes verteld. Ze gaan over o.a. echte vrienden, anders zijn, vrijheid en roddels. Met kleurrijke illustraties. Voorlezen vanaf ca. 6 jaar.</p>]]></content>
         <author>
             <name>Janneke Schotveld</name>
         </author>
@@ -103,9 +103,9 @@
         <title type="html"><![CDATA[Het verdronken land]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789028269347/het-verdronken-land-detlev-van-heest</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789028269347/het-verdronken-land-detlev-van-heest"/>
-        <updated>2026-11-18T16:05:13.142Z</updated>
+        <updated>2026-11-29T15:57:14.746Z</updated>
         <summary type="html"><![CDATA[Terug naar Japan]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789028269347?aid=kb-online-bibliotheek&sid=24&dts=1795001720053&sig=dd104fcc7e19f55301065ff61b5e84f668da42d63d44a87e15950dcb73bfdece&width=320" alt="Omslag van 'Het verdronken land'" title="Omslag van 'Het verdronken land'">
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789028269347?aid=kb-online-bibliotheek&sid=24&dts=1795885968110&sig=b37c3ffeedc067c996b0971ad2bb52718ee57882468a6af5e06f12ab956f20fc&width=320" alt="Omslag van 'Het verdronken land'" title="Omslag van 'Het verdronken land'">
 <p>In Het verdronken land doet Detlev van Heest droogkomisch verslag van drie recente bezoeken aan Japan, het land waar hij twaalf jaar woonde. Het sluit naadloos aan op de alom geprezen roman De verzopen katten en de Hollander, waarin hij zijn buurtgenoten portretteerde. Het verdronken land begint met zijn melancholische notities uit 2009. Twee reizen in 2011, de ene kort na de tsunami van 11 maart, de andere een half jaar nadien, vormen het tweede en derde deel van dit drieluik. De schrijver bezoekt oude bekenden uit De verzopen katten en de Hollander, maar trekt ook door de rampgebieden. Het verdronken land biedt een even ontroerend als hilarisch inzicht in het moderne Japan en het zonderlinge gevoelsleven van Van Heest. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Detlev van Heest</name>
@@ -134,17 +134,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Waar jij bent, ben ik thuis]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412269/waar-jij-bent--ben-ik-thuis-angelique-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412269/waar-jij-bent--ben-ik-thuis-angelique-van-dongen"/>
-        <updated>2026-11-23T18:53:37.447Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412269?aid=kb-online-bibliotheek&sid=24&dts=1795460016808&sig=20c731806bce784c0ffcb50e6d3f4005c6497b15463cd21faf3d1edea59bf2dc&width=320" alt="Omslag van 'Waar jij bent, ben ik thuis'" title="Omslag van 'Waar jij bent, ben ik thuis'">
-<p>Mia gunt zich, na een roerige periode, een cruise op de Middellandse Zee. Daar ontmoet ze David, een hoteleigenaar op de Azoren. Er lijkt iets te ontstaan tussen hen, maar dit verwatert als ze weer terug in Nederland is. In haar werk als apothekersassistente wordt ze bedreigd. Er worden opiaten geëist. Dit heeft enorme impact op haar leven en voor de veiligheid trekt ze tijdelijk in bij Ben, vriend en apotheker. Na een onbezonnen nacht met hem, staat alles op losse schroeven. Vertwijfeld reist ze af naar de Azoren waar ze David weer ontmoet, terwijl haar bedreiger niet uit beeld is... Angelique van Dongen (Oosterhout-NB), schrijft sinds 2009 romans voor een breed publiek. Met haar romans 'Geraakt' en 'Rozenlaan 10' werd ze genomineerd voor de Valentijnprijs. Regelmatig schrijft ze mini-romans voor het weekblad Story. Haar romans kenmerken zich door eigentijdse, herkenbare onderwerpen. Naast auteur is ze werkzaam als ambulant begeleider in de psychiatrie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Angelique van Dongen</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Grondstein]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789090434155/grondstein-frank-peters</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789090434155/grondstein-frank-peters"/>
@@ -156,12 +145,23 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Waar jij bent, ben ik thuis]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412269/waar-jij-bent--ben-ik-thuis-angelique-van-dongen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412269/waar-jij-bent--ben-ik-thuis-angelique-van-dongen"/>
+        <updated>2026-11-23T18:53:37.447Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412269?aid=kb-online-bibliotheek&sid=24&dts=1795460016808&sig=20c731806bce784c0ffcb50e6d3f4005c6497b15463cd21faf3d1edea59bf2dc&width=320" alt="Omslag van 'Waar jij bent, ben ik thuis'" title="Omslag van 'Waar jij bent, ben ik thuis'">
+<p>Mia gunt zich, na een roerige periode, een cruise op de Middellandse Zee. Daar ontmoet ze David, een hoteleigenaar op de Azoren. Er lijkt iets te ontstaan tussen hen, maar dit verwatert als ze weer terug in Nederland is. In haar werk als apothekersassistente wordt ze bedreigd. Er worden opiaten geëist. Dit heeft enorme impact op haar leven en voor de veiligheid trekt ze tijdelijk in bij Ben, vriend en apotheker. Na een onbezonnen nacht met hem, staat alles op losse schroeven. Vertwijfeld reist ze af naar de Azoren waar ze David weer ontmoet, terwijl haar bedreiger niet uit beeld is... Angelique van Dongen (Oosterhout-NB), schrijft sinds 2009 romans voor een breed publiek. Met haar romans 'Geraakt' en 'Rozenlaan 10' werd ze genomineerd voor de Valentijnprijs. Regelmatig schrijft ze mini-romans voor het weekblad Story. Haar romans kenmerken zich door eigentijdse, herkenbare onderwerpen. Naast auteur is ze werkzaam als ambulant begeleider in de psychiatrie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Angelique van Dongen</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Non-dualiteit]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789077194119/non-dualiteit-douwe-tiemersma</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789077194119/non-dualiteit-douwe-tiemersma"/>
-        <updated>2026-11-18T16:05:07.035Z</updated>
+        <updated>2026-11-29T15:57:15.275Z</updated>
         <summary type="html"><![CDATA[de grondeloze openheid]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789077194119?aid=kb-online-bibliotheek&sid=24&dts=1794998789091&sig=c3baf284956d4d43b20d1a84e881ee137e9cb4b872abf03c6380f1405bddbccd&width=320" alt="Omslag van 'Non-dualiteit'" title="Omslag van 'Non-dualiteit'">
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789077194119?aid=kb-online-bibliotheek&sid=24&dts=1795890842694&sig=ed5f6071be9fb143508f3f46fd085de3da1d219bd11fd5abc5cf0660225b04e3&width=320" alt="Omslag van 'Non-dualiteit'" title="Omslag van 'Non-dualiteit'">
 <p>Serie lezingen over advaita-vedanta, een oude Indiase non-dualistische levensfilosofie.</p>]]></content>
         <author>
             <name>Douwe Tiemersma</name>
@@ -179,23 +179,23 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Het duizend eilanden experiment]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167664/het-duizend-eilanden-experiment-frank-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167664/het-duizend-eilanden-experiment-frank-van-dongen"/>
-        <updated>2026-11-20T15:51:26.142Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083167664?aid=kb-online-bibliotheek&sid=24&dts=1795189871223&sig=c01bb5b2a51937359670dd4091c1e631c6abea8f161c2d02954aa862a3e07f21&width=320" alt="Omslag van 'Het duizend eilanden experiment'" title="Omslag van 'Het duizend eilanden experiment'">
-<p>Halverwege de 21e eeuw probeert een man de bedreiging van een buitenaardse invasie af te wenden.</p>]]></content>
-        <author>
-            <name>Frank van Dongen</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[De Feind invasie]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167688/de-feind-invasie-frank-van-dongen</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167688/de-feind-invasie-frank-van-dongen"/>
         <updated>2026-11-20T15:51:27.166Z</updated>
         <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083167688?aid=kb-online-bibliotheek&sid=24&dts=1795189886228&sig=05d05b2db235b54e43660af9f6a4a97e1fa7f7fb34485c6e39337bd37fda6010&width=320" alt="Omslag van 'De Feind invasie'" title="Omslag van 'De Feind invasie'">
 <p>In de chaos van revoluties en burgeroorlogen, veroorzaakt door een onsterfelijkheidsprogramma, probeert een man zijn broer terug te vinden.</p>]]></content>
+        <author>
+            <name>Frank van Dongen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Het duizend eilanden experiment]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167664/het-duizend-eilanden-experiment-frank-van-dongen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167664/het-duizend-eilanden-experiment-frank-van-dongen"/>
+        <updated>2026-11-20T15:51:26.142Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083167664?aid=kb-online-bibliotheek&sid=24&dts=1795189871223&sig=c01bb5b2a51937359670dd4091c1e631c6abea8f161c2d02954aa862a3e07f21&width=320" alt="Omslag van 'Het duizend eilanden experiment'" title="Omslag van 'Het duizend eilanden experiment'">
+<p>Halverwege de 21e eeuw probeert een man de bedreiging van een buitenaardse invasie af te wenden.</p>]]></content>
         <author>
             <name>Frank van Dongen</name>
         </author>
@@ -212,14 +212,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gestrand op Helga's Doem]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499208/gestrand-op-helga-s-doem-jan-d--westerman</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499208/gestrand-op-helga-s-doem-jan-d--westerman"/>
-        <updated>2026-11-20T15:51:29.493Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083499208?aid=kb-online-bibliotheek&sid=24&dts=1795189888816&sig=fc0b6f1a48ac20db03dc5cccab7494695ffa5dfb029d32f7faf1e1ed096a3647&width=320" alt="Omslag van 'Gestrand op Helga's Doem'" title="Omslag van 'Gestrand op Helga's Doem'">
-<p>In 3715, na meer dan 1000 jaar oorlog is de aarde overgenomen door mutanten. Een luitenant is de enige overlevende op het sterrenschip Pinta, dat de mensheid naar een veiligere wereld moest brengen. Maar is hij wel echt alleen aan boord?</p>]]></content>
+        <title type="html"><![CDATA[Herhaling]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083438269/herhaling-angelieke-uittenbogaard-janssen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083438269/herhaling-angelieke-uittenbogaard-janssen"/>
+        <updated>2026-11-20T15:51:31.808Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083438269?aid=kb-online-bibliotheek&sid=24&dts=1795189891267&sig=faa6e689555d7ced190410ac275a5c46b5ca997bbbcbd58e9ecacc966c377196&width=320" alt="Omslag van 'Herhaling'" title="Omslag van 'Herhaling'">
+<p>In een nabije toekomst waarin de aarde onherstelbaar is vervuild door een nucleaire ramp belandt een man op mysterieuze wijze op een planeet die onlangs aan de hemel verscheen. Hij wil de planeet behoeden voor eenzelfde lot als dat van de aarde, maar welke offers is hij bereid daarvoor te brengen?</p>]]></content>
         <author>
-            <name>Jan D. Westerman</name>
+            <name>Angelieke Uittenbogaard-Janssen</name>
         </author>
     </entry>
     <entry>
@@ -234,14 +234,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Herhaling]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083438269/herhaling-angelieke-uittenbogaard-janssen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083438269/herhaling-angelieke-uittenbogaard-janssen"/>
-        <updated>2026-11-20T15:51:31.808Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083438269?aid=kb-online-bibliotheek&sid=24&dts=1795189891267&sig=faa6e689555d7ced190410ac275a5c46b5ca997bbbcbd58e9ecacc966c377196&width=320" alt="Omslag van 'Herhaling'" title="Omslag van 'Herhaling'">
-<p>In een nabije toekomst waarin de aarde onherstelbaar is vervuild door een nucleaire ramp belandt een man op mysterieuze wijze op een planeet die onlangs aan de hemel verscheen. Hij wil de planeet behoeden voor eenzelfde lot als dat van de aarde, maar welke offers is hij bereid daarvoor te brengen?</p>]]></content>
+        <title type="html"><![CDATA[Gestrand op Helga's Doem]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499208/gestrand-op-helga-s-doem-jan-d--westerman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499208/gestrand-op-helga-s-doem-jan-d--westerman"/>
+        <updated>2026-11-20T15:51:29.493Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083499208?aid=kb-online-bibliotheek&sid=24&dts=1795189888816&sig=fc0b6f1a48ac20db03dc5cccab7494695ffa5dfb029d32f7faf1e1ed096a3647&width=320" alt="Omslag van 'Gestrand op Helga's Doem'" title="Omslag van 'Gestrand op Helga's Doem'">
+<p>In 3715, na meer dan 1000 jaar oorlog is de aarde overgenomen door mutanten. Een luitenant is de enige overlevende op het sterrenschip Pinta, dat de mensheid naar een veiligere wereld moest brengen. Maar is hij wel echt alleen aan boord?</p>]]></content>
         <author>
-            <name>Angelieke Uittenbogaard-Janssen</name>
+            <name>Jan D. Westerman</name>
         </author>
     </entry>
     <entry>
@@ -256,17 +256,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Perfect Lie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083755106/the-perfect-lie-saskia-noort</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083755106/the-perfect-lie-saskia-noort"/>
-        <updated>2026-11-23T18:53:37.825Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083755106?aid=kb-online-bibliotheek&sid=24&dts=1795460017614&sig=e57a718d3b41286a3f10aabe9cfdc642885d494234528cb018a6182a31626d0e&width=320" alt="Omslag van 'The Perfect Lie'" title="Omslag van 'The Perfect Lie'">
-<p>Evert Struyck has it all: a beautiful wife, two children, a thriving business, and an enviable social circle. Then, on a freezing winter night, he drugs his family, drinks a bottle of vodka, and sets his house on fire. His wife and children escape by the skin of their teeth. Evert does not. The tragedy sends shockwaves through his group of friends. But when Babette and her children are taken in by her friend Karen, cracks begin to appear in the seemingly perfect friendships that bind their exclusive dinner club together. When other women in the group become involved in a series of mysterious accidents, it becomes increasingly clear that Evert’s death was no random act of desperation. More than one person stood to gain from his demise. SASKIA NOORT (1967) is a novelist and columnist whose books have sold over 3.5 million copies and been translated into fifteen languages. The Grown-Up was published in the US in 2025. Her work is frequently adapted for television, film and theatre, including the hit series The Couple Next Door starring Sam Heughan, based on New Neighbours. Her latest novel, Adem, is currently being adapted for film, while her bestselling novel The Dinner Club has become a Netflix series. The novel is the first part of a trilogy, followed by Debet and Offspring, neither of which has yet been translated into English. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Saskia Noort</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Cherished Babies]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493139855/cherished-babies-layla-heart</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493139855/cherished-babies-layla-heart"/>
@@ -278,6 +267,26 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The Perfect Lie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083755106/the-perfect-lie-saskia-noort</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083755106/the-perfect-lie-saskia-noort"/>
+        <updated>2026-11-23T18:53:37.825Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083755106?aid=kb-online-bibliotheek&sid=24&dts=1795460017614&sig=e57a718d3b41286a3f10aabe9cfdc642885d494234528cb018a6182a31626d0e&width=320" alt="Omslag van 'The Perfect Lie'" title="Omslag van 'The Perfect Lie'">
+<p>Evert Struyck has it all: a beautiful wife, two children, a thriving business, and an enviable social circle. Then, on a freezing winter night, he drugs his family, drinks a bottle of vodka, and sets his house on fire. His wife and children escape by the skin of their teeth. Evert does not. The tragedy sends shockwaves through his group of friends. But when Babette and her children are taken in by her friend Karen, cracks begin to appear in the seemingly perfect friendships that bind their exclusive dinner club together. When other women in the group become involved in a series of mysterious accidents, it becomes increasingly clear that Evert’s death was no random act of desperation. More than one person stood to gain from his demise. SASKIA NOORT (1967) is a novelist and columnist whose books have sold over 3.5 million copies and been translated into fifteen languages. The Grown-Up was published in the US in 2025. Her work is frequently adapted for television, film and theatre, including the hit series The Couple Next Door starring Sam Heughan, based on New Neighbours. Her latest novel, Adem, is currently being adapted for film, while her bestselling novel The Dinner Club has become a Netflix series. The novel is the first part of a trilogy, followed by Debet and Offspring, neither of which has yet been translated into English. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Saskia Noort</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Christmas Carol NL]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493390409/a-christmas-carol-nl--</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493390409/a-christmas-carol-nl--"/>
+        <updated>2026-11-23T18:53:39.054Z</updated>
+        <summary type="html"><![CDATA[Een Kerstlied]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493390409?aid=kb-online-bibliotheek&sid=24&dts=1795283950370&sig=c6ddef82fc4e8efbcfd105f6fabeff80a3e285df2bbe98fd59b4912cecaecbf7&width=320" alt="Omslag van 'A Christmas Carol NL'" title="Omslag van 'A Christmas Carol NL'">
+<p>A Christmas Carol is één van de meest geliefde Kerstverhalen van deze tijd. Voor het eerst gepubliceerd in 1843, weet het verhaal iedere Kerst weer zijn opwachting te maken, in welke vorm dan ook. Ebenezer Scrooge, een zeer onaangename vrek, wordt op Kerstavond bezocht door de geest van zijn overleden partner Jacob Marley. Marley deelt hem mee dat hij drie bezoekers kan verwachten: de geesten van Kerstmis in het Verleden, Heden en Toekomst. Zij laten Scrooge zijn leven overzien, waardoor hij niet langer zijn ogen kan sluiten voor de gevolgen van zijn kille en ongevoelige daden. Scrooge krijgt te zien hoe zijn geldzucht levens heeft verwoest en hoe zijn naam een vieze smaak achterlaat op ieders tong. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Athene en Sparta]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789401921459/athene-en-sparta-adrian-goldsworthy</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789401921459/athene-en-sparta-adrian-goldsworthy"/>
@@ -286,18 +295,6 @@
 <p>Verhandeling over de rivaliteit tussen de Griekse stadstaten Athene en Sparta, met aandacht voor de impact van hun verschillende culturen en idealen op de westerse geschiedenis. Met foto’s en kaarten.</p>]]></content>
         <author>
             <name>Adrian Goldsworthy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het Lemon Tree Hotel]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020561739/het-lemon-tree-hotel-rosanna-ley</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020561739/het-lemon-tree-hotel-rosanna-ley"/>
-        <updated>2026-11-23T18:53:40.780Z</updated>
-        <summary type="html"><![CDATA[Familie, liefde en geheimen onder de Italiaanse zon]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020561739?aid=kb-online-bibliotheek&sid=24&dts=1795450282203&sig=373fec69c65e0d9d8dbbfacc83703856f81702589c57aaa13d32d6d87341e871&width=320" alt="Omslag van 'Het Lemon Tree Hotel'" title="Omslag van 'Het Lemon Tree Hotel'">
-<p>Chiara runt samen met dochter Elena en kleindochter Isabella het chique Lemon Tree Hotel aan de Italiaanse Riviera en als er twee nieuwe hotelgasten arriveren blijken zij veel herinneringen naar boven te brengen</p>]]></content>
-        <author>
-            <name>Rosanna Ley</name>
         </author>
     </entry>
     <entry>
@@ -313,17 +310,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fall into temptation]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560305/fall-into-temptation-lucy-score</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560305/fall-into-temptation-lucy-score"/>
-        <updated>2026-11-23T18:53:42.044Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020560305?aid=kb-online-bibliotheek&sid=24&dts=1795395614873&sig=60d51a637782d6a8d2c1b88872513ee25ebecdef480c5635ee64106097042dd5&width=320" alt="Omslag van 'Fall into temptation'" title="Omslag van 'Fall into temptation'">
-<p>De burgemeester van Blue Moon heeft geen interesse meer in romantiek, totdat hij een nieuwe huurder krijgt. Zij is druk met haar twee kinderen, lastige ex en yogastudio en heeft ook geen behoefte aan een nieuwe liefde. Maar kan ze haar aantrekkelijke nieuwe huisbaas weerstaan?</p>]]></content>
-        <author>
-            <name>Lucy Score</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[De macht van protocollen]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025914813/de-macht-van-protocollen-ingrid-guardiola</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025914813/de-macht-van-protocollen-ingrid-guardiola"/>
@@ -336,14 +322,26 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gesponnen draden]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560893/gesponnen-draden-thea-zoeteman</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560893/gesponnen-draden-thea-zoeteman"/>
-        <updated>2026-11-23T18:53:43.577Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020560893?aid=kb-online-bibliotheek&sid=24&dts=1795374320466&sig=0bc637d4f392b8337018712b423028fe9a3057b7aececa20f62b2e7c6238ee87&width=320" alt="Omslag van 'Gesponnen draden'" title="Omslag van 'Gesponnen draden'">
-<p>Een vrouw woont alleen sinds haar man overleed en krijgt een puppy van haar kinderen. Tijdens wandelingen ontmoet ze andere hondeneigenaren, waaronder een zus en broer – wiens vrouw ziek is – en met wie ze een speciale band ontwikkelt.</p>]]></content>
+        <title type="html"><![CDATA[Het Lemon Tree Hotel]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020561739/het-lemon-tree-hotel-rosanna-ley</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020561739/het-lemon-tree-hotel-rosanna-ley"/>
+        <updated>2026-11-23T18:53:40.780Z</updated>
+        <summary type="html"><![CDATA[Familie, liefde en geheimen onder de Italiaanse zon]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020561739?aid=kb-online-bibliotheek&sid=24&dts=1795450282203&sig=373fec69c65e0d9d8dbbfacc83703856f81702589c57aaa13d32d6d87341e871&width=320" alt="Omslag van 'Het Lemon Tree Hotel'" title="Omslag van 'Het Lemon Tree Hotel'">
+<p>Chiara runt samen met dochter Elena en kleindochter Isabella het chique Lemon Tree Hotel aan de Italiaanse Riviera en als er twee nieuwe hotelgasten arriveren blijken zij veel herinneringen naar boven te brengen</p>]]></content>
         <author>
-            <name>Thea Zoeteman</name>
+            <name>Rosanna Ley</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fall into temptation]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560305/fall-into-temptation-lucy-score</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560305/fall-into-temptation-lucy-score"/>
+        <updated>2026-11-23T18:53:42.044Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020560305?aid=kb-online-bibliotheek&sid=24&dts=1795395614873&sig=60d51a637782d6a8d2c1b88872513ee25ebecdef480c5635ee64106097042dd5&width=320" alt="Omslag van 'Fall into temptation'" title="Omslag van 'Fall into temptation'">
+<p>De burgemeester van Blue Moon heeft geen interesse meer in romantiek, totdat hij een nieuwe huurder krijgt. Zij is druk met haar twee kinderen, lastige ex en yogastudio en heeft ook geen behoefte aan een nieuwe liefde. Maar kan ze haar aantrekkelijke nieuwe huisbaas weerstaan?</p>]]></content>
+        <author>
+            <name>Lucy Score</name>
         </author>
     </entry>
 </feed>
