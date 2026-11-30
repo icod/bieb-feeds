@@ -2,20 +2,316 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-11-29T15:57:15.276Z</updated>
+    <updated>2026-11-30T19:52:13.297Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
     <entry>
-        <title type="html"><![CDATA[De jongen die wilde mislukken]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021416755/de-jongen-die-wilde-mislukken-angela-wals</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021416755/de-jongen-die-wilde-mislukken-angela-wals"/>
-        <updated>2026-11-26T17:27:45.999Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021416755?aid=kb-online-bibliotheek&sid=24&dts=1795706068902&sig=7b8058b1667475118218e7fab262fdc4a23d3e2b19b55615b4ee9a23a3072528&width=320" alt="Omslag van 'De jongen die wilde mislukken'" title="Omslag van 'De jongen die wilde mislukken'">
-<p>Angela Wals (1986, ik-persoon), journaliste, vertelt hoe haar vriend met een Marokkaanse-Turkse jeugdbende gewapende overvallen pleegde. Zij onderzocht de gevolgen voor de daders, slachtoffers en getuigen. Vanaf ca. 15 jaar.</p>]]></content>
+        <title type="html"><![CDATA[Tramhalte Beethovenstraat]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402322132/tramhalte-beethovenstraat-grete-weil</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402322132/tramhalte-beethovenstraat-grete-weil"/>
+        <updated>2026-11-30T19:51:57.057Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402322132?aid=kb-online-bibliotheek&sid=24&dts=1796054799010&sig=e2d91e2d9d34d6fc8c164afd818e2b9aaefafd4d586028c14598c45bf1208b42&width=320" alt="Omslag van 'Tramhalte Beethovenstraat'" title="Omslag van 'Tramhalte Beethovenstraat'">
+<p>Een jonge Duitser die in 1942 als journalist naar Amsterdam komt, wordt diep getroffen door de jodendeportaties; zijn lot raakt zo nauw verweven met dat van een Joodse vrouw, dat ook voor hem na de oorlog geen nieuw bestaan mogelijk is.</p>]]></content>
         <author>
-            <name>Angela Wals</name>
+            <name>Grete Weil</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Thuis]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327175/thuis-ahmed-aboutaleb</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327175/thuis-ahmed-aboutaleb"/>
+        <updated>2026-11-30T19:51:57.651Z</updated>
+        <summary type="html"><![CDATA[Memoires]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402327175?aid=kb-online-bibliotheek&sid=24&dts=1796054344111&sig=fc3c0a1450c0ee916ea0a48289e6f1f152196a56bd1ef248351966e0ba73c34d&width=320" alt="Omslag van 'Thuis'" title="Omslag van 'Thuis'">
+<p>Autobiografie van de oud-burgemeester van Rotterdam (1961) waarin hij terugblikt op zijn leven en politieke carrière, van zijn jeugd in Marokko tot en met het burgemeesterschap van Rotterdam. Met foto’s.</p>]]></content>
+        <author>
+            <name>Ahmed Aboutaleb</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Het eetcafé op de hoek]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327410/het-eetcaf%C3%A9-op-de-hoek-aline-van-wijnen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327410/het-eetcaf%C3%A9-op-de-hoek-aline-van-wijnen"/>
+        <updated>2026-11-30T19:51:58.162Z</updated>
+        <summary type="html"><![CDATA[Kan de magie van kerst hen samenbrengen voor het jaar voorbij is?]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402327410?aid=kb-online-bibliotheek&sid=24&dts=1796056064412&sig=2d81cf407bcb80a452b1c40f9b1229bf1e03cf874e6d69649de57529520dd01a&width=320" alt="Omslag van 'Het eetcafé op de hoek'" title="Omslag van 'Het eetcafé op de hoek'">
+<p>Een assistente van een Amerikaanse bestsellerauteur biedt haar jeugdvriendin een tijdelijke woonplek aan en ontmoet de getalenteerde, maar getroebleerde chef van het eetcafé waar haar vriendin werkt. Hun toekomstverwachtingen botsen echter met geheimen die aan het licht komen.</p>]]></content>
+        <author>
+            <name>Aline van Wijnen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris en Kiki haten kerst]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326659/chris-en-kiki-haten-kerst-mireille-versteeg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326659/chris-en-kiki-haten-kerst-mireille-versteeg"/>
+        <updated>2026-11-30T19:51:58.691Z</updated>
+        <summary type="html"><![CDATA[Samenwerken is hun ergste nachtmerrie, maar één ding hebben ze gemeen: hun hekel aan kerst]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326659?aid=kb-online-bibliotheek&sid=24&dts=1796055153054&sig=b28edff0885cb2f839f70272e76fb6056bd667794470a15946484521cc1d22e6&width=320" alt="Omslag van 'Chris en Kiki haten kerst'" title="Omslag van 'Chris en Kiki haten kerst'">
+<p>Twee winkeleigenaren met een hekel aan kerst en aan elkaar moeten samenwerken om de jaarlijkse kerstmarkt tot een succes te maken.</p>]]></content>
+        <author>
+            <name>Mireille Versteeg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Verbinden of verbreken]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327595/verbinden-of-verbreken-wendy-brokers</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327595/verbinden-of-verbreken-wendy-brokers"/>
+        <updated>2026-11-30T19:51:59.173Z</updated>
+        <summary type="html"><![CDATA[Soms vind je liefde op een onverwachte plek]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402327595?aid=kb-online-bibliotheek&sid=24&dts=1796056721663&sig=e98ab17d9b60b3fa6989ff2503bb1d4b9e4c8b96c3cb48604a6b29f1bc1322cd&width=320" alt="Omslag van 'Verbinden of verbreken'" title="Omslag van 'Verbinden of verbreken'">
+<p>Na een heftige relatie zoekt een vrouw troost bij haar hond. Een noodsituatie verbindt haar met haar stijve buurman. Om hem te bedanken, biedt ze hem een make-over aan en helpt ze hem bij het vinden van een partner. Maar dan ontwikkelt ze zelf gevoelens voor deze nieuwe versie van de buurman...</p>]]></content>
+        <author>
+            <name>Wendy Brokers</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Het kleine kasteeltje]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326666/het-kleine-kasteeltje-jackie-van-laren</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326666/het-kleine-kasteeltje-jackie-van-laren"/>
+        <updated>2026-11-30T19:51:59.641Z</updated>
+        <summary type="html"><![CDATA[Als Bérénice bij kasteel Ravensteyn komt werken, weet ze niet dat die zomer haar leven volledig zal veranderen…]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326666?aid=kb-online-bibliotheek&sid=24&dts=1796056365993&sig=26469cb1b59809c3e1789a58f9782735d982d2b22ee1d2757bf2a28fe1bca8fa&width=320" alt="Omslag van 'Het kleine kasteeltje'" title="Omslag van 'Het kleine kasteeltje'">
+<p>Na een abrupte relatiebreuk trekt een vrouw in bij haar gescheiden tante Stan. In het dorp ontmoet ze een serieuze en teruggetrokken kasteelheer. Kan er liefde opbloeien tussen hen?</p>]]></content>
+        <author>
+            <name>Jackie van Laren</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sterk]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402324860/sterk-sander-aarts</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402324860/sterk-sander-aarts"/>
+        <updated>2026-11-30T19:52:00.228Z</updated>
+        <summary type="html"><![CDATA[Train je lichaam en geest als de Special Forces]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402324860?aid=kb-online-bibliotheek&sid=24&dts=1796057234259&sig=984c977cc1ef6e7acc87f617dc7d2e8c43361908ceadbdf43182f6eaa4102fef&width=320" alt="Omslag van 'Sterk'" title="Omslag van 'Sterk'">
+<p>Persoonlijk-getinte zelfhulpgids met een twaalf weken durend programma voor het trainen van lichaam en geest, gebaseerd op de ervaringen van de auteur bij de Special Forces.</p>]]></content>
+        <author>
+            <name>Sander Aarts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Operatie Hydra]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326147/operatie-hydra-sander-aarts</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326147/operatie-hydra-sander-aarts"/>
+        <updated>2026-11-30T19:52:00.740Z</updated>
+        <summary type="html"><![CDATA[Na een traumatische missie in Afghanistan is oud-Special Forces-teamleider Tom niet meer de oude. Is een undercovermissie de wake-up call die hij nodig heeft?]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326147?aid=kb-online-bibliotheek&sid=24&dts=1796058320171&sig=3be0e408addc57787d148f673d6c426ea5afe9e3760ca71920c44628d1c54223&width=320" alt="Omslag van 'Operatie Hydra'" title="Omslag van 'Operatie Hydra'">
+<p>Afghanistan, 2009. Een Special Forces militair loopt tijdens een missie met zijn team in een hinderlaag, waar hij een trauma aan overhoudt. Jaren later vraagt een oud-teamlid zijn hulp bij een vermissingszaak waarvoor hij undercover moet opereren.</p>]]></content>
+        <author>
+            <name>Sander Aarts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Onder duizend vlaggen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326598/onder-duizend-vlaggen-aukelien-weverling</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326598/onder-duizend-vlaggen-aukelien-weverling"/>
+        <updated>2026-11-30T19:52:01.462Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326598?aid=kb-online-bibliotheek&sid=24&dts=1796053848942&sig=b1e803b2bb9857239fda6d5713f13078e92e7ee1b7ce21c74f1d10fc04b6c680&width=320" alt="Omslag van 'Onder duizend vlaggen'" title="Omslag van 'Onder duizend vlaggen'">
+<p>Een jonge moeder worstelt om haar zoon veilig te houden in een wereld vol crises en conflicten. Hoe minder ze het overzicht lijkt te kunnen behouden over haar tijd, hoe radicaler haar overtuigingen worden.</p>]]></content>
+        <author>
+            <name>Aukelien Weverling</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geef ze gerust een krentenbol]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326604/geef-ze-gerust-een-krentenbol-aaf-brandt-corstius</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326604/geef-ze-gerust-een-krentenbol-aaf-brandt-corstius"/>
+        <updated>2026-11-30T19:52:02.039Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326604?aid=kb-online-bibliotheek&sid=24&dts=1796056982559&sig=941718e4366f7e1833c800651d563f16e92809ba74a38ac834a5cad51b12767c&width=320" alt="Omslag van 'Geef ze gerust een krentenbol'" title="Omslag van 'Geef ze gerust een krentenbol'">
+<p>Verzameling columns over kinderen, opvoeding en ouderschap.</p>]]></content>
+        <author>
+            <name>Aaf Brandt Corstius</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geen weg terug]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326383/geen-weg-terug-maartje-terpstra</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326383/geen-weg-terug-maartje-terpstra"/>
+        <updated>2026-11-30T19:52:02.728Z</updated>
+        <summary type="html"><![CDATA[Een pleidooi voor medemenselijkheid in het Nederlandse asielbeleid]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326383?aid=kb-online-bibliotheek&sid=24&dts=1796054158835&sig=d4094bcb926aa1799dbeb7203a0c2b4c53286bb0b1dd2c90029e5b52348b9592&width=320" alt="Omslag van 'Geen weg terug'" title="Omslag van 'Geen weg terug'">
+<p>Persoonlijk relaas van een advocate over een cliënt zonder verblijfsvergunning die in een langdurig juridisch proces verwikkeld raakt.</p>]]></content>
+        <author>
+            <name>Maartje Terpstra</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Brave men talk]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326987/brave-men-talk-anton-nootenboom</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326987/brave-men-talk-anton-nootenboom"/>
+        <updated>2026-11-30T19:52:03.232Z</updated>
+        <summary type="html"><![CDATA[Hoe een oorlogsveteraan een extreem wereldrecord liep dwars door Amerika om mentale gezondheid bespreekbaar te maken]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326987?aid=kb-online-bibliotheek&sid=24&dts=1796059144441&sig=b207338843ac53870a49f7b1ff0a2c760b20e1ebd2751b26ca0ad2961dca3f93&width=320" alt="Omslag van 'Brave men talk'" title="Omslag van 'Brave men talk'">
+<p>Persoonlijke reisbeschrijving met een psychologische inslag over een oud-militair die lopend op blote voeten door de Verenigde Staten reist en zo aandacht vraagt voor de mentale gezondheid van mannen. Met zwart-witkaart.</p>]]></content>
+        <author>
+            <name>Anton Nootenboom</name>
+        </author>
+        <author>
+            <name>Merel van der Wouden</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ik heb je]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326512/ik-heb-je-mireille-versteeg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326512/ik-heb-je-mireille-versteeg"/>
+        <updated>2026-11-30T19:52:03.740Z</updated>
+        <summary type="html"><![CDATA[Odette gelooft niet meer in de liefde. Dylan heeft drie dates om haar te overtuigen.]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326512?aid=kb-online-bibliotheek&sid=24&dts=1796054357283&sig=1b72332da20c3e50d41e644d945f3c2ebf3f45584433991dbcc73b666669ba70&width=320" alt="Omslag van 'Ik heb je'" title="Omslag van 'Ik heb je'">
+<p>Odette gelooft niet meer in de liefde. Na een rampzalige relatie houdt ze het liever luchtig: geen verplichtingen, geen drama, geen toekomstplannen. Maar flirten kan ze als de beste en ze weet hoe ze mannen het hoofd op hol brengt. Dan ontmoet ze Dylan. Dylan heeft zijn wilde jaren gehad. Nu is hij klaar voor iets echts en hij weet precies met wie. Odette. Hij doet haar een voorstel - drie dates, geen seks. Daarna mag zij kiezen: één nacht of voor altijd.  Odette gaat de uitdaging aan. Ze is ervan overtuigd dat haar hart niet op het spel staat, maar Dylan is niet van plan het haar makkelijk te maken. Let the games begin… </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Mireille Versteeg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[En toen brak de pleuris uit]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402323191/en-toen-brak-de-pleuris-uit-owen-lammertink</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402323191/en-toen-brak-de-pleuris-uit-owen-lammertink"/>
+        <updated>2026-11-30T19:52:04.221Z</updated>
+        <summary type="html"><![CDATA[Overleven in volle huizen, vochtige kelders en vuile straten in Amsterdam, 1850 tot 1930]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402323191?aid=kb-online-bibliotheek&sid=24&dts=1796055511845&sig=1dcd8afed001397a587ff5bb6661f38c3f6748acb95784ffedddde15bd9e50da&width=320" alt="Omslag van 'En toen brak de pleuris uit'" title="Omslag van 'En toen brak de pleuris uit'">
+<p>Onderzoekende uiteenzetting over de leefomstandigheden in Amsterdam van 1850 tot 1930, met focus op gezondheid, ziekte en sterfteoorzaken. Met foto’s en illustraties in kleur en zwart-wit.</p>]]></content>
+        <author>
+            <name>Owen Lammertink</name>
+        </author>
+        <author>
+            <name>Mayra Murkens</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De Tirana Express]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402318159/de-tirana-express-sake-slootweg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402318159/de-tirana-express-sake-slootweg"/>
+        <updated>2026-11-30T19:52:04.713Z</updated>
+        <summary type="html"><![CDATA[Een smakelijke en nostalgische treinreis dwars door Europa]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402318159?aid=kb-online-bibliotheek&sid=24&dts=1796056830540&sig=89275b94aaaf6552efade3ec29de4faf907d816acc37ea34b546806a17db05f7&width=320" alt="Omslag van 'De Tirana Express'" title="Omslag van 'De Tirana Express'">
+<p>Persoonlijk reisverhaal over een culinaire en nostalgische treinreis naar Albanië, waarbij de auteur langs historische hotels en eetzalen in het hart van Europa reist en bijzondere ontmoetingen heeft.</p>]]></content>
+        <author>
+            <name>Sake Slootweg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De plaats die je paradijs noemt]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402324372/de-plaats-die-je-paradijs-noemt-clarice-gargard</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402324372/de-plaats-die-je-paradijs-noemt-clarice-gargard"/>
+        <updated>2026-11-30T19:52:09.165Z</updated>
+        <summary type="html"><![CDATA[Over liefde, romantiek en vrijheid]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402324372?aid=kb-online-bibliotheek&sid=24&dts=1796068324818&sig=42ac10423955697b8d440fcb1ca613467fb1b3cb83c481fc68d00e699dbb7da4&width=320" alt="Omslag van 'De plaats die je paradijs noemt'" title="Omslag van 'De plaats die je paradijs noemt'">
+<p>Bundeling van tien eigentijdse romantische verhalen over liefde, romantiek en vrijheid, verteld vanuit LHBTQIA+-perspectief.</p>]]></content>
+        <author>
+            <name>Clarice Gargard</name>
+        </author>
+        <author>
+            <name>Harmen van Liemt</name>
+        </author>
+        <author>
+            <name>Zaïre Krieger</name>
+        </author>
+        <author>
+            <name>Valentijn Hoogenkamp</name>
+        </author>
+        <author>
+            <name>Raoul de Jong</name>
+        </author>
+        <author>
+            <name>Maurits de Bruijn</name>
+        </author>
+        <author>
+            <name>Romana Vrede</name>
+        </author>
+        <author>
+            <name>Haroon Ali</name>
+        </author>
+        <author>
+            <name>Pelumi Adejumo</name>
+        </author>
+        <author>
+            <name>Alejandra Ortiz</name>
+        </author>
+        <author>
+            <name>Simon(e) van Saarloos</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nachtvlinders]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326697/nachtvlinders-nathalie-pagie</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326697/nachtvlinders-nathalie-pagie"/>
+        <updated>2026-11-30T19:52:09.741Z</updated>
+        <summary type="html"><![CDATA[Kinderen verdwijnen in het holst van de nacht. Waar en wanneer ze weer opduiken weet niemand.]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326697?aid=kb-online-bibliotheek&sid=24&dts=1796054054773&sig=dea0878f8f36a9e1028de1867f070ceef493f8143de0e6cf151f412bd08f1d3d&width=320" alt="Omslag van 'Nachtvlinders'" title="Omslag van 'Nachtvlinders'">
+<p>Een journaliste met een alcoholverslaving moet zich laten opnemen in een verslavingskliniek, waar ze ontdekt dat er duistere zaken spelen in een nabijgelegen kindertehuis. Het mysterie leidt haar naar Zuid-Afrika, waar haar collega in levensgevaar verkeert.</p>]]></content>
+        <author>
+            <name>Nathalie Pagie</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Altijd zondag]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402325355/altijd-zondag-kees-versluis</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402325355/altijd-zondag-kees-versluis"/>
+        <updated>2026-11-30T19:52:10.389Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402325355?aid=kb-online-bibliotheek&sid=24&dts=1796055354783&sig=69bfddb9853277837a04fb42435e2091f449596cf8bb6f4800c7bcd1414f195e&width=320" alt="Omslag van 'Altijd zondag'" title="Omslag van 'Altijd zondag'">
+<p>Twee broers groeien op in een gereformeerd gezin in de jaren tachtig onder het strenge toezicht van hun moeder. De jongens worstelen met twijfels over het verstikkende, door hun moeder opgelegde, geloof van de Gereformeerde Bond.</p>]]></content>
+        <author>
+            <name>Kees Versluis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mannen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326871/mannen-annemarie-oster</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326871/mannen-annemarie-oster"/>
+        <updated>2026-11-30T19:52:11.079Z</updated>
+        <summary type="html"><![CDATA[Over charmeurs, egotrippers, kroegtijgers, hoogvliegers en gewoon leuke jongens]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326871?aid=kb-online-bibliotheek&sid=24&dts=1796054395091&sig=00d4bf295207ae33ee237c10e5a7f2d313fc68770d117010013c0276ce883c61&width=320" alt="Omslag van 'Mannen'" title="Omslag van 'Mannen'">
+<p>Memoires van de Nederlandse actrice, schrijfster en columnist (1942), over de verhouding tot diverse mannen, en haar zoektocht naar zelfstandigheid. Met zwart-witillustraties.</p>]]></content>
+        <author>
+            <name>Annemarie Oster</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hanna tells about slavery]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083575735/hanna-tells-about-slavery-rehana-lalmahomed</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083575735/hanna-tells-about-slavery-rehana-lalmahomed"/>
+        <updated>2026-11-30T19:52:11.709Z</updated>
+        <summary type="html"><![CDATA[Hanna tells about the British immigrants, the Guirmitiyas and other indentured labourers]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083575735?aid=kb-online-bibliotheek&sid=24&dts=1796067726861&sig=b3527ade9c8706c709b3450ba487a3e12d1dd2e019882beb9749eabff6629909&width=320" alt="Omslag van 'Hanna tells about slavery'" title="Omslag van 'Hanna tells about slavery'">
+<p>History is often told through the voices of the victors. This book gives voice to those who were silenced.</p><p>Journey into the forgotten history of Suriname, where Indigenous communities lived in peace until the arrival of European colonizers changed their world forever. Through powerful historical storytelling, this book explores the devastating impact of colonization, the violent displacement of Indigenous peoples, and the brutal rise of plantation slavery.</p><p>Discover how the transatlantic slave trade transformed Suriname into a colonial plantation economy, as countless men, women, and children were forcibly taken from Africa and subjected to unimaginable suffering. Learn how wealth flowed into the Netherlands through the labor of enslaved people, while the human cost remained hidden from much of Europe.</p><p>Covering the roles of colonial leaders, the Dutch West India Company, and the economic forces that fueled slavery, this book examines one of history's darkest chapters with honesty and compassion. It sheds light on the resilience of those who endured oppression and the lasting legacy that continues to shape societies today.</p><p>Perfect for readers interested in colonial history, the transatlantic slave trade, Indigenous history, Suriname, Dutch colonialism, and the untold stories behind the rise of European empires, this compelling work challenges readers to confront the past and better understand its impact on the present. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Rehana Lalmahomed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Herfst in het boshuis]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271309/herfst-in-het-boshuis-michon-voncken</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271309/herfst-in-het-boshuis-michon-voncken"/>
+        <updated>2026-11-30T19:52:12.259Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465271309?aid=kb-online-bibliotheek&sid=24&dts=1796055118211&sig=6af2168f7aaccadf1157aa91f7a19175b4c60acb9204735a3147d867999aa4ce&width=320" alt="Omslag van 'Herfst in het boshuis'" title="Omslag van 'Herfst in het boshuis'">
+<p>Julie is een succesvolle schrijfster, maar krijgt sinds de pijnlijke breuk met haar ex geen woord meer op papier. Met een naderende deadline en een hoofd vol ruis trekt ze zich terug in een afgelegen boshuisje. Daar ontdekt Julie een bundel oude brieven die haar niet meer loslaten. Vastbesloten het verleden te achterhalen komt ze uit bij Remi, de norse boswachter die liever met rust wordt gelaten. Toch blijven in het bos hun paden elkaar kruisen. Tussen de bomen, waar de dagen worden bepaald door het ritme van de natuur en de warmte van het boscafé, leert Julie weer naar zichzelf te luisteren. Maar net wanneer ze durft te geloven in een nieuw begin, dreigt haar oude leven haar opnieuw in te halen. Soms vind je jezelf op een plek waar je nooit van plan was te blijven. Maar durft Julie eindelijk te kiezen voor zichzelf - en de liefde die ze niet zag aankomen? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Michon Voncken</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De bucketlistblunders]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271248/de-bucketlistblunders-angelique-haak</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271248/de-bucketlistblunders-angelique-haak"/>
+        <updated>2026-11-30T19:52:12.809Z</updated>
+        <summary type="html"><![CDATA[De binge-editie]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465271248?aid=kb-online-bibliotheek&sid=24&dts=1796056302529&sig=cdfb07816d10883886c1acbd7aa18cac5c714bba90116b21f4b428cfa8ebbc94&width=320" alt="Omslag van 'De bucketlistblunders'" title="Omslag van 'De bucketlistblunders'">
+<p>De Verhalenfabriek Binge-Editie: de complete serie om in één ruk uit te lezen.  Saar wordt op oudejaarsavond onverwachts gedumpt door haar vriend Laurens. Net nu ze op het punt stonden samen te gaan wonen! En hoe durft hij haar saai en voorspelbaar te noemen? Alleen maar omdat zij liever naar haar ouders in Putten gaat met kerst, in plaats van kerstshoppen in New York? Omdat ze liever warme chocolademelk drinkt in de stroopwafelshop van haar beste vriendin, in plaats van een doppio in een hippe koffietent in Italië? Of is het omdat ze liever elke vrijdagavond in haar eenhoornonesie op de bank Netflix kijkt in plaats van in een glitterjurkje te gaan clubben? Saar is vastbesloten om haar ex te laten zien dat ze heus wel spannend en avontuurlijk kan zijn. Ze begint het nieuwe jaar met een bucketlist: elke maand een nieuwe, uitdagende activiteit. Laurens zal snel spijt krijgen en haar voor het eind van het jaar smeken om alsnog bij hem in te trekken. Want hoe moeilijk kan het nou zijn om een lijstje af te werken? De Bucketlistblunders is een hartverwarmende, grappige en romantische feelgoodserie van bestsellerauteur Angelique Haak over loslaten, jezelf opnieuw uitvinden en ontdekken dat de mooiste avonturen beginnen zodra je de controle durft los te laten. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Angelique Haak</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Een vleugje kerstmagie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465270944/een-vleugje-kerstmagie-nancy-brands</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465270944/een-vleugje-kerstmagie-nancy-brands"/>
+        <updated>2026-11-30T19:52:13.296Z</updated>
+        <summary type="html"><![CDATA[Soms is één blik genoeg]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465270944?aid=kb-online-bibliotheek&sid=24&dts=1796061628705&sig=cce0227357ec117c2813299678cfebc3ac6c83df2b0c21cde23bf31476c7ec1b&width=320" alt="Omslag van 'Een vleugje kerstmagie'" title="Omslag van 'Een vleugje kerstmagie'">
+<p>Op een ijskoude winterdag, terwijl Dublin schittert door duizenden kerstlichtjes, haast Amy zich over het drukke plein. Cadeautasjes in haar hand, hoofd vol lijstjes - tot ze plotseling stil blijft staan.  Midden tussen de kerstkraampjes straalt een bijzonder kunstwerk: een groot scherm dat live beelden toont van een andere stad. Nieuwsgierig kijkt ze op. En dan ziet ze hem. Aan de andere kant van de wereld ontmoet haar blik die van een onbekende jongeman. Een seconde lang is er alleen dat ene moment. Alsof de kerstdrukte vervaagt. Alsof ze elkaar al kennen. Maar dan flikkert het beeld weg. Wie is hij? En waarom voelt hun woordeloze ontmoeting als het begin van iets groters? Vastbesloten laat Amy het niet bij die ene blik. Want soms brengt kerst niet alleen lichtjes en sneeuw... maar ook een onverwachte kans op liefde. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Nancy Brands</name>
         </author>
     </entry>
     <entry>
@@ -31,24 +327,23 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[De jongen die wilde mislukken]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021416755/de-jongen-die-wilde-mislukken-angela-wals</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021416755/de-jongen-die-wilde-mislukken-angela-wals"/>
+        <updated>2026-11-26T17:27:45.999Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021416755?aid=kb-online-bibliotheek&sid=24&dts=1795706068902&sig=7b8058b1667475118218e7fab262fdc4a23d3e2b19b55615b4ee9a23a3072528&width=320" alt="Omslag van 'De jongen die wilde mislukken'" title="Omslag van 'De jongen die wilde mislukken'">
+<p>Angela Wals (1986, ik-persoon), journaliste, vertelt hoe haar vriend met een Marokkaanse-Turkse jeugdbende gewapende overvallen pleegde. Zij onderzocht de gevolgen voor de daders, slachtoffers en getuigen. Vanaf ca. 15 jaar.</p>]]></content>
+        <author>
+            <name>Angela Wals</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Avonturen van de dappere ridster]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000371945/avonturen-van-de-dappere-ridster-janneke-schotveld</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000371945/avonturen-van-de-dappere-ridster-janneke-schotveld"/>
         <updated>2026-11-26T17:27:46.536Z</updated>
         <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000371945?aid=kb-online-bibliotheek&sid=24&dts=1795708549515&sig=06c0461cf063e5ce64b4979ef758bac25237ff163eda07fb504b095561b83ba4&width=320" alt="Omslag van 'Avonturen van de dappere ridster'" title="Omslag van 'Avonturen van de dappere ridster'">
 <p>Stoere nieuwe verhalen van Janneke Schotveld!  Als baby was ze al anders. Ze keek zó helder en onverschrokken uit haar diepbruine ogen, dat sommige bezoekers terugdeinsden als ze zich over haar wieg bogen.Ze kwam al op voor de zwakkeren voor ze kon praten: ze was nog maar een dreumes toen ze haar buurjongetje resoluut op zijn kop sloeg, omdat hij voortdurend zijn zusje pestte. Zijwieltjes weigerde ze. Na vier keer vallen kon ze fietsen. Zwemles heeft ze nooit gehad. Ze redde al kevers uit het water voor ze kon zwemmen. Ja, het was al vroeg duidelijk. Ze werd dan ook geen juf, kapster, tandarts, politievrouw, imker, piloot of hondentrimster, nee, ze werd ridster. En niet zomaar ridster, maar de dapperste ridster van het land. Avonturen van de dappere ridster is een bundel vol spannende en grappige verhalen over een heldhaftig meisje dat ontsnapte leeuwen terugbrengt naar de dierentuin, tasjesdieven in de kraag vat, bakkers uit bomen haalt en loslopende standbeelden terug op hun sokkel zet. Met originele illustraties van Zilveren Penseel-winnares Milja Praagman. Om voor te lezen vanaf zes jaar en zelf te lezen vanaf acht jaar. </p><p>'De sprookjes van Schmidt zijn moeilijk te evenaren, maar Janneke Schotveld is erin geslaagd. Lekker geschreven, fijne woordgrapjes, vette knipogen; elk woord swingt. En het mooiste: geen getut, meteen een hele bundel.' de Volkskrant'In de moderne sprookjes over de dappere ridster doorbreekt Janneke Schotveld voortdurend rolpatronen. Ze deelt maatschappijkritische prikjes uit en ademt regelmatig de vrolijk anarchistische geest van Annie M.G. Schmidt.' NRC'Vermakelijke, goed geschreven avonturen.' Trouw </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Janneke Schotveld</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sint zit vast]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000375141/sint-zit-vast-janneke-schotveld</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000375141/sint-zit-vast-janneke-schotveld"/>
-        <updated>2026-11-26T17:27:46.952Z</updated>
-        <summary type="html"><![CDATA[Een avontuur van de dappere ridster]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000375141?aid=kb-online-bibliotheek&sid=24&dts=1795714066655&sig=f20676943eb5de27dbac103d5f5d892de6ace8e4ff652569452e9d4701e88931&width=320" alt="Omslag van 'Sint zit vast'" title="Omslag van 'Sint zit vast'">
-<p>De dappere ridster heeft haar schoen gezet en kan niet slapen. Ze rijdt op haar fiets door de stad en hoort iemand om hulp roepen. Sinterklaas zit vast in de schoorsteen! Voorlezen vanaf ca. 6 jaar, zelf lezen vanaf ca. 8 jaar.</p>]]></content>
         <author>
             <name>Janneke Schotveld</name>
         </author>
@@ -61,6 +356,18 @@
         <summary type="html"><![CDATA[en andere fabels]]></summary>
         <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000376353?aid=kb-online-bibliotheek&sid=24&dts=1795714067116&sig=05e247e6c9813758f72f2e1f0a0cd90156520cba0deefb2d6ea0f7bf804f9839&width=320" alt="Omslag van 'De eekhoorn legt een ei'" title="Omslag van 'De eekhoorn legt een ei'">
 <p>Kunnen kraaien zingen? Mag je liegen om je liefje voor je te winnen? Vijftien dierenverhalen, deels gebaseerd op bekende fabels, worden op eigentijdse wijze en met veel grapjes verteld. Ze gaan over o.a. echte vrienden, anders zijn, vrijheid en roddels. Met kleurrijke illustraties. Voorlezen vanaf ca. 6 jaar.</p>]]></content>
+        <author>
+            <name>Janneke Schotveld</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sint zit vast]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000375141/sint-zit-vast-janneke-schotveld</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000375141/sint-zit-vast-janneke-schotveld"/>
+        <updated>2026-11-26T17:27:46.952Z</updated>
+        <summary type="html"><![CDATA[Een avontuur van de dappere ridster]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000375141?aid=kb-online-bibliotheek&sid=24&dts=1795714066655&sig=f20676943eb5de27dbac103d5f5d892de6ace8e4ff652569452e9d4701e88931&width=320" alt="Omslag van 'Sint zit vast'" title="Omslag van 'Sint zit vast'">
+<p>De dappere ridster heeft haar schoen gezet en kan niet slapen. Ze rijdt op haar fiets door de stad en hoort iemand om hulp roepen. Sinterklaas zit vast in de schoorsteen! Voorlezen vanaf ca. 6 jaar, zelf lezen vanaf ca. 8 jaar.</p>]]></content>
         <author>
             <name>Janneke Schotveld</name>
         </author>
@@ -86,262 +393,6 @@
 <p>Amir is heel verdrietig, want zijn lieve hond Oela is dood. Op de plek waar Oela altijd sliep, heeft zijn moeder een oud tapijt neergelegd. Maar het is geen gewoon tapijt: het kan vliegen en zijn naam is Zoef! Samen gaan ze op reis om Oela terug te halen. Met zwart-witillustraties. Vanaf ca. 8 jaar.</p>]]></content>
         <author>
             <name>Janneke Schotveld</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vreemdeling op Terschelling]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171616/vreemdeling-op-terschelling-carmen-prins</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171616/vreemdeling-op-terschelling-carmen-prins"/>
-        <updated>2026-11-24T18:30:53.798Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465171616?aid=kb-online-bibliotheek&sid=24&dts=1795545053564&sig=2120b6512bafce4219123cacc8cf35ea1540b8201910c03597de1e6f48a91fcb&width=320" alt="Omslag van 'Vreemdeling op Terschelling'" title="Omslag van 'Vreemdeling op Terschelling'">
-<p>Tijdens de koudste winter in jaren raakt Carmen gefascineerd door haar nieuwe buurman: een mysterieuze schrijver die viool speelt en zijn huis zwaar beveiligt. Terwijl ze in contact komt met Oekraïense vluchtelingen die op Terschelling worden opgevangen, ontdekt ze dat haar zwijgzame buurman donkere geheimen heeft. Waarom rijdt hij in de nacht naar het strand? Wat doet hij in de ijskou in een bootje op zee? Er gebeuren vreemde dingen op het eiland en hoe dichter Carmen bij de waarheid komt, hoe gevaarlijker haar nieuwsgierigheid wordt. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Carmen Prins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het verdronken land]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789028269347/het-verdronken-land-detlev-van-heest</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789028269347/het-verdronken-land-detlev-van-heest"/>
-        <updated>2026-11-29T15:57:14.746Z</updated>
-        <summary type="html"><![CDATA[Terug naar Japan]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789028269347?aid=kb-online-bibliotheek&sid=24&dts=1795885968110&sig=b37c3ffeedc067c996b0971ad2bb52718ee57882468a6af5e06f12ab956f20fc&width=320" alt="Omslag van 'Het verdronken land'" title="Omslag van 'Het verdronken land'">
-<p>In Het verdronken land doet Detlev van Heest droogkomisch verslag van drie recente bezoeken aan Japan, het land waar hij twaalf jaar woonde. Het sluit naadloos aan op de alom geprezen roman De verzopen katten en de Hollander, waarin hij zijn buurtgenoten portretteerde. Het verdronken land begint met zijn melancholische notities uit 2009. Twee reizen in 2011, de ene kort na de tsunami van 11 maart, de andere een half jaar nadien, vormen het tweede en derde deel van dit drieluik. De schrijver bezoekt oude bekenden uit De verzopen katten en de Hollander, maar trekt ook door de rampgebieden. Het verdronken land biedt een even ontroerend als hilarisch inzicht in het moderne Japan en het zonderlinge gevoelsleven van Van Heest. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Detlev van Heest</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Licht en Ruimte]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493560215/licht-en-ruimte-nel-goudriaan</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493560215/licht-en-ruimte-nel-goudriaan"/>
-        <updated>2026-11-26T17:27:49.101Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493560215?aid=kb-online-bibliotheek&sid=24&dts=1795707811156&sig=c0039a1d8b3f785dc0994fc87790e276d2ad03b1dec76015893c348053fa0ec9&width=320" alt="Omslag van 'Licht en Ruimte'" title="Omslag van 'Licht en Ruimte'">
-<p>Wanneer Maaike van Dongen directeur wordt van basisschool Licht en Ruimte in Amsterdam-Zuid, treft ze een school aan waar alles lijkt te kloppen: hoge cijfers, tevreden ouders en blije kinderen. Achter die façade speelt zich iets heel anders af. Maaike stuit op een gesloten wereld waarin oude loyaliteiten, persoonlijke belangen en onderlinge machtsverhoudingen bepalen hoe de school werkelijk functioneert. De invloedrijke voorzitter van de ouderraad Liselotte Berenstein blijkt daarbij een geduchte tegenstander. Een verschil van inzicht groeit uit tot een strijd om invloed en zeggenschap. Grenzen vervagen, verhoudingen verharden en steeds meer mensen kiezen partij. Maaike houdt vast aan haar visie op goed onderwijs, maar ontdekt dat verandering niet zonder weerstand komt. Hoelang kun je trouw blijven aan je idealen wanneer de prijs steeds hoger wordt? Licht en Ruimte is een psychologische roman over macht en groepsdruk, over de grens tussen betrokkenheid en bemoeienis. En over wat er gebeurt wanneer niemand meer buiten het conflict kan blijven. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Nel Goudriaan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het verdwenen woud]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083319636/het-verdwenen-woud-matthew-x--dyer</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083319636/het-verdwenen-woud-matthew-x--dyer"/>
-        <updated>2026-11-24T18:30:53.992Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083319636?aid=kb-online-bibliotheek&sid=24&dts=1795545002048&sig=2fc5bfbc8899601ca751af1222e4a0f12603dbf235dad571936239225efca67d&width=320" alt="Omslag van 'Het verdwenen woud'" title="Omslag van 'Het verdwenen woud'">
-<p>'Het verdwenen woud' is een spannende young adult fantasy-roman van Nederlandse bodem, een episch avontuur in een fascinerende wereld. Op Nomos, een wereld vol zwevende eilanden, veroorzaakt de 15-jarige Sascha een serie steeds heftigere rampen. En dat doet hij met opzet. Zijn acties brengen de hele samenleving tot aan de rand van de afgrond. Een samenleving die nog kampt met de gevolgen van een mysterieuze explosie die eeuwen geleden de mensheid bijna wegvaagde. Maar niemand weet dat Sascha met zijn onbezonnen acties vecht tegen een groter gevaar dan Nomos ooit heeft gekend. Om zijn wereld te redden onderneemt de jongen een gevaarlijke reis en onthult een groot geheim. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Matthew X. Dyer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Grondstein]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789090434155/grondstein-frank-peters</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789090434155/grondstein-frank-peters"/>
-        <updated>2026-11-26T17:27:49.358Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789090434155?aid=kb-online-bibliotheek&sid=24&dts=1795705237983&sig=fb7a99d55a7e4b147544060924a98a0485b455aa4889c6002190f80c4f5c32f6&width=320" alt="Omslag van 'Grondstein'" title="Omslag van 'Grondstein'">
-<p>Sandra Molenaars en Rik Wolters raken verstrikt in een gesloten wereld van illegale kunsthandel: een netwerk van geheime transacties, afgeschermde belangen en oude loyaliteiten. Voor Rik krijgt die zoektocht een andere lading. De mentale nasleep van een verboden experiment ondermijnt zijn vertrouwen in zijn herinneringen en waarneming. Wat hij ziet lijkt betekenisvol, maar hij kan interpretatie, projectie en werkelijkheid steeds minder van elkaar onderscheiden. Terwijl Sandra voelt hoe Rik verder wegdrijft, wordt onduidelijk wat werkelijk op het spel staat: een schilderij, een verleden, of het vermogen om vast te houden aan wat echt is. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Frank Peters</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Waar jij bent, ben ik thuis]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412269/waar-jij-bent--ben-ik-thuis-angelique-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412269/waar-jij-bent--ben-ik-thuis-angelique-van-dongen"/>
-        <updated>2026-11-23T18:53:37.447Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412269?aid=kb-online-bibliotheek&sid=24&dts=1795460016808&sig=20c731806bce784c0ffcb50e6d3f4005c6497b15463cd21faf3d1edea59bf2dc&width=320" alt="Omslag van 'Waar jij bent, ben ik thuis'" title="Omslag van 'Waar jij bent, ben ik thuis'">
-<p>Mia gunt zich, na een roerige periode, een cruise op de Middellandse Zee. Daar ontmoet ze David, een hoteleigenaar op de Azoren. Er lijkt iets te ontstaan tussen hen, maar dit verwatert als ze weer terug in Nederland is. In haar werk als apothekersassistente wordt ze bedreigd. Er worden opiaten geëist. Dit heeft enorme impact op haar leven en voor de veiligheid trekt ze tijdelijk in bij Ben, vriend en apotheker. Na een onbezonnen nacht met hem, staat alles op losse schroeven. Vertwijfeld reist ze af naar de Azoren waar ze David weer ontmoet, terwijl haar bedreiger niet uit beeld is... Angelique van Dongen (Oosterhout-NB), schrijft sinds 2009 romans voor een breed publiek. Met haar romans 'Geraakt' en 'Rozenlaan 10' werd ze genomineerd voor de Valentijnprijs. Regelmatig schrijft ze mini-romans voor het weekblad Story. Haar romans kenmerken zich door eigentijdse, herkenbare onderwerpen. Naast auteur is ze werkzaam als ambulant begeleider in de psychiatrie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Angelique van Dongen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Non-dualiteit]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789077194119/non-dualiteit-douwe-tiemersma</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789077194119/non-dualiteit-douwe-tiemersma"/>
-        <updated>2026-11-29T15:57:15.275Z</updated>
-        <summary type="html"><![CDATA[de grondeloze openheid]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789077194119?aid=kb-online-bibliotheek&sid=24&dts=1795890842694&sig=ed5f6071be9fb143508f3f46fd085de3da1d219bd11fd5abc5cf0660225b04e3&width=320" alt="Omslag van 'Non-dualiteit'" title="Omslag van 'Non-dualiteit'">
-<p>Serie lezingen over advaita-vedanta, een oude Indiase non-dualistische levensfilosofie.</p>]]></content>
-        <author>
-            <name>Douwe Tiemersma</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De machineplaag]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167671/de-machineplaag-frank-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167671/de-machineplaag-frank-van-dongen"/>
-        <updated>2026-11-20T15:51:27.777Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083167671?aid=kb-online-bibliotheek&sid=24&dts=1795189887240&sig=b66d531719959354136b236e404dbf4d3e2b1cbc0c3fba220a584113b7c4d3d8&width=320" alt="Omslag van 'De machineplaag'" title="Omslag van 'De machineplaag'">
-<p>Een genetisch gemanipuleerde man probeert met hulp van zijn broer en AI de mensheid van de ondergang te redden.</p>]]></content>
-        <author>
-            <name>Frank van Dongen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De Feind invasie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167688/de-feind-invasie-frank-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167688/de-feind-invasie-frank-van-dongen"/>
-        <updated>2026-11-20T15:51:27.166Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083167688?aid=kb-online-bibliotheek&sid=24&dts=1795189886228&sig=05d05b2db235b54e43660af9f6a4a97e1fa7f7fb34485c6e39337bd37fda6010&width=320" alt="Omslag van 'De Feind invasie'" title="Omslag van 'De Feind invasie'">
-<p>In de chaos van revoluties en burgeroorlogen, veroorzaakt door een onsterfelijkheidsprogramma, probeert een man zijn broer terug te vinden.</p>]]></content>
-        <author>
-            <name>Frank van Dongen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het duizend eilanden experiment]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167664/het-duizend-eilanden-experiment-frank-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083167664/het-duizend-eilanden-experiment-frank-van-dongen"/>
-        <updated>2026-11-20T15:51:26.142Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083167664?aid=kb-online-bibliotheek&sid=24&dts=1795189871223&sig=c01bb5b2a51937359670dd4091c1e631c6abea8f161c2d02954aa862a3e07f21&width=320" alt="Omslag van 'Het duizend eilanden experiment'" title="Omslag van 'Het duizend eilanden experiment'">
-<p>Halverwege de 21e eeuw probeert een man de bedreiging van een buitenaardse invasie af te wenden.</p>]]></content>
-        <author>
-            <name>Frank van Dongen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sporen voorbij de eindtijd]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083354088/sporen-voorbij-de-eindtijd-frank-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083354088/sporen-voorbij-de-eindtijd-frank-van-dongen"/>
-        <updated>2026-11-20T15:51:28.676Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083354088?aid=kb-online-bibliotheek&sid=24&dts=1795189887887&sig=ca65012d909e19d19af03ac5b3c215c7ff82f99cae2bcdb69ff2bffc43a1fdec&width=320" alt="Omslag van 'Sporen voorbij de eindtijd'" title="Omslag van 'Sporen voorbij de eindtijd'">
-<p>Als Jack Redmond van zijn tweelingbroer de taak om krijgt ervoor te zorgen dat hun stam van IGD-klonen de Eindtijd overleeft, probeert hij de technologisch geavanceerde Alfabeschaving te bereiken. Maar wat zijn hun plannen?</p>]]></content>
-        <author>
-            <name>Frank van Dongen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Herhaling]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083438269/herhaling-angelieke-uittenbogaard-janssen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083438269/herhaling-angelieke-uittenbogaard-janssen"/>
-        <updated>2026-11-20T15:51:31.808Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083438269?aid=kb-online-bibliotheek&sid=24&dts=1795189891267&sig=faa6e689555d7ced190410ac275a5c46b5ca997bbbcbd58e9ecacc966c377196&width=320" alt="Omslag van 'Herhaling'" title="Omslag van 'Herhaling'">
-<p>In een nabije toekomst waarin de aarde onherstelbaar is vervuild door een nucleaire ramp belandt een man op mysterieuze wijze op een planeet die onlangs aan de hemel verscheen. Hij wil de planeet behoeden voor eenzelfde lot als dat van de aarde, maar welke offers is hij bereid daarvoor te brengen?</p>]]></content>
-        <author>
-            <name>Angelieke Uittenbogaard-Janssen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De val van de muta]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499215/de-val-van-de-muta-jan-d--westerman</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499215/de-val-van-de-muta-jan-d--westerman"/>
-        <updated>2026-11-20T15:51:31.191Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083499215?aid=kb-online-bibliotheek&sid=24&dts=1795189890184&sig=ad9b6d518739ce656b6f1adaba2e35db7c5d4d871069c6e2fc92536aaddfa2b1&width=320" alt="Omslag van 'De val van de muta'" title="Omslag van 'De val van de muta'">
-<p>Op een ex-gevangenisplaneet met ernstig verouderde technologie probeert een luitenant een ontsnapte muta op te sporen en onschadelijk te maken. Maar zij heeft haar eigen plannen. En wat zijn de intenties van de schuwe inheemse bewoners van deze planeet?</p>]]></content>
-        <author>
-            <name>Jan D. Westerman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gestrand op Helga's Doem]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499208/gestrand-op-helga-s-doem-jan-d--westerman</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499208/gestrand-op-helga-s-doem-jan-d--westerman"/>
-        <updated>2026-11-20T15:51:29.493Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083499208?aid=kb-online-bibliotheek&sid=24&dts=1795189888816&sig=fc0b6f1a48ac20db03dc5cccab7494695ffa5dfb029d32f7faf1e1ed096a3647&width=320" alt="Omslag van 'Gestrand op Helga's Doem'" title="Omslag van 'Gestrand op Helga's Doem'">
-<p>In 3715, na meer dan 1000 jaar oorlog is de aarde overgenomen door mutanten. Een luitenant is de enige overlevende op het sterrenschip Pinta, dat de mensheid naar een veiligere wereld moest brengen. Maar is hij wel echt alleen aan boord?</p>]]></content>
-        <author>
-            <name>Jan D. Westerman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het bouwplan]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499260/het-bouwplan-frank-van-dongen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083499260/het-bouwplan-frank-van-dongen"/>
-        <updated>2026-11-20T15:51:32.560Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083499260?aid=kb-online-bibliotheek&sid=24&dts=1795189891895&sig=4bb2e4d4069d819cd632d3eec564261c87ff86aef9047a718090a93594bdb054&width=320" alt="Omslag van 'Het bouwplan'" title="Omslag van 'Het bouwplan'">
-<p>Een onsterfelijke Reiziger krijgt tijdens zijn reis door de intercontinentale tunnels van het Bouwplan flashbacks die hem eraan herinneren dat er een onbekende vijand onderweg is naar deze vreemde, gefragmenteerde wereld.</p>]]></content>
-        <author>
-            <name>Frank van Dongen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cherished Babies]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493139855/cherished-babies-layla-heart</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493139855/cherished-babies-layla-heart"/>
-        <updated>2026-11-23T18:53:38.443Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493139855?aid=kb-online-bibliotheek&sid=24&dts=1795291239268&sig=fe1b9b0ce56f81777e7f563d95fb8e248f5d17479b8e4ba421d0dc007987538f&width=320" alt="Omslag van 'Cherished Babies'" title="Omslag van 'Cherished Babies'">
-<p>Nearly nine turbulent months have passed since Vera and Caleb were kidnapped by Mathew and the three started a pack, and now it's about to grow again, just in a different way...</p><p>Vera's pack has finally settled into their roles, into their work and projects, but with the birth of their babies on the horizon, they need to make sure that everything is taken care of so that they can enjoy some time off and won't have to worry about going back to work right after. That's the plan anyway... Of course, not everyone agrees with that plan, especially not people from their past.  The pack now has to juggle the final weeks of pregnancy, getting the house ready for the little ones and also a looming threat from outside forces, eager to take the pack down at their most vulnerable...</p><p>This is the eleventh out of twelve novellas following Vera and her mates in the Her Vicious Pack serial, a dark contemporary reverse harem/Why Choose romance set in a sweet Omegaverse world about a criminal found family empire with dreams of 'expanding the family'. This novella may include any of these elements: steamy scenes, 'I need tissues NOW' moments, cries of 'why, oh, why' and cliffhangers that make you bite your nails (and curse the author). This serial has MF, MM, FF and group scenes. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Layla Heart</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Perfect Lie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083755106/the-perfect-lie-saskia-noort</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083755106/the-perfect-lie-saskia-noort"/>
-        <updated>2026-11-23T18:53:37.825Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083755106?aid=kb-online-bibliotheek&sid=24&dts=1795460017614&sig=e57a718d3b41286a3f10aabe9cfdc642885d494234528cb018a6182a31626d0e&width=320" alt="Omslag van 'The Perfect Lie'" title="Omslag van 'The Perfect Lie'">
-<p>Evert Struyck has it all: a beautiful wife, two children, a thriving business, and an enviable social circle. Then, on a freezing winter night, he drugs his family, drinks a bottle of vodka, and sets his house on fire. His wife and children escape by the skin of their teeth. Evert does not. The tragedy sends shockwaves through his group of friends. But when Babette and her children are taken in by her friend Karen, cracks begin to appear in the seemingly perfect friendships that bind their exclusive dinner club together. When other women in the group become involved in a series of mysterious accidents, it becomes increasingly clear that Evert’s death was no random act of desperation. More than one person stood to gain from his demise. SASKIA NOORT (1967) is a novelist and columnist whose books have sold over 3.5 million copies and been translated into fifteen languages. The Grown-Up was published in the US in 2025. Her work is frequently adapted for television, film and theatre, including the hit series The Couple Next Door starring Sam Heughan, based on New Neighbours. Her latest novel, Adem, is currently being adapted for film, while her bestselling novel The Dinner Club has become a Netflix series. The novel is the first part of a trilogy, followed by Debet and Offspring, neither of which has yet been translated into English. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Saskia Noort</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Christmas Carol NL]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493390409/a-christmas-carol-nl--</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493390409/a-christmas-carol-nl--"/>
-        <updated>2026-11-23T18:53:39.054Z</updated>
-        <summary type="html"><![CDATA[Een Kerstlied]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493390409?aid=kb-online-bibliotheek&sid=24&dts=1795283950370&sig=c6ddef82fc4e8efbcfd105f6fabeff80a3e285df2bbe98fd59b4912cecaecbf7&width=320" alt="Omslag van 'A Christmas Carol NL'" title="Omslag van 'A Christmas Carol NL'">
-<p>A Christmas Carol is één van de meest geliefde Kerstverhalen van deze tijd. Voor het eerst gepubliceerd in 1843, weet het verhaal iedere Kerst weer zijn opwachting te maken, in welke vorm dan ook. Ebenezer Scrooge, een zeer onaangename vrek, wordt op Kerstavond bezocht door de geest van zijn overleden partner Jacob Marley. Marley deelt hem mee dat hij drie bezoekers kan verwachten: de geesten van Kerstmis in het Verleden, Heden en Toekomst. Zij laten Scrooge zijn leven overzien, waardoor hij niet langer zijn ogen kan sluiten voor de gevolgen van zijn kille en ongevoelige daden. Scrooge krijgt te zien hoe zijn geldzucht levens heeft verwoest en hoe zijn naam een vieze smaak achterlaat op ieders tong. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Athene en Sparta]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789401921459/athene-en-sparta-adrian-goldsworthy</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789401921459/athene-en-sparta-adrian-goldsworthy"/>
-        <updated>2026-11-23T18:53:40.208Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789401921459?aid=kb-online-bibliotheek&sid=24&dts=1795457331278&sig=aacb5434f9777b68262e24093ed576aac750cba60acd7a6179ff05a961a10b97&width=320" alt="Omslag van 'Athene en Sparta'" title="Omslag van 'Athene en Sparta'">
-<p>Verhandeling over de rivaliteit tussen de Griekse stadstaten Athene en Sparta, met aandacht voor de impact van hun verschillende culturen en idealen op de westerse geschiedenis. Met foto’s en kaarten.</p>]]></content>
-        <author>
-            <name>Adrian Goldsworthy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bevrijd je verdriet]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789043545419/bevrijd-je-verdriet-henri-nouwen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789043545419/bevrijd-je-verdriet-henri-nouwen"/>
-        <updated>2026-11-23T18:53:41.367Z</updated>
-        <summary type="html"><![CDATA[Troost voor tijden van pijn en rouw]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789043545419?aid=kb-online-bibliotheek&sid=24&dts=1795439138594&sig=b91f3a90fde10cab2686f8e3e3f0f2070d5a7084079dc9574914375c246c8a99&width=320" alt="Omslag van 'Bevrijd je verdriet'" title="Omslag van 'Bevrijd je verdriet'">
-<p>Vanuit een christelijke invalshoek worden adviezen gegeven voor de omgang met leed.</p>]]></content>
-        <author>
-            <name>Henri Nouwen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De macht van protocollen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025914813/de-macht-van-protocollen-ingrid-guardiola</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025914813/de-macht-van-protocollen-ingrid-guardiola"/>
-        <updated>2026-11-23T18:53:42.847Z</updated>
-        <summary type="html"><![CDATA[Over het digitale kapitalisme]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025914813?aid=kb-online-bibliotheek&sid=24&dts=1795460022188&sig=871d6860ac940f5dd643f3ed6ccfe39b1e78c9a43ba3df4a89f6b9f0022373c6&width=320" alt="Omslag van 'De macht van protocollen'" title="Omslag van 'De macht van protocollen'">
-<p>Filosofische analyse van de wijze waarop het digitale kapitalisme het menselijk denken, voelen en waarnemen stuurt. Met aandacht voor zowel de publieke als persoonlijke gevolgen van een leven in het digitale tijdperk.</p>]]></content>
-        <author>
-            <name>Ingrid Guardiola</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het Lemon Tree Hotel]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020561739/het-lemon-tree-hotel-rosanna-ley</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020561739/het-lemon-tree-hotel-rosanna-ley"/>
-        <updated>2026-11-23T18:53:40.780Z</updated>
-        <summary type="html"><![CDATA[Familie, liefde en geheimen onder de Italiaanse zon]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020561739?aid=kb-online-bibliotheek&sid=24&dts=1795450282203&sig=373fec69c65e0d9d8dbbfacc83703856f81702589c57aaa13d32d6d87341e871&width=320" alt="Omslag van 'Het Lemon Tree Hotel'" title="Omslag van 'Het Lemon Tree Hotel'">
-<p>Chiara runt samen met dochter Elena en kleindochter Isabella het chique Lemon Tree Hotel aan de Italiaanse Riviera en als er twee nieuwe hotelgasten arriveren blijken zij veel herinneringen naar boven te brengen</p>]]></content>
-        <author>
-            <name>Rosanna Ley</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fall into temptation]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560305/fall-into-temptation-lucy-score</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020560305/fall-into-temptation-lucy-score"/>
-        <updated>2026-11-23T18:53:42.044Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020560305?aid=kb-online-bibliotheek&sid=24&dts=1795395614873&sig=60d51a637782d6a8d2c1b88872513ee25ebecdef480c5635ee64106097042dd5&width=320" alt="Omslag van 'Fall into temptation'" title="Omslag van 'Fall into temptation'">
-<p>De burgemeester van Blue Moon heeft geen interesse meer in romantiek, totdat hij een nieuwe huurder krijgt. Zij is druk met haar twee kinderen, lastige ex en yogastudio en heeft ook geen behoefte aan een nieuwe liefde. Maar kan ze haar aantrekkelijke nieuwe huisbaas weerstaan?</p>]]></content>
-        <author>
-            <name>Lucy Score</name>
         </author>
     </entry>
 </feed>
