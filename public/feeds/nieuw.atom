@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-11-30T19:52:13.297Z</updated>
+    <updated>2026-12-02T03:49:55.654Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -43,18 +43,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Chris en Kiki haten kerst]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326659/chris-en-kiki-haten-kerst-mireille-versteeg</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326659/chris-en-kiki-haten-kerst-mireille-versteeg"/>
-        <updated>2026-11-30T19:51:58.691Z</updated>
-        <summary type="html"><![CDATA[Samenwerken is hun ergste nachtmerrie, maar één ding hebben ze gemeen: hun hekel aan kerst]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326659?aid=kb-online-bibliotheek&sid=24&dts=1796055153054&sig=b28edff0885cb2f839f70272e76fb6056bd667794470a15946484521cc1d22e6&width=320" alt="Omslag van 'Chris en Kiki haten kerst'" title="Omslag van 'Chris en Kiki haten kerst'">
-<p>Twee winkeleigenaren met een hekel aan kerst en aan elkaar moeten samenwerken om de jaarlijkse kerstmarkt tot een succes te maken.</p>]]></content>
-        <author>
-            <name>Mireille Versteeg</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Verbinden of verbreken]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327595/verbinden-of-verbreken-wendy-brokers</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402327595/verbinden-of-verbreken-wendy-brokers"/>
@@ -64,6 +52,18 @@
 <p>Na een heftige relatie zoekt een vrouw troost bij haar hond. Een noodsituatie verbindt haar met haar stijve buurman. Om hem te bedanken, biedt ze hem een make-over aan en helpt ze hem bij het vinden van een partner. Maar dan ontwikkelt ze zelf gevoelens voor deze nieuwe versie van de buurman...</p>]]></content>
         <author>
             <name>Wendy Brokers</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris en Kiki haten kerst]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326659/chris-en-kiki-haten-kerst-mireille-versteeg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326659/chris-en-kiki-haten-kerst-mireille-versteeg"/>
+        <updated>2026-11-30T19:51:58.691Z</updated>
+        <summary type="html"><![CDATA[Samenwerken is hun ergste nachtmerrie, maar één ding hebben ze gemeen: hun hekel aan kerst]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326659?aid=kb-online-bibliotheek&sid=24&dts=1796055153054&sig=b28edff0885cb2f839f70272e76fb6056bd667794470a15946484521cc1d22e6&width=320" alt="Omslag van 'Chris en Kiki haten kerst'" title="Omslag van 'Chris en Kiki haten kerst'">
+<p>Twee winkeleigenaren met een hekel aan kerst en aan elkaar moeten samenwerken om de jaarlijkse kerstmarkt tot een succes te maken.</p>]]></content>
+        <author>
+            <name>Mireille Versteeg</name>
         </author>
     </entry>
     <entry>
@@ -164,6 +164,18 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Mannen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326871/mannen-annemarie-oster</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326871/mannen-annemarie-oster"/>
+        <updated>2026-11-30T19:52:11.079Z</updated>
+        <summary type="html"><![CDATA[Over charmeurs, egotrippers, kroegtijgers, hoogvliegers en gewoon leuke jongens]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326871?aid=kb-online-bibliotheek&sid=24&dts=1796054395091&sig=00d4bf295207ae33ee237c10e5a7f2d313fc68770d117010013c0276ce883c61&width=320" alt="Omslag van 'Mannen'" title="Omslag van 'Mannen'">
+<p>Memoires van de Nederlandse actrice, schrijfster en columnist (1942), over de verhouding tot diverse mannen, en haar zoektocht naar zelfstandigheid. Met zwart-witillustraties.</p>]]></content>
+        <author>
+            <name>Annemarie Oster</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[En toen brak de pleuris uit]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402323191/en-toen-brak-de-pleuris-uit-owen-lammertink</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402323191/en-toen-brak-de-pleuris-uit-owen-lammertink"/>
@@ -188,6 +200,29 @@
 <p>Persoonlijk reisverhaal over een culinaire en nostalgische treinreis naar Albanië, waarbij de auteur langs historische hotels en eetzalen in het hart van Europa reist en bijzondere ontmoetingen heeft.</p>]]></content>
         <author>
             <name>Sake Slootweg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nachtvlinders]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326697/nachtvlinders-nathalie-pagie</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326697/nachtvlinders-nathalie-pagie"/>
+        <updated>2026-11-30T19:52:09.741Z</updated>
+        <summary type="html"><![CDATA[Kinderen verdwijnen in het holst van de nacht. Waar en wanneer ze weer opduiken weet niemand.]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326697?aid=kb-online-bibliotheek&sid=24&dts=1796054054773&sig=dea0878f8f36a9e1028de1867f070ceef493f8143de0e6cf151f412bd08f1d3d&width=320" alt="Omslag van 'Nachtvlinders'" title="Omslag van 'Nachtvlinders'">
+<p>Een journaliste met een alcoholverslaving moet zich laten opnemen in een verslavingskliniek, waar ze ontdekt dat er duistere zaken spelen in een nabijgelegen kindertehuis. Het mysterie leidt haar naar Zuid-Afrika, waar haar collega in levensgevaar verkeert.</p>]]></content>
+        <author>
+            <name>Nathalie Pagie</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Altijd zondag]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402325355/altijd-zondag-kees-versluis</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402325355/altijd-zondag-kees-versluis"/>
+        <updated>2026-11-30T19:52:10.389Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402325355?aid=kb-online-bibliotheek&sid=24&dts=1796055354783&sig=69bfddb9853277837a04fb42435e2091f449596cf8bb6f4800c7bcd1414f195e&width=320" alt="Omslag van 'Altijd zondag'" title="Omslag van 'Altijd zondag'">
+<p>Twee broers groeien op in een gereformeerd gezin in de jaren tachtig onder het strenge toezicht van hun moeder. De jongens worstelen met twijfels over het verstikkende, door hun moeder opgelegde, geloof van de Gereformeerde Bond.</p>]]></content>
+        <author>
+            <name>Kees Versluis</name>
         </author>
     </entry>
     <entry>
@@ -230,41 +265,6 @@
         </author>
         <author>
             <name>Simon(e) van Saarloos</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nachtvlinders]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326697/nachtvlinders-nathalie-pagie</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326697/nachtvlinders-nathalie-pagie"/>
-        <updated>2026-11-30T19:52:09.741Z</updated>
-        <summary type="html"><![CDATA[Kinderen verdwijnen in het holst van de nacht. Waar en wanneer ze weer opduiken weet niemand.]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326697?aid=kb-online-bibliotheek&sid=24&dts=1796054054773&sig=dea0878f8f36a9e1028de1867f070ceef493f8143de0e6cf151f412bd08f1d3d&width=320" alt="Omslag van 'Nachtvlinders'" title="Omslag van 'Nachtvlinders'">
-<p>Een journaliste met een alcoholverslaving moet zich laten opnemen in een verslavingskliniek, waar ze ontdekt dat er duistere zaken spelen in een nabijgelegen kindertehuis. Het mysterie leidt haar naar Zuid-Afrika, waar haar collega in levensgevaar verkeert.</p>]]></content>
-        <author>
-            <name>Nathalie Pagie</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Altijd zondag]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402325355/altijd-zondag-kees-versluis</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402325355/altijd-zondag-kees-versluis"/>
-        <updated>2026-11-30T19:52:10.389Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402325355?aid=kb-online-bibliotheek&sid=24&dts=1796055354783&sig=69bfddb9853277837a04fb42435e2091f449596cf8bb6f4800c7bcd1414f195e&width=320" alt="Omslag van 'Altijd zondag'" title="Omslag van 'Altijd zondag'">
-<p>Twee broers groeien op in een gereformeerd gezin in de jaren tachtig onder het strenge toezicht van hun moeder. De jongens worstelen met twijfels over het verstikkende, door hun moeder opgelegde, geloof van de Gereformeerde Bond.</p>]]></content>
-        <author>
-            <name>Kees Versluis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mannen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326871/mannen-annemarie-oster</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789402326871/mannen-annemarie-oster"/>
-        <updated>2026-11-30T19:52:11.079Z</updated>
-        <summary type="html"><![CDATA[Over charmeurs, egotrippers, kroegtijgers, hoogvliegers en gewoon leuke jongens]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789402326871?aid=kb-online-bibliotheek&sid=24&dts=1796054395091&sig=00d4bf295207ae33ee237c10e5a7f2d313fc68770d117010013c0276ce883c61&width=320" alt="Omslag van 'Mannen'" title="Omslag van 'Mannen'">
-<p>Memoires van de Nederlandse actrice, schrijfster en columnist (1942), over de verhouding tot diverse mannen, en haar zoektocht naar zelfstandigheid. Met zwart-witillustraties.</p>]]></content>
-        <author>
-            <name>Annemarie Oster</name>
         </author>
     </entry>
     <entry>
