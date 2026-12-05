@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-04T15:34:46.021Z</updated>
+    <updated>2026-12-05T16:00:57.003Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -158,9 +158,9 @@
         <title type="html"><![CDATA[Het verdwenen woud]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083319636/het-verdwenen-woud-matthew-x--dyer</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083319636/het-verdwenen-woud-matthew-x--dyer"/>
-        <updated>2026-11-24T18:30:53.992Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083319636?aid=kb-online-bibliotheek&sid=24&dts=1795545002048&sig=2fc5bfbc8899601ca751af1222e4a0f12603dbf235dad571936239225efca67d&width=320" alt="Omslag van 'Het verdwenen woud'" title="Omslag van 'Het verdwenen woud'">
-<p>'Het verdwenen woud' is een spannende young adult fantasy-roman van Nederlandse bodem, een episch avontuur in een fascinerende wereld. Op Nomos, een wereld vol zwevende eilanden, veroorzaakt de 15-jarige Sascha een serie steeds heftigere rampen. En dat doet hij met opzet. Zijn acties brengen de hele samenleving tot aan de rand van de afgrond. Een samenleving die nog kampt met de gevolgen van een mysterieuze explosie die eeuwen geleden de mensheid bijna wegvaagde. Maar niemand weet dat Sascha met zijn onbezonnen acties vecht tegen een groter gevaar dan Nomos ooit heeft gekend. Om zijn wereld te redden onderneemt de jongen een gevaarlijke reis en onthult een groot geheim. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <updated>2026-12-05T16:00:57.001Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083319636?aid=kb-online-bibliotheek&sid=24&dts=1796479925865&sig=8bee119841608a68ef13e9a87e343476f19d9bbd650cbfdaf829c26d71f8bd1a&width=320" alt="Omslag van 'Het verdwenen woud'" title="Omslag van 'Het verdwenen woud'">
+<p>De 15-jarige Sascha veroorzaakt steeds heftigere rampen op de zwevende eilanden van Nomos. Niemand weet dat hij vecht tegen een groter gevaar dan zijn wereld ooit heeft gekend. Vanaf ca. 15 jaar.</p>]]></content>
         <author>
             <name>Matthew X. Dyer</name>
         </author>
