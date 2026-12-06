@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-05T16:00:57.003Z</updated>
+    <updated>2026-12-06T16:03:14.390Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -30,17 +30,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Proud]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636291/proud-nadine-swagerman</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636291/proud-nadine-swagerman"/>
-        <updated>2026-12-04T15:34:40.205Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636291?aid=kb-online-bibliotheek&sid=24&dts=1796379462395&sig=952403c5e6728a1dbb675b23a13ddc6d47615ee254810b88d904f125aebebd87&width=320" alt="Omslag van 'Proud'" title="Omslag van 'Proud'">
-<p>In Proud! vertelt Nadine Swagerman in geuren en kleuren over de geschiedenis van lhbtiqa+'ers in Nederland, legt ze uit wat alle labeltjes precies betekenen (en waarom het ook oké is om juist geen label te gebruiken) en geeft ze tips over uit de kast komen en uit de kast getrokken worden. Aan de hand van de ervaringen van lhbtiqa+-BN'ers komen alle thema's waar je als queer tiener mee te maken zal (kunnen) hebben aan bod. Er worden handvatten geboden om sterker in je schoenen te leren staan. Met kleurrijke illustraties van queer kunstenaar SEEYOUSIOE </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Nadine Swagerman</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Fake shot]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636161/fake-shot-jacodine-van-de-velde</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636161/fake-shot-jacodine-van-de-velde"/>
@@ -52,36 +41,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Spinvasie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636215/spinvasie-marcel-van-driel</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636215/spinvasie-marcel-van-driel"/>
-        <updated>2026-12-04T15:34:40.666Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636215?aid=kb-online-bibliotheek&sid=24&dts=1796377595966&sig=b3bbc5f1558a236224960f3886db3e70b8a9f79603ba9188c7d5a859798e4d24&width=320" alt="Omslag van 'Spinvasie'" title="Omslag van 'Spinvasie'">
-<p>Ada gaat samen met haar klas op schoolreisje naar het laboratorium waar haar moeder werkt. Ze zijn echter niet de enige aanwezigen. Actievoerders laten alle spinnen los. En niet zomaar spinnen; Ada en haar klasgenoten slaan op de vlucht voor een gemuteerde reuzenspin. Maar dan wordt Ada gebeten... Spinvasie is het tweede horrorboek van de populaire auteur Marcel van Driel. Eerder verscheen Horrorscoop, dat vol lof werd ontvangen. Het is alweer de zevende titel in de Horrorzone-serie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Ice ice, baby]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636260/ice-ice--baby-annukka-salama</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636260/ice-ice--baby-annukka-salama"/>
+        <updated>2026-12-04T15:34:42.122Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636260?aid=kb-online-bibliotheek&sid=24&dts=1796392560641&sig=57baae508dc9b79a613954e06f5f16b63925c2d79561255d2f5ecce850144916&width=320" alt="Omslag van 'Ice ice, baby'" title="Omslag van 'Ice ice, baby'">
+<p>De 17-jarige Oliver leidt een dubbelleven: zijn ouders denken dat hij een gedisciplineerde biatleet is, maar wat ze niet weten is dat hij ook supergoed kan ijshockeyen. Als een video van zijn skills viral gaat, komt alles samen. Oliver wordt uitgenodigd voor een bekende sport-academie, en hij maakt kans op een plek in het nationale team van Finland onder 18. Op de academie houdt Oliver zijn geaardheid voor zichzelf, totdat zijn grootste rivaal, het Zweeds-Finse talent Niklas Gauffin, de overstap naar het Finse team maakt. De twee worden zelfs kamergenoten en de spanning loopt op. Helemaal als Oliver steeds meer gevoelens voor Niklas krijgt. Wat hij niet weet, is dat het wederzijds is... Een onweerstaanbaar verhaal over ambitie, identiteit en liefde in een sfeervolle, winterse setting. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Marcel van Driel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De aanslag van 9/11]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636147/de-aanslag-van-9-11-lauren-tarshis</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636147/de-aanslag-van-9-11-lauren-tarshis"/>
-        <updated>2026-12-04T15:34:40.912Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636147?aid=kb-online-bibliotheek&sid=24&dts=1796384738818&sig=571870b34385e14c70e3c28d131959f9f040fb197ed6bbf0d11111188b5c9119&width=320" alt="Omslag van 'De aanslag van 9/11'" title="Omslag van 'De aanslag van 9/11'">
-<p>New York, 11 september 2001: op de dag waarop de wereld voorgoed veranderde, dwaalt de 10-jarige Lucas door de straten van New York. Hij is op zoek naar Benny, de beste vriend van zijn vader, die bij de brandweer werkt. Lucas besteedt het liefst al zijn tijd aan American football, maar als zijn ouders de sport verbieden omdat ze het te gevaarlijk vinden, zoekt hij steun bij zijn grootste fan Benny. En dus neemt Lucas in plaats van de schoolbus de trein naar New York, niet wetend wat hem die dag te wachten staat. Want op het moment waarop hij bij de brandweerkazerne aankomt, slaat het noodlot toe. Hij ziet een vliegtuig laag overvliegen en vervolgens in het World -Trade Center crashen. Lucas raakt verstrikt in de gebeurtenissen en probeert wanhopig zijn vader te vinden en zelf veilig te blijven. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lauren Tarshis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Naar de achtergrond]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464824216/naar-de-achtergrond-kristie-raaijmakers</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464824216/naar-de-achtergrond-kristie-raaijmakers"/>
-        <updated>2026-12-04T15:34:41.144Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464824216?aid=kb-online-bibliotheek&sid=24&dts=1796376841822&sig=a7cd46a4239c6b38815f84e4995787dce047ae5a41bb17202f1af1bd2a2e4c26&width=320" alt="Omslag van 'Naar de achtergrond'" title="Omslag van 'Naar de achtergrond'">
-<p>Wanneer Charlotte tijdelijk in het appartement van haar broer mag verblijven, ligt de wereld aan haar voeten. Al snel verandert dat gevoel echter in een gek soort eenzaamheid. Ze zoekt contact met Owen, de beste vriend van haar broer, op wie ze vroeger een oogje had. Eén blik in zijn bruine ogen is genoeg om de vergeten vlinders in haar buik weer wakker te schudden. Na een zware tijd heeft Owen zijn leven als single vader en CEO van een miljoenenbedrijf weer op de rit. Totdat Charlotte voor zijn deur staat. Als een wervelwind dringt ze zijn leven binnen en ze verovert het hart van zijn zoontje Liam. Owen zelf... die had ze lang geleden al voor zich gewonnen. Terwijl Owen afstand wil bewaren, verzint Charlotte van alles om hem te zien. Maar hoe harder Owen probeert zijn gevoelens te verbergen, hoe sterker ze zich aan hem opdringen. Soms is het niet de vraag óf je toegeeft... maar wanneer. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Kristie Raaijmakers</name>
+            <name>Annukka Salama</name>
         </author>
     </entry>
     <entry>
@@ -93,6 +60,28 @@
 <p>Tijdens haar lunchpauze loopt museummedewerker Kiki altijd een rondje door het park en daar komt ze geregeld een oudere dame tegen met haar hondje. Als de vrouw er ineens een paar dagen achtereen niet is, begint ze zich zorgen te maken. Ze besluit op onderzoek uit te gaan en weet gelukkig het adres te achterhalen. De persoon die daar de deur opendoet, is niet de aardige dame uit het park. Het is haar zoon, Ivan, die allesbehalve vriendelijk is. Hij heeft ook helemaal geen tijd voor haar, want hij staat op het punt de hond naar het pension te brengen omdat zijn moeder haar been heeft gebroken. Spontaan biedt Kiki aan dat zij wel op hondje Storm kan passen. Eén probleempje: in haar appartementencomplex mogen geen huisdieren wonen. Zo belandt ze plotseling in huis bij Ivan. Haar grote mond heeft wel vaker tot grote problemen geleid, maar zo bont heeft ze het nog nooit gemaakt. Een weg terug is er echter ook niet... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Patricia van Dam</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proud]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636291/proud-nadine-swagerman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636291/proud-nadine-swagerman"/>
+        <updated>2026-12-04T15:34:40.205Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636291?aid=kb-online-bibliotheek&sid=24&dts=1796379462395&sig=952403c5e6728a1dbb675b23a13ddc6d47615ee254810b88d904f125aebebd87&width=320" alt="Omslag van 'Proud'" title="Omslag van 'Proud'">
+<p>In Proud! vertelt Nadine Swagerman in geuren en kleuren over de geschiedenis van lhbtiqa+'ers in Nederland, legt ze uit wat alle labeltjes precies betekenen (en waarom het ook oké is om juist geen label te gebruiken) en geeft ze tips over uit de kast komen en uit de kast getrokken worden. Aan de hand van de ervaringen van lhbtiqa+-BN'ers komen alle thema's waar je als queer tiener mee te maken zal (kunnen) hebben aan bod. Er worden handvatten geboden om sterker in je schoenen te leren staan. Met kleurrijke illustraties van queer kunstenaar SEEYOUSIOE </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Nadine Swagerman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De aanslag van 9/11]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636147/de-aanslag-van-9-11-lauren-tarshis</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636147/de-aanslag-van-9-11-lauren-tarshis"/>
+        <updated>2026-12-04T15:34:40.912Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636147?aid=kb-online-bibliotheek&sid=24&dts=1796384738818&sig=571870b34385e14c70e3c28d131959f9f040fb197ed6bbf0d11111188b5c9119&width=320" alt="Omslag van 'De aanslag van 9/11'" title="Omslag van 'De aanslag van 9/11'">
+<p>New York, 11 september 2001: op de dag waarop de wereld voorgoed veranderde, dwaalt de 10-jarige Lucas door de straten van New York. Hij is op zoek naar Benny, de beste vriend van zijn vader, die bij de brandweer werkt. Lucas besteedt het liefst al zijn tijd aan American football, maar als zijn ouders de sport verbieden omdat ze het te gevaarlijk vinden, zoekt hij steun bij zijn grootste fan Benny. En dus neemt Lucas in plaats van de schoolbus de trein naar New York, niet wetend wat hem die dag te wachten staat. Want op het moment waarop hij bij de brandweerkazerne aankomt, slaat het noodlot toe. Hij ziet een vliegtuig laag overvliegen en vervolgens in het World -Trade Center crashen. Lucas raakt verstrikt in de gebeurtenissen en probeert wanhopig zijn vader te vinden en zelf veilig te blijven. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lauren Tarshis</name>
         </author>
     </entry>
     <entry>
@@ -121,14 +110,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ice ice, baby]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636260/ice-ice--baby-annukka-salama</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636260/ice-ice--baby-annukka-salama"/>
-        <updated>2026-12-04T15:34:42.122Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636260?aid=kb-online-bibliotheek&sid=24&dts=1796392560641&sig=57baae508dc9b79a613954e06f5f16b63925c2d79561255d2f5ecce850144916&width=320" alt="Omslag van 'Ice ice, baby'" title="Omslag van 'Ice ice, baby'">
-<p>De 17-jarige Oliver leidt een dubbelleven: zijn ouders denken dat hij een gedisciplineerde biatleet is, maar wat ze niet weten is dat hij ook supergoed kan ijshockeyen. Als een video van zijn skills viral gaat, komt alles samen. Oliver wordt uitgenodigd voor een bekende sport-academie, en hij maakt kans op een plek in het nationale team van Finland onder 18. Op de academie houdt Oliver zijn geaardheid voor zichzelf, totdat zijn grootste rivaal, het Zweeds-Finse talent Niklas Gauffin, de overstap naar het Finse team maakt. De twee worden zelfs kamergenoten en de spanning loopt op. Helemaal als Oliver steeds meer gevoelens voor Niklas krijgt. Wat hij niet weet, is dat het wederzijds is... Een onweerstaanbaar verhaal over ambitie, identiteit en liefde in een sfeervolle, winterse setting. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Naar de achtergrond]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464824216/naar-de-achtergrond-kristie-raaijmakers</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464824216/naar-de-achtergrond-kristie-raaijmakers"/>
+        <updated>2026-12-04T15:34:41.144Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464824216?aid=kb-online-bibliotheek&sid=24&dts=1796376841822&sig=a7cd46a4239c6b38815f84e4995787dce047ae5a41bb17202f1af1bd2a2e4c26&width=320" alt="Omslag van 'Naar de achtergrond'" title="Omslag van 'Naar de achtergrond'">
+<p>Wanneer Charlotte tijdelijk in het appartement van haar broer mag verblijven, ligt de wereld aan haar voeten. Al snel verandert dat gevoel echter in een gek soort eenzaamheid. Ze zoekt contact met Owen, de beste vriend van haar broer, op wie ze vroeger een oogje had. Eén blik in zijn bruine ogen is genoeg om de vergeten vlinders in haar buik weer wakker te schudden. Na een zware tijd heeft Owen zijn leven als single vader en CEO van een miljoenenbedrijf weer op de rit. Totdat Charlotte voor zijn deur staat. Als een wervelwind dringt ze zijn leven binnen en ze verovert het hart van zijn zoontje Liam. Owen zelf... die had ze lang geleden al voor zich gewonnen. Terwijl Owen afstand wil bewaren, verzint Charlotte van alles om hem te zien. Maar hoe harder Owen probeert zijn gevoelens te verbergen, hoe sterker ze zich aan hem opdringen. Soms is het niet de vraag óf je toegeeft... maar wanneer. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Annukka Salama</name>
+            <name>Kristie Raaijmakers</name>
         </author>
     </entry>
     <entry>
@@ -140,6 +129,17 @@
 <p>Als jongste van het gezin is Sofie het liefst onzichtbaar. In de schaduw van haar broer en zus voelt ze zich comfortabel. Niemand die echt op haar let, niemand die zich met haar leven bemoeit en niemand die iets van haar verwacht. En dat is maar goed ook. Want terwijl zij druk zijn met het in stand houden van het familiebedrijf, zien ze tenminste niet dat Sofie alles moet doen om haar hoofd boven water te houden. Al meer dan een jaar geleden heeft ze ontslag genomen om meer tijd te hebben voor de kunstwerken die ze in het diepste geheim maakt. Maar inmiddels heeft ze hoge schulden en slaapt ze elke nacht op een andere bank. Dit was niet het leven dat ze voor ogen had. Er is verandering nodig, en snel. Maar hoe voorkom je dat je verdrinkt, als je geen veilige haven hebt om aan te meren? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Mirjam Aarts</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spinvasie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636215/spinvasie-marcel-van-driel</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020636215/spinvasie-marcel-van-driel"/>
+        <updated>2026-12-04T15:34:40.666Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020636215?aid=kb-online-bibliotheek&sid=24&dts=1796377595966&sig=b3bbc5f1558a236224960f3886db3e70b8a9f79603ba9188c7d5a859798e4d24&width=320" alt="Omslag van 'Spinvasie'" title="Omslag van 'Spinvasie'">
+<p>Ada gaat samen met haar klas op schoolreisje naar het laboratorium waar haar moeder werkt. Ze zijn echter niet de enige aanwezigen. Actievoerders laten alle spinnen los. En niet zomaar spinnen; Ada en haar klasgenoten slaan op de vlucht voor een gemuteerde reuzenspin. Maar dan wordt Ada gebeten... Spinvasie is het tweede horrorboek van de populaire auteur Marcel van Driel. Eerder verscheen Horrorscoop, dat vol lof werd ontvangen. Het is alweer de zevende titel in de Horrorzone-serie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Marcel van Driel</name>
         </author>
     </entry>
     <entry>
@@ -178,17 +178,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Stille getuige]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171449/stille-getuige-annerieke-de-vries</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171449/stille-getuige-annerieke-de-vries"/>
-        <updated>2026-12-03T08:33:25.645Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465171449?aid=kb-online-bibliotheek&sid=24&dts=1796283645328&sig=f946af7731e94f99465e75dce4003c5fd97aa2d6e4618a1d2c7294de3c4c8ee4&width=320" alt="Omslag van 'Stille getuige'" title="Omslag van 'Stille getuige'">
-<p>Wanneer haar zesjarige zoontje Mees verdwijnt, ontdekt Maud dat haar ex Derek hem heeft meegenomen. Maar waarom?</p><p>Terwijl de politie machteloos toekijkt, gaat Maud zelf op zoek naar antwoorden. Al snel ontdekt ze dat de verdwijning slechts het begin is. Mensen om haar heen blijken meer te weten dan ze zeggen. Alle sporen leiden naar een sociaal experiment uit Dereks studententijd en een geheim dat al vijfentwintig jaar verborgen wordt gehouden. Wat gebeurde er toen dat nu nog steeds levens verwoest? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Annerieke de Vries</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[De donor]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171630/de-donor-marion-hartog-van-banda</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171630/de-donor-marion-hartog-van-banda"/>
@@ -200,102 +189,26 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hoge verwachtingen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021066677/hoge-verwachtingen-marjolein-vrijenhoek</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021066677/hoge-verwachtingen-marjolein-vrijenhoek"/>
-        <updated>2026-12-04T15:34:42.833Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021066677?aid=kb-online-bibliotheek&sid=24&dts=1796389593684&sig=77536dff46300664f00ff42e4dfee228693a3894a4704ba121145ac543e31dd4&width=320" alt="Omslag van 'Hoge verwachtingen'" title="Omslag van 'Hoge verwachtingen'">
-<p>Hoge verwachtingen, het tweede deel in de feelgoodserie In de praktijk van Marjolein Vrijenhoek, is een hoopvol verhaal over veerkracht, zelfontdekking en de moed om je eigen weg te volgen.  Malous leven komt opnieuw volledig op z'n kop te staan: haar relatie staat op klappen en de praktijk waar ze werkt sluit de deuren. Noodgedwongen keert ze terug naar de stad, waar ze aan de slag gaat als verloskundige in het ziekenhuis. Ze probeert haar plek te vinden, maar al snel slaat de twijfel toe: hoort ze hier wel thuis?  Terwijl ze worstelt met de uitdagingen van haar nieuwe baan, wordt Malou door haar verleden (of is het die ene collega?) gedwongen terug te kijken op de keuzes die ze ooit maakte. Durft ze te breken met alle verwachtingen – die van anderen én die van zichzelf – en eindelijk haar eigen leven te gaan leven? Alleen – of toch niet? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Stille getuige]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171449/stille-getuige-annerieke-de-vries</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465171449/stille-getuige-annerieke-de-vries"/>
+        <updated>2026-12-03T08:33:25.645Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465171449?aid=kb-online-bibliotheek&sid=24&dts=1796283645328&sig=f946af7731e94f99465e75dce4003c5fd97aa2d6e4618a1d2c7294de3c4c8ee4&width=320" alt="Omslag van 'Stille getuige'" title="Omslag van 'Stille getuige'">
+<p>Wanneer haar zesjarige zoontje Mees verdwijnt, ontdekt Maud dat haar ex Derek hem heeft meegenomen. Maar waarom?</p><p>Terwijl de politie machteloos toekijkt, gaat Maud zelf op zoek naar antwoorden. Al snel ontdekt ze dat de verdwijning slechts het begin is. Mensen om haar heen blijken meer te weten dan ze zeggen. Alle sporen leiden naar een sociaal experiment uit Dereks studententijd en een geheim dat al vijfentwintig jaar verborgen wordt gehouden. Wat gebeurde er toen dat nu nog steeds levens verwoest? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Marjolein Vrijenhoek</name>
+            <name>Annerieke de Vries</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Terug in het licht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021060699/terug-in-het-licht-danielle-steel</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021060699/terug-in-het-licht-danielle-steel"/>
-        <updated>2026-12-04T15:34:43.079Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021060699?aid=kb-online-bibliotheek&sid=24&dts=1796376490302&sig=0055b7e867820c4eb2fce5235647bd8feaa5dc97c33bcb57be55b11c5bf7cbb6&width=320" alt="Omslag van 'Terug in het licht'" title="Omslag van 'Terug in het licht'">
-<p>In Terug in het licht van wereldwijde bestsellerauteur Danielle Steel, leidt Darcy Gray een bevoorrecht leven. Ze is een succesvolle blogger en influencer en heeft al twintig jaar een goed huwelijk met Charlie Gray, de ambitieuze directeur van een modeketen. Samen met hun tweelingdochters, die in het buitenland studeren, vormen ze een van de succesvolste families van New York. Na een schokkende ontdekking vlucht Darcy naar Parijs, verslagen en met een gebroken hart. Terwijl ze probeert haar leven weer op te bouwen, beginnen er geruchten te circuleren over een gevaarlijk virus, waardoor Darcy haar toevlucht zoekt bij de excentrieke, voormalige actrice Sybille Carton, samen met de knappe en mysterieuze Bill Thompson. Als de wereld in een angstaanjagende lockdown terechtkomt, wordt de familie Gray uit elkaar gerukt, verspreid over twee continenten en drie verschillende landen. Ze moeten manieren vinden om te overleven in de moeilijkste omstandigheden, oude dromen loslaten en werken aan nieuwe, onverwachte toekomstperspectieven. In tijden van crisis houden hoop en veerkracht ons op de been… </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De grote deuren]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021067568/de-grote-deuren-zo%C3%AB-van-der-meer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021067568/de-grote-deuren-zo%C3%AB-van-der-meer"/>
+        <updated>2026-12-06T16:03:10.474Z</updated>
+        <summary type="html"><![CDATA[De middelbareschooltijd in 24 prozagedichten]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021067568?aid=kb-online-bibliotheek&sid=24&dts=1796555934219&sig=e3becbb9a8bc7f35d1e4e9e9e082f240ad1c70df8b0cb5ec97e5abf559999810&width=320" alt="Omslag van 'De grote deuren'" title="Omslag van 'De grote deuren'">
+<p>Prozagedichten over de middelbareschooltijd, de vele emoties en onzekerheden die bij het opgroeien komen kijken, en de zoektocht naar jezelf en je plek in de wereld. Met paarse illustraties. Vanaf ca. 12 jaar.</p>]]></content>
         <author>
-            <name>Danielle Steel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gevaarlijk getij]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021061993/gevaarlijk-getij-lea-jansen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021061993/gevaarlijk-getij-lea-jansen"/>
-        <updated>2026-12-04T15:34:43.333Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021061993?aid=kb-online-bibliotheek&sid=24&dts=1796380170751&sig=c1b96f741d052eaef4cecb03d6a3d88459a299430d24553fcf4698bed64e0f90&width=320" alt="Omslag van 'Gevaarlijk getij'" title="Omslag van 'Gevaarlijk getij'">
-<p>In Gevaarlijk getij, het tweede boek in de spannende Noordzeemoorden-serie van Duitse bestsellerauteur Lea Jansen, zorgt een hevige stormvloed aan de afgelegen noordwestkust van het Waddeneiland Sylt ervoor dat de ruïnes van een middeleeuws dorp dat eeuwenlang verborgen lag onder stuifduinen worden blootgelegd. Archeologe Lena Feldhusen en haar team ontdekken mysterieuze tekens die verwijzen naar oude handelsroutes van de Vikingen en een verborgen artefact, maar die ook waarschuwen voor een dodelijke vloek… Als Lena vervolgens dood wordt aangetroffen naast een van de runenstenen, moeten hoofdcommissaris Nele Petersen en haar partner Ole Schiller op onderzoek uit: Was het de vloek of een koelbloedige moord? Terwijl het eiland belegerd wordt door de pers, leidt het onderzoek het duo diep in het verleden van Sylt, naar een gevaarlijke obsessie. Slagen Nele en Ole erin tussen al het bijgeloof, oude vloeken en persoonlijke intriges een nieuwe moord te voorkomen? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lea Jansen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oma Tineke terug naar school]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021062938/oma-tineke-terug-naar-school-ronnie-van-veen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021062938/oma-tineke-terug-naar-school-ronnie-van-veen"/>
-        <updated>2026-12-04T15:34:43.721Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021062938?aid=kb-online-bibliotheek&sid=24&dts=1796398483473&sig=e6b5df0d70a96b686433dbae81bf8da32f3e3c109e44313957ec5f81aebfb91c&width=320" alt="Omslag van 'Oma Tineke terug naar school'" title="Omslag van 'Oma Tineke terug naar school'">
-<p>Ronnie van Veen, auteur van Willem Zoetelief, koning van Aloeka, schreef een kinderboek over een heerlijk gekke oma die terug naar school gaat. Met de korte verhalen in dit boek, met fullcolourillustraties van Marianne van der Walle, is voorleessucces gegarandeerd. Uiteraard mag dit boek in geen enkele onderbouwklas ontbreken! Wanneer Puck in groep 3 zit, besluit oma Tineke om mee te gaan. Ze weet niet meer hoe je de letter m schrijft en volgens Puck moet je dan terug naar school. Dat vindt oma ook, want zonder m is het leven oeilijk. Maar een oma in groep 3 - gaat dat wel goed? Als oma Tineke haar broodtrommel vergeet, belt ze de pizzabrommer, ze belandt bijna in het vijvertje vol piranha's van conciërge Knalbloem, en ze haalt een wildvreemde invalkracht van straat die de kinderen een horrorfilm over een eenhoorn wil laten zien. Eén ding is zeker: met oma Tineke is school allesbehalve saai! </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Ronnie van Veen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Finlay Donovan staat op scherp]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789032521950/finlay-donovan-staat-op-scherp-elle-cosimano</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789032521950/finlay-donovan-staat-op-scherp-elle-cosimano"/>
-        <updated>2026-12-04T15:34:43.959Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789032521950?aid=kb-online-bibliotheek&sid=24&dts=1796378114085&sig=b6730aeed4e8267f8781c48fa4ae30bc9f9fdec4fd1aec7a4355dde92f8e0961&width=320" alt="Omslag van 'Finlay Donovan staat op scherp'" title="Omslag van 'Finlay Donovan staat op scherp'">
-<p>Finlay Donovan staat op scherp is het derde deel in de briljante Finlay Donovan-serie, geschreven door Elle Cosimano. Auteur en alleenstaande moeder Finlay Donovan heeft al vaker in de problemen gezeten – maar nog nooit zo erg als nu. Na het redden van haar ex-man, staat Finlay in het krijt bij de Russische maffia. Haar nieuwe opdracht: zoek en identificeer een huurmoordenaar voordat de politie dat doet. Maar het probleem is dat de moordenaar wellicht zelf een agent is. Finlay treedt in bij een politieacademie voor burgers, opgezet door de knappe agent Nick. Door middel van vuurwapentraining en forensische lessen gebruiken Finlay en haar partner in crime Vero hun tijd op de academie om de echte huurmoordenaar op te sporen en zich te bevrijden uit de greep van de maffia. Ondertussen ontwijken ze spionnen, zien ze het verleden onder ogen en jongleren ze met de dagelijkse beproevingen van het het ouderschap. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Elle Cosimano</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wie is de leugenaar?]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021063690/wie-is-de-leugenaar--lauren-north</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021063690/wie-is-de-leugenaar--lauren-north"/>
-        <updated>2026-12-04T15:34:44.208Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021063690?aid=kb-online-bibliotheek&sid=24&dts=1796379541945&sig=b42fe1ee53319fa26f11be3429f26f10d578cb8a839dde570be86793c233d24c&width=320" alt="Omslag van 'Wie is de leugenaar?'" title="Omslag van 'Wie is de leugenaar?'">
-<p>Lees nu Wie is de leugenaar?, een nieuwe thriller van Lauren North met schokkende twists. Voor de fans van Paula Hawkins en Freida McFadden. Mijn toekomst hangt aan een zijden draadje. Ze ondervragen ons allebei en elk woord dat ik zeg telt. Ik moet voorzichtig zijn, het is mijn woord tegen het zijne en ik kan het me niet veroorloven om te verliezen… Dertien jaar geleden paste tiener Lucie op ons zoontje Henry. Ze is als de dochter die ik nooit heb gehad. En ze gelooft dat we het perfecte gezin zijn – alleen ik, mijn man en Henry. Maar Lucie weet niet echt wat zich achter gesloten deuren afspeelt… Totdat ze op een avond iets zo vreselijks ziet, dat ze op slag vertrekt en mijn gezin nooit meer hetzelfde is. Maar na dertien jaar radiostilte heeft Lucie contact met me opgenomen, wanhopig op zoek naar mijn hulp. Ze is terug, en daarmee ook de geheimen die ze met zich meenam. Wat heeft ze die nacht gezien? En kent ze mijn kant van het verhaal, of alleen die van hem? Ik hoop dat ze weet wat ze doet, want ik zal niets of niemand uit de weg gaan om de mensen van wie ik houd te beschermen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lauren North</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meis en Ei]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021065717/meis-en-ei-lotte-proot</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021065717/meis-en-ei-lotte-proot"/>
-        <updated>2026-12-04T15:34:44.459Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021065717?aid=kb-online-bibliotheek&sid=24&dts=1796384750632&sig=d9a64996c51b9297a741a99da6f49c2ed3780a8d5ea992ce1637b96309cefd28&width=320" alt="Omslag van 'Meis en Ei'" title="Omslag van 'Meis en Ei'">
-<p>Een onvergetelijk kinderboekendebuut van Lotte Proot over dementie, familie en vriendschap. Meis woont bij haar opa en oma. Opa is haar beste vriend. Maar de laatste tijd vergeet hij steeds meer. Als Meis hem 's nachts betrapt terwijl hij spullen verstopt (zijn portemonnee in de vriezer) of naar buiten dwaalt, groeien de zorgen. Hij blijkt alzheimer te hebben, de snelle variant.  Dan wordt opa onverwachts opgenomen. Terwijl oma werkt en het huis stiller voelt dan ooit, vindt Meis een verstoten ei van een merel. Ze besluit het zelf uit te broeden. Vanaf dat moment zijn Meis en Ei samen. Tot opa weer thuiskomt. Want hij komt weer thuis, toch? Met haar fijne pen geeft acteur en coach Lotte Proot in deze aangrijpende jeugdroman lichte woorden aan een moeilijk onderwerp. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lotte Proot</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aanslag]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064864/aanslag-dan-ames</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064864/aanslag-dan-ames"/>
-        <updated>2026-12-04T15:34:44.695Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021064864?aid=kb-online-bibliotheek&sid=24&dts=1796378430830&sig=669abc2b7c7f5bf46741f594c788df31939c710cde4800be29ef3817eb7ccdd8&width=320" alt="Omslag van 'Aanslag'" title="Omslag van 'Aanslag'">
-<p>Aanslag is het twintigste deel van de Jack Reacher Cases, geschreven door Dan Ames. Het speelt zich af in de wereld van Lee Childs Jack Reacher. Wanneer de assistent-coach van het dameslacrosseteam van Chesapeake College wordt vermoord, wordt Lauren Pauling ingeschakeld om te onderzoeken wat er is gebeurd. Dit leidt al snel tot de ontdekking van een ander lijk op een afgelegen plek door een student. Wat is het verband tussen deze twee? Daarnaast is er een overheidsinstantie die informatie wil, maar niet wil dat anderen weten dat ze erbij betrokken zijn. Als de zaken niet helemaal lijken kloppen, begint Lauren argwaan te krijgen. Opnieuw een fast-paced thriller met veel actie en spanning, die je onmogelijk kunt wegleggen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Dan Ames</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Als ik alles had verteld]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463659468/als-ik-alles-had-verteld-herma-jonker</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463659468/als-ik-alles-had-verteld-herma-jonker"/>
-        <updated>2026-12-04T15:34:44.918Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463659468?aid=kb-online-bibliotheek&sid=24&dts=1796380052499&sig=12d0d4cc04e03d2dbf5b7024f6269d514a2ab4dcbb8e27e8cc7c80f14f7cf7d1&width=320" alt="Omslag van 'Als ik alles had verteld'" title="Omslag van 'Als ik alles had verteld'">
-<p>'Wil je mijn verhaal opschrijven? Het verhaal van Horst en mij? Je weet dat ik je niet alles heb verteld. Maar als jij het wilt schrijven, zal ik je alles vertellen. Het hele verhaal.' Die vraag blijft jarenlang hangen. Als jonge vrouw wordt Lily in oorlogstijd te werk gesteld op Schiermonnikoog. In het hospitaal, waar ze voor anderen zorgt met een vanzelfsprekende warmte, kruist haar weg die van Horst, een Duitse soldaat. Wat tussen hen ontstaat is echt, intens en verboden. Een liefde die in die tijd niet mocht bestaan. Maar wat wordt verzwegen, verdwijnt niet. Een aantal jaren na het overlijden van haar moeder, ontdekt haar jongste dochter welk geheim verzwegen bleef. Puzzelstukjes vallen op zijn plaats en ze besluit alsnog gehoor te geven aan de vraag van haar moeder. Voorzichtig legt ze bloot wat al die tijd verborgen bleef: een geschiedenis van liefde, verlies, loyaliteit en een geheim dat generaties raakt. Als ik alles had verteld is een aangrijpend en waargebeurd verhaal over verboden liefde, familiebanden en de moed om alsnog te zeggen wat een leven lang verborgen moest blijven. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Herma Jonker</name>
+            <name>Zoë van der Meer</name>
         </author>
     </entry>
     <entry>
@@ -321,14 +234,25 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Verdwenen chemie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021068381/verdwenen-chemie-almar-otten</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021068381/verdwenen-chemie-almar-otten"/>
-        <updated>2026-12-04T15:34:45.757Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021068381?aid=kb-online-bibliotheek&sid=24&dts=1796376681669&sig=cdc2abedb529e9e60c0f54c0e5dc0947be13d2ae8c53e9e64141d578743d95c1&width=320" alt="Omslag van 'Verdwenen chemie'" title="Omslag van 'Verdwenen chemie'">
-<p>Diamanten Kogel-winnaar en auteur van De rode erfenis Almar Otten schreef Verdwenen chemie uit de serie De Deventer Moordzaken. Deze thriller houdt je van de eerste tot de laatste pagina in zijn greep. Bij chemiebedrijf Unimeer wordt een merkwaardig pakketje bezorgd. Onervaren rechercheur Ellen van Dorth wordt ernaartoe gestuurd om de bizarre inhoud te onderzoeken. Als de volgende dag een medewerker van Unimeer dood wordt aangetroffen in zijn villa, blijkt er veel meer aan de hand. Rechercheur Jozef Laros wordt meteen op de zaak gezet. Hiermee is een nieuw politieduo geboren, al gaat de samenwerking niet altijd van harte. Ellen en Jozef zullen verborgen familiegeschiedenissen moeten ontrafelen en graven naar onzichtbare scherven uit de glanzende loopbanen van topmanagers in de chemische industrie. Verdwenen chemie is het eerste deel in De Deventer Moordzaken-serie. Alle delen zijn los van elkaar te lezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Terug in het licht]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021060699/terug-in-het-licht-danielle-steel</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021060699/terug-in-het-licht-danielle-steel"/>
+        <updated>2026-12-04T15:34:43.079Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021060699?aid=kb-online-bibliotheek&sid=24&dts=1796376490302&sig=0055b7e867820c4eb2fce5235647bd8feaa5dc97c33bcb57be55b11c5bf7cbb6&width=320" alt="Omslag van 'Terug in het licht'" title="Omslag van 'Terug in het licht'">
+<p>In Terug in het licht van wereldwijde bestsellerauteur Danielle Steel, leidt Darcy Gray een bevoorrecht leven. Ze is een succesvolle blogger en influencer en heeft al twintig jaar een goed huwelijk met Charlie Gray, de ambitieuze directeur van een modeketen. Samen met hun tweelingdochters, die in het buitenland studeren, vormen ze een van de succesvolste families van New York. Na een schokkende ontdekking vlucht Darcy naar Parijs, verslagen en met een gebroken hart. Terwijl ze probeert haar leven weer op te bouwen, beginnen er geruchten te circuleren over een gevaarlijk virus, waardoor Darcy haar toevlucht zoekt bij de excentrieke, voormalige actrice Sybille Carton, samen met de knappe en mysterieuze Bill Thompson. Als de wereld in een angstaanjagende lockdown terechtkomt, wordt de familie Gray uit elkaar gerukt, verspreid over twee continenten en drie verschillende landen. Ze moeten manieren vinden om te overleven in de moeilijkste omstandigheden, oude dromen loslaten en werken aan nieuwe, onverwachte toekomstperspectieven. In tijden van crisis houden hoop en veerkracht ons op de been… </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Almar Otten</name>
+            <name>Danielle Steel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gevaarlijk getij]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021061993/gevaarlijk-getij-lea-jansen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021061993/gevaarlijk-getij-lea-jansen"/>
+        <updated>2026-12-04T15:34:43.333Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021061993?aid=kb-online-bibliotheek&sid=24&dts=1796380170751&sig=c1b96f741d052eaef4cecb03d6a3d88459a299430d24553fcf4698bed64e0f90&width=320" alt="Omslag van 'Gevaarlijk getij'" title="Omslag van 'Gevaarlijk getij'">
+<p>In Gevaarlijk getij, het tweede boek in de spannende Noordzeemoorden-serie van Duitse bestsellerauteur Lea Jansen, zorgt een hevige stormvloed aan de afgelegen noordwestkust van het Waddeneiland Sylt ervoor dat de ruïnes van een middeleeuws dorp dat eeuwenlang verborgen lag onder stuifduinen worden blootgelegd. Archeologe Lena Feldhusen en haar team ontdekken mysterieuze tekens die verwijzen naar oude handelsroutes van de Vikingen en een verborgen artefact, maar die ook waarschuwen voor een dodelijke vloek… Als Lena vervolgens dood wordt aangetroffen naast een van de runenstenen, moeten hoofdcommissaris Nele Petersen en haar partner Ole Schiller op onderzoek uit: Was het de vloek of een koelbloedige moord? Terwijl het eiland belegerd wordt door de pers, leidt het onderzoek het duo diep in het verleden van Sylt, naar een gevaarlijke obsessie. Slagen Nele en Ole erin tussen al het bijgeloof, oude vloeken en persoonlijke intriges een nieuwe moord te voorkomen? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lea Jansen</name>
         </author>
     </entry>
     <entry>
@@ -340,6 +264,83 @@
 <p>Het Alerdinck mysterie van Diamanten Kogel-winnaar en De rode erfenis-auteur Almar Otten is een meesterlijke thriller vol raadselachtige gebeurtenissen en duistere geheimen. Na de verkoop van zijn bedrijf belandt Nicolaas in een impasse en hij zoekt hulp bij een psycholoog, Catharina van Dedem. Zij wijst hem de weg naar Den Alerdinck, een landgoed dat hij alleen kent uit de verhalen die zijn vader hem als kind vertelde. Waarom probeert Catharina hem ervan te overtuigen dat zijn toekomst verborgen ligt in zijn verleden? De huidige eigenaar van het landgoed, Wouter Koning, vertelt hem dat Den Alerdinck tijdens de Koude Oorlog het toneel was van geheime conferenties tussen machtige medialeiders en economen uit de Sovjet-Unie en de Verenigde Staten. Deze Alerdinck Conferenties zouden niet alleen bepalend blijken voor de loop van de wereldgeschiedenis, maar ook voor het leven van Nicolaas. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Almar Otten</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oma Tineke terug naar school]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021062938/oma-tineke-terug-naar-school-ronnie-van-veen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021062938/oma-tineke-terug-naar-school-ronnie-van-veen"/>
+        <updated>2026-12-04T15:34:43.721Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021062938?aid=kb-online-bibliotheek&sid=24&dts=1796398483473&sig=e6b5df0d70a96b686433dbae81bf8da32f3e3c109e44313957ec5f81aebfb91c&width=320" alt="Omslag van 'Oma Tineke terug naar school'" title="Omslag van 'Oma Tineke terug naar school'">
+<p>Ronnie van Veen, auteur van Willem Zoetelief, koning van Aloeka, schreef een kinderboek over een heerlijk gekke oma die terug naar school gaat. Met de korte verhalen in dit boek, met fullcolourillustraties van Marianne van der Walle, is voorleessucces gegarandeerd. Uiteraard mag dit boek in geen enkele onderbouwklas ontbreken! Wanneer Puck in groep 3 zit, besluit oma Tineke om mee te gaan. Ze weet niet meer hoe je de letter m schrijft en volgens Puck moet je dan terug naar school. Dat vindt oma ook, want zonder m is het leven oeilijk. Maar een oma in groep 3 - gaat dat wel goed? Als oma Tineke haar broodtrommel vergeet, belt ze de pizzabrommer, ze belandt bijna in het vijvertje vol piranha's van conciërge Knalbloem, en ze haalt een wildvreemde invalkracht van straat die de kinderen een horrorfilm over een eenhoorn wil laten zien. Eén ding is zeker: met oma Tineke is school allesbehalve saai! </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Ronnie van Veen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Samenzwering]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064888/samenzwering-dan-ames</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064888/samenzwering-dan-ames"/>
+        <updated>2026-12-06T16:03:11.042Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021064888?aid=kb-online-bibliotheek&sid=24&dts=1796489411566&sig=7cf95eac8a19cddaaf70b59f6569b17c64072e22fffc6f91ff484f83af9c4a7d&width=320" alt="Omslag van 'Samenzwering'" title="Omslag van 'Samenzwering'">
+<p>Voor de liefhebbers van razendsnelle actie en onvoorspelbare plotwendingen. In Samenzwering, het eenentwintigste deel van de Jack Reacher Cases van auteur Dan Ames, keert Michael Tallon terug in een zinderend avontuur dat zich afspeelt in de wereld van Lee Childs iconische personage. Wanneer Michael in Los Angeles zijn bank binnengaat, verandert een simpel bezoek in een nachtmerrie. Een gewelddadige bankoverval dwingt hem tot direct ingrijpen om de assistent-bankdirecteur te redden. Hoewel hij een moord voorkomt, moet hij zelf dodelijke beslissingen nemen om de situatie onder controle te krijgen. Samen met partner Lauren Pauling graaft hij dieper in de motieven achter de overval. Waarom werd Tallon gearresteerd? En wie is het volgende slachtoffer? Een thriller om in een ruk uit te lezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Dan Ames</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De rode kamer]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064239/de-rode-kamer-m-w--craven</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064239/de-rode-kamer-m-w--craven"/>
+        <updated>2026-12-06T16:03:11.631Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021064239?aid=kb-online-bibliotheek&sid=24&dts=1796562048456&sig=fc6ad1aaebe25e3fd09baa626b828581894a7be9b87259ac52312ad86ae65269&width=320" alt="Omslag van 'De rode kamer'" title="Omslag van 'De rode kamer'">
+<p>Wanneer een tienermeisje Washington Poe en Tilly Bradshaw vraagt haar dood gewaande moeder te vinden, raken zij verwikkeld in een wereld van mensenhandel en prostitutie, die verbonden blijkt met de zaak van een onbreekbare kluis.</p>]]></content>
+        <author>
+            <name>M.W. Craven</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If Books Could Kill]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021059297/if-books-could-kill-kate-eberle</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021059297/if-books-could-kill-kate-eberle"/>
+        <updated>2026-12-06T16:03:12.292Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021059297?aid=kb-online-bibliotheek&sid=24&dts=1796572991747&sig=41daffb68d1c00f64ee5d150c3347cba577c300f566cf2560d288123c41cbd9a&width=320" alt="Omslag van 'If Books Could Kill'" title="Omslag van 'If Books Could Kill'">
+<p>Roxie wenst de hoofdpersoon in een romantisch boek te zijn. De volgende dag ontmoet ze een charmante vreemdeling, maar het verhaal ontaardt in een thriller als hij haar met een mes aanvalt. Op de vlucht voor haar date ontmoet ze een nerveuze professor, die gelukkig veel van thrillers afweet.</p>]]></content>
+        <author>
+            <name>Kate Eberle</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Missie Capibara]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064062/missie-capibara-marlies-slegers</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064062/missie-capibara-marlies-slegers"/>
+        <updated>2026-12-06T16:03:12.995Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021064062?aid=kb-online-bibliotheek&sid=24&dts=1796572992437&sig=67780970b2b6959f315d6e745ea3702d22a743d6f25ce8de2fe917c311c205a3&width=320" alt="Omslag van 'Missie Capibara'" title="Omslag van 'Missie Capibara'">
+<p>Elf capibara's en twee astronauten stranden na een intergalactische superstorm op het planeetje CPBRx10, waar ze terechtkomen tussen aliens en andere vreemde wezens. Matsu (10) uit Japan is de enige die hen kan helpen naar huis terug te keren. Met grappige tweekleurenillustraties. Vanaf ca. 7 jaar.</p>]]></content>
+        <author>
+            <name>Marlies Slegers</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[In het hart van de duisternis]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064116/in-het-hart-van-de-duisternis-michael-reefs</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021064116/in-het-hart-van-de-duisternis-michael-reefs"/>
+        <updated>2026-12-06T16:03:13.610Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021064116?aid=kb-online-bibliotheek&sid=24&dts=1796554043850&sig=7237e3da2095a12938d7e7713e75029230a67ead877ad5fd9011e39685410f2d&width=320" alt="Omslag van 'In het hart van de duisternis'" title="Omslag van 'In het hart van de duisternis'">
+<p>Michael Reefs (bekend van o.a. de Tempeljagers-serie) verrast zijn lezers met een nieuwe, megaspannende serie: Nachthelden. In deel 1, In het hart van de duisternis, komen mysterie, Japanse folklore en mythologie samen in een pakkend avontuur. Michael Reefs staat bekend om zijn spannende avonturen die je in één ruk wilt uitlezen en krijgt niet voor niets alle jongens en meisjes aan het lezen! De dertienjarige Orfeo verhuist met zijn ouders naar het dorpje Duisterdal in het Nergenswoud. Al snel stuit hij op een angstaanjagend geheim. Elk jaar worden kinderen door de meedogenloze heks Yashihana meegenomen naar de D.I.M., een duistere wereld met levende mistwezens, vampierbomen en andere monsters. Wanneer zijn buurmeisje Nisha spoorloos verdwijnt, komt Orfeo meteen in actie. Maar om haar te redden zal hij Yashihana's schimmige rijk moeten binnendringen... 'Ik bleef doorlezen om te weten wat er verder zou gebeuren.' - Florian, 12 jaar 'Nachthelden is spannend en absoluut onweerstaanbaar!' - Charlotte, 11 jaar </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Michael Reefs</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dat past allemaal in je hoofd]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021065601/dat-past-allemaal-in-je-hoofd-saskia-van-der-wiel</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021065601/dat-past-allemaal-in-je-hoofd-saskia-van-der-wiel"/>
+        <updated>2026-12-06T16:03:14.389Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021065601?aid=kb-online-bibliotheek&sid=24&dts=1796572993736&sig=36fc455bdb5ac9cb7e1a514008c44ae3d28c999bfdbeba6e93c08c522ccbec01&width=320" alt="Omslag van 'Dat past allemaal in je hoofd'" title="Omslag van 'Dat past allemaal in je hoofd'">
+<p>Gedichten over allerlei onderwerpen uit een kinderleven: van griezelige gedachten en quinoasalade tot de scheiding van je ouders, de kastanjeboom van Anne Frank en een familievakantie in een berghut. Met kleurenillustraties. Vanaf ca. 10 jaar.</p>]]></content>
+        <author>
+            <name>Saskia van der Wiel</name>
         </author>
     </entry>
 </feed>
