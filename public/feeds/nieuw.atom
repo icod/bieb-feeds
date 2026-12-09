@@ -2,11 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-08T19:13:59.591Z</updated>
+    <updated>2026-12-09T21:55:48.253Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
+    <entry>
+        <title type="html"><![CDATA[Zomer in Cervignano]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529255/zomer-in-cervignano-bill-mensema</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529255/zomer-in-cervignano-bill-mensema"/>
+        <updated>2026-12-08T19:13:57.563Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789054529255?aid=kb-online-bibliotheek&sid=24&dts=1796747870574&sig=9ebbc152085578a7313699bacf19b596a6a6173aefe371cbc8cb3ba19fd79f83&width=320" alt="Omslag van 'Zomer in Cervignano'" title="Omslag van 'Zomer in Cervignano'">
+<p>In zijn DECADE-reeks beschrijft Bill Mensema (1960) het leven in de jaren '80. Voor wie opgroeide in die jaren van doem en crisis, was het vaak een mistroostige tijd. Gelukkig zorgde de muziek voor de broodnodige verluchting. In Zomer in Cervignano gaat de hoofdpersoon met z'n band op tournee naar Italië. Ze zijn daar uitgenodigd door een club met - blijkt ter plekke - niet al te frisse connecties, maar toch kunnen ze er op verschillende plekken optreden. Dankzij de Griekse popster Demis Roussos hebben ze er nog een onverwacht groot succes ook. De romans van Bill Mensema kenmerken zich o.a. door een gretig gebruik van humor. Deze keer gaat Mensema helemaal los. De wat tragische belevenissen van de band zet hij zo om tot een adembenemend en grappig avontuur. Ook andere kenmerken van Mensema's unieke schrijfstijl komen hier weer tot hun recht. Het bijzondere gebruik van dialogen, de slapstickachtige scenes en de toegankelijke formuleringen leiden tot een vlot leesbare roman. 'Vlotteratuur' heeft Bill Mensema zijn stijl genoemd. Dat maakt zijn stem vernieuwend en uniek in de Nederlandse letteren. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Bill Mensema</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Het pact van de Pont Neuf]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529194/het-pact-van-de-pont-neuf-bill-mensema</id>
@@ -14,17 +25,6 @@
         <updated>2026-12-08T19:13:55.018Z</updated>
         <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789054529194?aid=kb-online-bibliotheek&sid=24&dts=1796747869708&sig=373190f852c88962a58a817ee2cd448ea64ca728f3e5ad26895e25e4ee41916f&width=320" alt="Omslag van 'Het pact van de Pont Neuf'" title="Omslag van 'Het pact van de Pont Neuf'">
 <p>Drie jongemannen gaan met een Volkswagen Kever op avontuur. Zo leren ze een beroemde Duitse rockster kennen, roken ze een joint in de Italiaanse Alpen, moeten ze uit de handen zien te blijven van een woedende verloofde en dan is daar een terroristenmeisje in een Oostenrijks pension. Dwaze belevenissen kruisen hun pad, tal van onvoorziene problemen duiken op. Gelukkig is er het op de Pont Neuf afgesloten pact om zich niet langer door tegenslag op de kop te laten zitten. Of dat lukt is een ander verhaal. Het Pact van de Pont Neuf is het tweede deel uit de tiendelige romanreeks Decade, waarin Bill Mensema een heerlijke beschrijving geeft van de periode eind jaren '70 / begin jaren '80. De half-Engelse afkomst van Mensema vind je terug in zijn gebruik van ironie en zelfspot. Hij schrijft bewust luchtig, zowel in woord als in beeld. Zijn voorliefde voor Britse tv-comedy resoneert in helder geschreven scènes, waar ook geregeld slapstick en overdrijving in verwerkt worden. Zijn vlotte vertelwijze en het unieke gebruik van dialogen doen de rest. De verschillende delen van Decade zijn ook uitstekend afzonderlijk te lezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Bill Mensema</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trash]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529262/trash-bill-mensema</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529262/trash-bill-mensema"/>
-        <updated>2026-12-08T19:13:55.586Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789054529262?aid=kb-online-bibliotheek&sid=24&dts=1796747870320&sig=458f19b094f98b344e64578b29085fec1b71d4ec40d58e27312665c2c71248c7&width=320" alt="Omslag van 'Trash'" title="Omslag van 'Trash'">
-<p>De trashrockband Crimes Of Nature maakt veel indruk tijdens de Grote Prijs van Nederland en wordt zelfs getipt als winnaar. Ook verschijnt elk moment hun elpee Buddha waar veel van wordt verwacht, loopt hun agenda vol met optredens (niet alleen in Nederland) enwordt hun muziek zelfs gedraaid op de Amerikaanse collegeradio. De toekomst ziet er rooskleurig uit voor de band. Toch staan niet alle seinen op groen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Bill Mensema</name>
         </author>
@@ -52,17 +52,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zomer in Cervignano]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529255/zomer-in-cervignano-bill-mensema</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529255/zomer-in-cervignano-bill-mensema"/>
-        <updated>2026-12-08T19:13:57.563Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789054529255?aid=kb-online-bibliotheek&sid=24&dts=1796747870574&sig=9ebbc152085578a7313699bacf19b596a6a6173aefe371cbc8cb3ba19fd79f83&width=320" alt="Omslag van 'Zomer in Cervignano'" title="Omslag van 'Zomer in Cervignano'">
-<p>In zijn DECADE-reeks beschrijft Bill Mensema (1960) het leven in de jaren '80. Voor wie opgroeide in die jaren van doem en crisis, was het vaak een mistroostige tijd. Gelukkig zorgde de muziek voor de broodnodige verluchting. In Zomer in Cervignano gaat de hoofdpersoon met z'n band op tournee naar Italië. Ze zijn daar uitgenodigd door een club met - blijkt ter plekke - niet al te frisse connecties, maar toch kunnen ze er op verschillende plekken optreden. Dankzij de Griekse popster Demis Roussos hebben ze er nog een onverwacht groot succes ook. De romans van Bill Mensema kenmerken zich o.a. door een gretig gebruik van humor. Deze keer gaat Mensema helemaal los. De wat tragische belevenissen van de band zet hij zo om tot een adembenemend en grappig avontuur. Ook andere kenmerken van Mensema's unieke schrijfstijl komen hier weer tot hun recht. Het bijzondere gebruik van dialogen, de slapstickachtige scenes en de toegankelijke formuleringen leiden tot een vlot leesbare roman. 'Vlotteratuur' heeft Bill Mensema zijn stijl genoemd. Dat maakt zijn stem vernieuwend en uniek in de Nederlandse letteren. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Bill Mensema</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[George was hier]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529231/george-was-hier-bill-mensema</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529231/george-was-hier-bill-mensema"/>
@@ -82,6 +71,51 @@
 <p>Dit is 'm dan: het finale deel van Bill Mensema's roemruchte Decade-reeks over opgroeien in de jaren '80. De delen zijn overigens ook uitstekend los van elkaar te lezen. Vlotteratuur noemt Mensema zijn schrijfstijl. Dat betekent dat je op vlotte en humoristische wijze door de avonturen wordt geleid. Ook dit is dus een toegankelijk roman, goed voor een paar uurtjes leesplezier. In Stop Run wordt een punt gezet achter de jaren van onbekommerd leven. Elvira gaat trouwen, Han en Annet verwachten een baby en Bill krijgt een een echte baan. Op het terras bespreken Han en Bill nog eenmaal de toestand in de wereld, het weerbericht en de passerende dames. Maar in het kanaal is intussen ook een lijk gevonden, iets waar de mannen ongewild ook mee te maken krijgen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Bill Mensema</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trash]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529262/trash-bill-mensema</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529262/trash-bill-mensema"/>
+        <updated>2026-12-08T19:13:55.586Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789054529262?aid=kb-online-bibliotheek&sid=24&dts=1796747870320&sig=458f19b094f98b344e64578b29085fec1b71d4ec40d58e27312665c2c71248c7&width=320" alt="Omslag van 'Trash'" title="Omslag van 'Trash'">
+<p>De trashrockband Crimes Of Nature maakt veel indruk tijdens de Grote Prijs van Nederland en wordt zelfs getipt als winnaar. Ook verschijnt elk moment hun elpee Buddha waar veel van wordt verwacht, loopt hun agenda vol met optredens (niet alleen in Nederland) enwordt hun muziek zelfs gedraaid op de Amerikaanse collegeradio. De toekomst ziet er rooskleurig uit voor de band. Toch staan niet alle seinen op groen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Bill Mensema</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seks buiten de lijntjes]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493490260/seks-buiten-de-lijntjes-marc-hendrickx</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493490260/seks-buiten-de-lijntjes-marc-hendrickx"/>
+        <updated>2026-12-09T21:55:44.296Z</updated>
+        <summary type="html"><![CDATA[Op reportage in het vrije seksleven van de Belg]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493490260?aid=kb-online-bibliotheek&sid=24&dts=1796805848665&sig=01be2b6bfee97bc906b17cb9080316830add8d2c5a2478b985ba7d1957475458&width=320" alt="Omslag van 'Seks buiten de lijntjes'" title="Omslag van 'Seks buiten de lijntjes'">
+<p>Op een terras in de Franse naturistenplaats Cap d'Agde raakt de Belgische Marc Hendrickx aan de praat met een groep landgenoten. Ze vertellen hem openhartig waarom ze naar de badplaats komen: om er de seksuele vrijheid te beleven waarover ze thuis zelden praten. Die ontmoeting is het begin van zes jaar onderzoek naar het vrije seksleven van de Belg.</p><p>In 'Seks buiten de lijntjes' neemt Hendrickx de lezer mee naar parenclubs, privéseksfeestjes, gemaskerde bals in de stijl van de film Eyes Wide Shut en de wereld van BDSM. Deelnemers en organisatoren vertellen wat hen aantrekt, welke afspraken ze maken en waar ze hun grenzen trekken. Hun verhalen laten ook zien hoe lastig het kan zijn om tegenover je partner, je vrienden of je collega's open te zijn over wat je verlangt.  Tegen de achtergrond van veranderende seksuele mores stelt Hendrickx een vraag die ook buiten dit milieu herkenbaar is: hoeveel vrijheid gunnen we onszelf en elkaar als het om seks gaat? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Marc Hendrickx</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De laatste bus]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464644777/de-laatste-bus-ronald-van-assen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464644777/de-laatste-bus-ronald-van-assen"/>
+        <updated>2026-12-09T21:55:44.519Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464644777?aid=kb-online-bibliotheek&sid=24&dts=1796804110249&sig=f72981f5ad070146e14e297a550410673b49a9a25149b7c044bc809e400497c4&width=320" alt="Omslag van 'De laatste bus'" title="Omslag van 'De laatste bus'">
+<p>DE LAATSTE BUS rijdt door donkere straten. Hij voert de passagiers mee naar afgelegen oorden en huiveringwekkende verten, waar onheil zich verschuilt in verlaten huizen, duistere harten en donkere zielen. Wraakzuchtige geliefden, nietsvermoedende slachtoffers en psychopathische chauffeurs. De route voert langs opgeheven haltes, niet bestaande lijndiensten, diepe ravijnen en doodlopende wegen. Soms is er geen weg terug. Stap in en ontdek waar de reis begint. Als je durft. AUTEURS Helma Spin, Nicole van der Spek, Wendy Sempels, Roan Botman, Wendy Middelkoop, Miriam Ootjers, Petra van Sinderen, Frans van der Eem, Laura Weterings, Annemieke Taffijn, Alain de Lannoy, Ellen Kusters, Titia Schut, Louise van der Hee, Susanne de Beeld, Pieter de Jong, R.R. Marion, Silke Stofbergen, Miriam Lucia Met een bonusverhaal van Ronald van Assen </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Ronald van Assen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zo is het niet gegaan]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026363603/zo-is-het-niet-gegaan-sarah-easter-collins</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026363603/zo-is-het-niet-gegaan-sarah-easter-collins"/>
+        <updated>2026-12-08T19:13:59.397Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026363603?aid=kb-online-bibliotheek&sid=24&dts=1796746245288&sig=9dc5077b3b5463387863977fb2dcc29f3a92910983d67e9a618ff6be14bf67a7&width=320" alt="Omslag van 'Zo is het niet gegaan'" title="Omslag van 'Zo is het niet gegaan'">
+<p>‘Stel dat er een ander verhaal is, dat op de een of andere manier verborgen ligt onder het verhaal dat ik denk te kennen?’</p><p>Toen Willa nog een tiener was, verdween haar zusje Laika spoorloos. Het is inmiddels vijfentwintig jaar geleden en het enige wat Willa al die tijd op de been heeft gehouden is het geloof dat haar zus nog in le­ven is. Ze ziet Laika overal: in de bus, op feestjes en in drukke straten. Halsstarrig blijft ze naar haar zoeken, verlangend naar het familiegevoel dat ze sinds de verdwijning van Laika kwijt is.</p><p>Dan ontmoet ze tijdens een etentje een vrouw in wie ze écht haar verloren zus meent te herkennen. Wat begint als een informeel diner verandert in een gedenkwaardige avond waarop alles wat Willa over haar leven dacht te weten op losse schroeven komt te staan.</p><p>Zo is het niet gegaan is een meeslepende roman over hoe onze herin­neringen ons vormen en over de leugens die we vertellen om aan ons verleden te ontsnappen.</p><p>'Een meeslepend, beklemmend en wervelend verhaal dat de aard van verlies en trauma verkent, evenals hoe onze herinneringen ons voor de gek kunnen houden. Een geweldig debuut van een veelbelovend talent.' - Karin Slaughter</p><p>‘Zo is het niet gegaan van Sarah Easter Collins is een sterke roman over verlies en verdringing.’ - Margriet</p><p>‘Meeslepend debuut.’ - Zin magazine </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Sarah Easter Collins</name>
         </author>
     </entry>
     <entry>
@@ -107,14 +141,121 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zo is het niet gegaan]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026363603/zo-is-het-niet-gegaan-sarah-easter-collins</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026363603/zo-is-het-niet-gegaan-sarah-easter-collins"/>
-        <updated>2026-12-08T19:13:59.397Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026363603?aid=kb-online-bibliotheek&sid=24&dts=1796746245288&sig=9dc5077b3b5463387863977fb2dcc29f3a92910983d67e9a618ff6be14bf67a7&width=320" alt="Omslag van 'Zo is het niet gegaan'" title="Omslag van 'Zo is het niet gegaan'">
-<p>‘Stel dat er een ander verhaal is, dat op de een of andere manier verborgen ligt onder het verhaal dat ik denk te kennen?’</p><p>Toen Willa nog een tiener was, verdween haar zusje Laika spoorloos. Het is inmiddels vijfentwintig jaar geleden en het enige wat Willa al die tijd op de been heeft gehouden is het geloof dat haar zus nog in le­ven is. Ze ziet Laika overal: in de bus, op feestjes en in drukke straten. Halsstarrig blijft ze naar haar zoeken, verlangend naar het familiegevoel dat ze sinds de verdwijning van Laika kwijt is.</p><p>Dan ontmoet ze tijdens een etentje een vrouw in wie ze écht haar verloren zus meent te herkennen. Wat begint als een informeel diner verandert in een gedenkwaardige avond waarop alles wat Willa over haar leven dacht te weten op losse schroeven komt te staan.</p><p>Zo is het niet gegaan is een meeslepende roman over hoe onze herin­neringen ons vormen en over de leugens die we vertellen om aan ons verleden te ontsnappen.</p><p>'Een meeslepend, beklemmend en wervelend verhaal dat de aard van verlies en trauma verkent, evenals hoe onze herinneringen ons voor de gek kunnen houden. Een geweldig debuut van een veelbelovend talent.' - Karin Slaughter</p><p>‘Zo is het niet gegaan van Sarah Easter Collins is een sterke roman over verlies en verdringing.’ - Margriet</p><p>‘Meeslepend debuut.’ - Zin magazine </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Eet jezelf gelukkig]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026365485/eet-jezelf-gelukkig-inge-van-der-wurff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026365485/eet-jezelf-gelukkig-inge-van-der-wurff"/>
+        <updated>2026-12-09T21:55:44.753Z</updated>
+        <summary type="html"><![CDATA[Waarom je goed voelen begint bij wat je eet]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026365485?aid=kb-online-bibliotheek&sid=24&dts=1796816372222&sig=a252eaa02386f02c80d69df30ef15b42e3234ac263da382cc472f1558df87864&width=320" alt="Omslag van 'Eet jezelf gelukkig'" title="Omslag van 'Eet jezelf gelukkig'">
+<p>Wetenschappelijk bewezen: gezond eten maakt gelukkig. Een ingewikkeld dieet is niet nodig om je energieker, lichter én vrolijker te voelen!</p><p></p><p> Hoe eet je nu écht – bewezen - gezond? Welke voedingsproducten kies je, hoeveel eetmomenten op een dag zijn ideaal en hoe zit het met snacken en vasten? Dr. Inge van der Wurff deelt de laatste wetenschappelijke inzichten over gezond eten én legt helder en praktisch uit hoe gezonde eetgewoonten je darmflora én je gemoedstoestand verbeteren.</p><p>Want wat je eet heeft direct invloed op álles wat er gebeurt in je lichaam, inclusief je brein. Het goede nieuws is dat je geen ingewikkeld en kostbaar dieet hoeft te volgen om je lichamelijk en geestelijk beter te voelen. Je hoeft alleen maar gezonder te gaan eten.</p><p>Dit boek zit boordevol praktische, haalbare tips; je hoeft geen kilo’s gojibessen en een dozijn gembershots in te slaan of urenlang in de keuken te staan. Een paar positieve veranderingen hebben al een groots effect. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Sarah Easter Collins</name>
+            <name>Inge van der Wurff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De toverlantaarn van verloren herinneringen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026370168/de-toverlantaarn-van-verloren-herinneringen-sanaka-hiiragi</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026370168/de-toverlantaarn-van-verloren-herinneringen-sanaka-hiiragi"/>
+        <updated>2026-12-09T21:55:44.982Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026370168?aid=kb-online-bibliotheek&sid=24&dts=1796803739873&sig=c4dff190357128ae9e7b5e901d0dbc04a7c2c304a145533da8279a18aa152027&width=320" alt="Omslag van 'De toverlantaarn van verloren herinneringen'" title="Omslag van 'De toverlantaarn van verloren herinneringen'">
+<p>In de bergen tussen deze wereld en de volgende ligt een kleine fotostudio. Iedereen die langskomt heeft nog één taak te volbrengen voordat ze het eind van hun leven bereiken: uit een stapel foto's van hun leven moeten ze de belangrijkste uitzoeken om een toverlantaarn mee te maken. Terwijl hun dierbaarste herinneringen aan hen voorbij flitsen, worden ze begeleid naar een andere wereld. Onder hen de 92-jarige Hatsue, die veel meer was dan alleen een schooljuf, de criminele Waniguchi, die meer mededogen had dan iedereen dacht, en Mitsuru, een meisje dat nog vecht voor haar leven. De toverlantaarn van verloren herinneringen is een ontroerende,wijze Japanse vertelling over de mensen die ons vormen en de momenten die ons veranderen. 'Meditatieve roman over hoe kleine gebeurtenissen de loop van een leven kunnen beïnvloeden.' – Kirkus Reviews </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Sanaka Hiiragi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Een Palestijns diner]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026373671/een-palestijns-diner-umayya-abu-hanna</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026373671/een-palestijns-diner-umayya-abu-hanna"/>
+        <updated>2026-12-09T21:55:45.203Z</updated>
+        <summary type="html"><![CDATA[Een geschiedenis in verhalen en gerechten]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026373671?aid=kb-online-bibliotheek&sid=24&dts=1796804813793&sig=60a3f88a595a093c8a834392b8b99eaa2ac53a3899363c25b58c0f5f0beff56d&width=320" alt="Omslag van 'Een Palestijns diner'" title="Omslag van 'Een Palestijns diner'">
+<p>In Een Palestijns diner neemt Umayya Abu-Hanna ons mee op een reis door de lange, rijke geschiedenis van Palestina en de Palestijnse keuken. Ze haalt herinneringen op aan onder meer de kerstdiners uit haar jeugd, met haar familie in de stad Haifa en Nazareth. Ze laat zien dat in haar cultuur weinig zo'n grote rol speelt als eten en tijd doorbrengen met familie en vrienden. De gerechten, bereid volgens eeuwenoude tradities, zijn gevarieerd en grotendeels vegetarisch.  'Dit boek is gemaakt door Palestijnse vrouwen die hun erfgoed doorgeven via woorden, recepten en verhalen. Het is een levend archief van herinneringen, veerkracht en verbondenheid.'– Sami Tamimi </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Umayya Abu-Hanna</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De pleegzoon]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026365928/de-pleegzoon-lydia-rood</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026365928/de-pleegzoon-lydia-rood"/>
+        <updated>2026-12-09T21:55:45.407Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026365928?aid=kb-online-bibliotheek&sid=24&dts=1796804520629&sig=dcacfc92f0de49a7683442b2c96f6316c87be8b6fc1c51e6e320f76e1d5af662&width=320" alt="Omslag van 'De pleegzoon'" title="Omslag van 'De pleegzoon'">
+<p>1415. Marie d’Harcourt beseft dat haar rol is uitgespeeld nu ze haar man Reinald, hertog van Gelre, geen kinderen heeft kunnen schenken. De hertogin vindt troost bij haar pleegzoon Arnold, maar wat als Reinald haar verstoot? Haar zekerheden worden nog meer aan het wankelen gebracht als haar Normandische familie ten prooi valt aan de oorlogszuchtige Engelsen. Er zit maar één ding op: ze moet zich op bestuurlijk vlak onmisbaar maken. Met bezieling stort ze zich op de opvoeding van de jonge Arnold, want waarom zou hij geen rol kunnen spelen in het hertogdom? Maar Marie heeft machtige tegenstrevers, onder wie Reinald zelf.</p><p>‘Prachtige, zeer goed gedocumenteerde historische roman.’ – NRC over Turkenliefje</p><p>‘Voortreffelijke roman, vol intriges rond het middeleeuwse hof van Gelre.’ – Nederlands Dagblad over De maagd van Rosendael </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lydia Rood</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[En garde]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026368592/en-garde-lianne-damen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026368592/en-garde-lianne-damen"/>
+        <updated>2026-12-09T21:55:45.625Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026368592?aid=kb-online-bibliotheek&sid=24&dts=1796803802321&sig=8e33756123cd4e41d4a4cb412b84306189d1795900c364ad94f01d056e41a0af&width=320" alt="Omslag van 'En garde'" title="Omslag van 'En garde'">
+<p>Het meeslepende verhaal van een trans vrouw avant la lettre.  Parijs, 1756. In de koets op weg naar het hof van tsarina Elisabeth van Rusland voelt Chevalier d’Éon dat zijn leven eindelijk richting heeft gekregen. d’Éon is altijd een buitenbeentje geweest en is voortdurend op zijn hoede. Zijn frêle postuur en bedachtzame houding wekken zowel fascinatie als agressie van zijn omgeving op. Met buitengewone kennis en als vaardig schermer weet d’Éon desondanks de aandacht van de Franse koning te trekken en wordt hij als diplomaat en als spion belast met belangrijke buitenlandse missies. Zijn talent om zich moeiteloos te bewegen onder de machtigen der aarde en de intellectuele elite is spraakmakend.Wanneer d’Éon ook buiten gemaskerde bals voor vrouw wordt aangezien, krijgt ze het in het publieke leven steeds lastiger. Zodra de buitenwereld haar beschouwt als de vrouw die ze zich altijd al voelde, kan d’Éon onmogelijk standhouden in een mannenwereld. Door de naderende Franse Revolutie worden al haar zekerheden nog meer aan het wankelen gebracht en ze ziet zich genoodzaakt opnieuw de strijd aan te gaan.  En garde is het ongelooflijke verhaal van een vrouw die als man geboren werd in een tijd waarin transseksualiteit nog geen naam had, tegen de achtergrond van het roerige Europa van de verlichting.</p><p>'Een hele mooie historische roman' - Albert Verlinde </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lianne Damen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wat is geluk?]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371431/wat-is-geluk--pomnyun-sunim</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371431/wat-is-geluk--pomnyun-sunim"/>
+        <updated>2026-12-09T21:55:45.847Z</updated>
+        <summary type="html"><![CDATA[Vind innerlijke rust door je te concentreren op dat wat je wel kunt beïnvloeden]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026371431?aid=kb-online-bibliotheek&sid=24&dts=1796805151406&sig=f5ac3f985bde813da4f4e846b2501590f88d22d75cfefd3e23bd1696a64b984e&width=320" alt="Omslag van 'Wat is geluk?'" title="Omslag van 'Wat is geluk?'">
+<p>In deze inspirerende gids leert Pomnyun Sunim je meester te worden van je eigen geluk. Daarbij gaat hij in op onderwerpen als lijden, angst, spijt en succes. Zijn advies is pragmatisch en oprecht, met herkenbare voorbeelden en zonder oordeel. Hij bespreekt menselijk lijden – vaak zelf veroorzaakt – en hoe we stress, onzekerheden en angsten in onze moderne wereld kunnen overwinnen in ons streven naar geluk. Zoals hij zeer terecht zegt: 'Rijkdom, werk, roem, familie, vrienden, of het gebrek daaraan, zijn niet de oorzaak van lijden, noch zijn ze de ingrediënten voor geluk.' Deze gids biedt houvast op weg naar innerlijke rust in een hectische wereld, met aandacht voor jezelf en vooral voor de ander. 'Niemand buiten mijzelf is verantwoordelijk voor mijn geluk of ongeluk.' – wijsheid van Boeddha </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Pomnyun Sunim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Houris]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026370847/houris-kamel-daoud</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026370847/houris-kamel-daoud"/>
+        <updated>2026-12-09T21:55:46.079Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026370847?aid=kb-online-bibliotheek&sid=24&dts=1796805206429&sig=c96d216deedf484c31d1a397156530d70a69d7e5305be12508c7d0cce0b6dbee&width=320" alt="Omslag van 'Houris'" title="Omslag van 'Houris'">
+<p>De Algerijnse Aube heeft de onafhankelijkheidsoorlog van eind jaren vijftig niet meegemaakt, maar die oorlog wordt niet vergeten in haar land. Over de burgeroorlog van de jaren negentig die ze wél meemaakte, zwijgt iedereen uit angst voor vervolging.  Die oorlog is echter in haar lichaam gekerfd: ze heeft een litteken in haar hals als gevolg van doorgesneden stembanden. Aube kan haar verhaal daardoor alleen in gedachten aan haar nog ongeboren dochter vertellen. Maar kun je leven geven als het je zelf bijna ontnomen is? Deze roman heeft de Prix Goncourt 2024 gewonnen.  'Een onvergetelijke ode aan iedere vrouw die, toen en nu waar en ook ter wereld, de mond wordt gesnoerd.' – NRC </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Kamel Daoud</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Naar de bomen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371585/naar-de-bomen-ella-maria-nutti</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371585/naar-de-bomen-ella-maria-nutti"/>
+        <updated>2026-12-09T21:55:46.285Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026371585?aid=kb-online-bibliotheek&sid=24&dts=1796804996481&sig=c91a9cf4015859d9663afdbe7ba759fa12a8ac0f2e8a497b061e2a2046edadfc&width=320" alt="Omslag van 'Naar de bomen'" title="Omslag van 'Naar de bomen'">
+<p>Een dochter gaat met haar vader naar de uitgestrekte wildernis van Noord-Zweden om te helpen de rendierkudde te voeden. Dan gaat de sneeuwscooter kapot. Omdat er een sneeuwstorm op komst is, wandelen ze naar de dichtstbijzijnde hut. Tijdens deze trektocht vraagt de dochter zich af waarom ze zich anders tot de omgeving verhoudt dan haar vader. Hij weet zoveel over de natuur, vanwege zijn Sami-bloed, maar heeft die kennis nooit met haar gedeeld. De stilte tussen hen werd altijd gevuld door de radio, andere mensen of de rendieren die aandacht nodig hebben. Maar in dat hutje tijdens de zware storm moeten ze erkennen wat ze nooit eerder hardop hebben gezegd. 'Het gebeurt zelden dat ik een nieuw talent ontdek dat ik wil blijven volgen. Nutti's stijl is heerlijk.' – Expressen </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Ella-Maria Nutti</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De ramp met de Phoenix]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026368530/de-ramp-met-de-phoenix-joske-meerdink</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026368530/de-ramp-met-de-phoenix-joske-meerdink"/>
+        <updated>2026-12-09T21:55:46.513Z</updated>
+        <summary type="html"><![CDATA[Op zoek naar het verhaal achter 'de Titanic van de Achterhoek']]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026368530?aid=kb-online-bibliotheek&sid=24&dts=1796804395336&sig=a370671e4f7b01ee2d27c9ef4114ce358cdb409c98b067c0e9900bd319ad9162&width=320" alt="Omslag van 'De ramp met de Phoenix'" title="Omslag van 'De ramp met de Phoenix'">
+<p>21 november 1847, Lake Michigan. Op de SS Phoenix breekt brand uit. Van de ongeveer 250 opvarenden – grotendeels migranten uit deAchterhoek – overleven slechts 47 de ramp. Als Joske Meerdink, geboren en getogen in Winterswijk, per toeval stuit op een gedenkteken voor de scheepsramp, vraagt ze zich af: hoe kan het dat ik hier nog nooit van heb gehoord? Wat is er destijds precies gebeurd? Wat hadden al die Nederlanders daar te zoeken? En zat er eigenlijk familie van mij op dat schip? De zoektocht brengt Joske naar de VS. Ze ontmoet nazaten van de overlevenden en bezoekt de rampplek, waar een mysterieus voorwerp op de bodem van het meer ligt. Nieuwsgierig en bezield vertelt ze het verhaal van een vergeten ramp, die zijn sporen nalaat in het heden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Joske Meerdink</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Van hoop naar actie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026369940/van-hoop-naar-actie-sanna-marin</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026369940/van-hoop-naar-actie-sanna-marin"/>
+        <updated>2026-12-09T21:55:46.750Z</updated>
+        <summary type="html"><![CDATA[Memoir van de Finse ex-premier over moed en leiderschap]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026369940?aid=kb-online-bibliotheek&sid=24&dts=1796803360925&sig=b4d22705bdc7d3470102b097b25959f7d132fabaf0f6709b8c623c16e0feb65e&width=320" alt="Omslag van 'Van hoop naar actie'" title="Omslag van 'Van hoop naar actie'">
+<p>Sanna Marin, al op haar 34ste premier van Finland, trok internationale aandacht met haar progressieve ideeën en doortastende optreden ten tijde van grote crises. Ook kende haar premierschap een aantal historische mijlpalen, waaronder toetreding tot de NAVO, de snelste procedure ooit. Ze beschrijft haar politieke bestaan en hoe ze omging met het feit dat haar privéleven openbaar werd, zoals bij het 'dansincident', dat een mediastorm ontketende waarna vrouwen als Hillary Clinton en Alexandria Ocasio-Cortez hun steun aan haar uitspraken. Van hoop naar actie is meer dan een memoir, het is een oproep tot actie. Marins verhaal bewijst dat we de wereld wél kunnen veranderen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Sanna Marin</name>
+        </author>
+        <author>
+            <name>Marlies Weyergang</name>
         </author>
     </entry>
     <entry>
@@ -130,219 +271,88 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Vage beloften]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225230/vage-beloften-anita-str%C3%B8m</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225230/vage-beloften-anita-str%C3%B8m"/>
-        <updated>2026-12-07T20:24:54.016Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776225230?aid=kb-online-bibliotheek&sid=24&dts=1796653195430&sig=080ce902657c888a4f76ea94d69666e9a9b5423e58a47db5e0b85d5b85176ac2&width=320" alt="Omslag van 'Vage beloften'" title="Omslag van 'Vage beloften'">
-<p>Trondheim, 1919. In een poging uit de handen van de politie te blijven, reist Sofie naar het chique Grand Hotel in Zweden. Ze maakt van de gelegenheid gebruik om te herstellen van haar fysieke ongemakken, en stuit bovendien op een gelegenheid om eindelijk wraak te nemen op Margrete en Jonas. Tegelijkertijd haalt Laura de banden aan met een oude bekende. Maar wat voor haar een weldadige onderbreking van het dagelijks leven had moeten zijn, wordt verstoord door een hartverscheurende ontdekking, opgediept uit een kist vol oude herinneringen. Vage beloften is het vijftiende boek in de schitterende serie Vroedvrouw in Nidaros, over de jonge Margrete die menig lot in haar handen houdt. Het is een hartverwarmend verhaal over het wel en wee in statige herenhuizen en slapeloze nachten op de verlosgang van de kraamkliniek, over verlangen en liefde, en over de keuzes van het hart die noodlottige gevolgen kunnen hebben voor de toekomst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Maar jij bent een goeie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371981/maar-jij-bent-een-goeie-sofyan-mbarki</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371981/maar-jij-bent-een-goeie-sofyan-mbarki"/>
+        <updated>2026-12-09T21:55:46.975Z</updated>
+        <summary type="html"><![CDATA[Hoe Nederland het beste uit zichzelf kan halen]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026371981?aid=kb-online-bibliotheek&sid=24&dts=1796804866236&sig=7806cdbdd6d24ea683b69e55abd5ca68d244c2ebec8bb9eb5d33b703ad030fa5&width=320" alt="Omslag van 'Maar jij bent een goeie'" title="Omslag van 'Maar jij bent een goeie'">
+<p>Voor de klas, in de jeugdgevangenis, op de taxi en in de lokale politiek: Sofyan Mbarki heeft al zijn hele leven te maken met de sociale pijn die migratie en de discussie daarover veroorzaken.</p><p>Zo zetten landelijke politici Nederlanders met een migratieachtergrond, die elke dag bijdragen aan onze maatschappij en onze welvaart, bijna achteloos weg als ‘het integratieprobleem’. Ondertussen komen diezelfde politici nauwelijks tot concrete veranderingen. Tegelijkertijd krijgen Nederlanders zonder migratieachtergrond die in armoede leven te horen dat ze ‘wit-privilege’ hebben. Terwijl oplossingen wel degelijk mogelijk zijn. Mbarki kraakt harde noten over onze verslaving aan goedkope arbeid, over het overeind houden van achterhaalde industrieën en over simplistische ideeën over wanneer je erbij hoort.</p><p>Over 'Maar jij bent een goeie':</p><p>‘Het idee van “een goeie zijn” is de geniepigste vorm van gaslighten. Mbarki rekent ermee af en geeft inzicht in de overwegingen die elk migrantenkind moet maken om hier een plek te vinden.’ – Sylvana Simons</p><p>‘Een indrukwekkend betoog. Mbarki deelt zijn verfrissende kijk op het uitgelubberde en misbruikte begrip “integratie”. Een helend boek dat verdeeldheid en angst voor ‘de Ander’ ontkracht. Wees niet bang en lees het verdomme.’ – Adriaan van Dis</p><p>‘Sofyan Mbarki behoort tot de scherpste, meest bevlogen stemmen van Amsterdam. Hij is een groot licht dat helder schijnt op wat ertoe doet. Zijn ontroerend mooie verhaal heb ik in één adem uitgelezen. Iqra! Lees ’t!’ – Mano Bouzamour</p><p>‘Dit boek is fascinerend. Ik heb het met heel veel plezier gelezen’ - Twan Huys, Buitenhof</p><p>‘Een Amsterdamse PvdA-wethouder met street credibility’ - Het Financieele Dagblad </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Anita Strøm</name>
+            <name>Sofyan Mbarki</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Een nieuwe dag]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225100/een-nieuwe-dag-anita-str%C3%B8m</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225100/een-nieuwe-dag-anita-str%C3%B8m"/>
-        <updated>2026-12-07T20:24:54.228Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776225100?aid=kb-online-bibliotheek&sid=24&dts=1796653220896&sig=5e27151989b5aba47fd4b7214ff2487cf33fb68372ff1b27cf6654a6980d50ef&width=320" alt="Omslag van 'Een nieuwe dag'" title="Omslag van 'Een nieuwe dag'">
-<p>Trondheim, 1919. De familie Storsve heeft een vreselijk verlies geleden en nu dreigt een onverwacht bezoek hen te verscheuren. Kunnen ze elkaar en enkele cruciale, verdwenen documenten terugvinden voordat het te laat is? Tegelijkertijd leiden een ontmoeting tussen minnaars in de kelder van de kraamkliniek, en de roekeloze hantering van morfine door een hooghartige verpleegster, ertoe dat Gustav een gevangenisstraf riskeert. Een nieuwe dag is het elfde boek in de schitterende serie Vroedvrouw in Nidaros, over de jonge Margrete die menig lot in haar handen houdt. Het is een hartverwarmend verhaal over het wel en wee in statige herenhuizen en slapeloze nachten op de verlosgang van de kraamkliniek, over verlangen en liefde, en over de keuzes van het hart die noodlottige gevolgen kunnen hebben voor de toekomst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De formule]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026366116/de-formule-ivo-pakvis</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026366116/de-formule-ivo-pakvis"/>
+        <updated>2026-12-09T21:55:47.208Z</updated>
+        <summary type="html"><![CDATA[Het geheim achter de succesvolste Formule 1-teams]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026366116?aid=kb-online-bibliotheek&sid=24&dts=1796809553765&sig=608468b5599d4da908919dbd92f8d0e89f19376d09d119242a0b52458431214e&width=320" alt="Omslag van 'De formule'" title="Omslag van 'De formule'">
+<p>Succes in de Formule 1 is nooit het gevolg van één geniale coureur of één briljant ontwerp. Het ontstaat in vergaderkamers, fabrieken, simulaties en op momenten waarop één verkeerde beslissing alles kan laten ontsporen. In De Formule onderzoeken Ivo Pakvis en Stijn Keuris hoe teams winnen, dominant worden en het vervolgens weer kwijtraken. Aan de hand van de grootste namen uit de recente sportgeschiedenis laten zij zien hoe cultuur, leiderschap, techniek en menselijk gedrag samen bepalen wie vooraan rijdt en wie structureel tekort komt. Waarom sommige teams blijven winnen, zelfs als de regels veranderen. En waarom anderen, ondanks talent en middelen, steeds opnieuw struikelen. Het is een verhaal over macht, innovatie, angst, vertrouwen en timing in de snelste sport ter wereld. De Formule laat zien dat winnen in de Formule 1 geen mysterie is, maar ook nooit vanzelfsprekend. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Anita Strøm</name>
+            <name>Ivo Pakvis</name>
+        </author>
+        <author>
+            <name>Stijn Keuris</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Veroverd Hart]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002047/veroverd-hart-heather-mccollum</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002047/veroverd-hart-heather-mccollum"/>
-        <updated>2026-12-07T20:24:54.425Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788744002047?aid=kb-online-bibliotheek&sid=24&dts=1796660386017&sig=535569674370fc81365b8d15306143c5edf8f6bd3073d8fd36a865a052495254&width=320" alt="Omslag van 'Veroverd Hart'" title="Omslag van 'Veroverd Hart'">
-<p>Samen met haar paard en enorme wolf is genezeres Meg Boswell op de vlucht. Gewapend met haar boog, en met haar moeders raadselachtige medicijndagboek op zak, galoppeert ze noordwaarts op weg naar haar vrijheid. Maar de man die haar moeder valselijk had beticht van hekserij zit haar op de hielen. Haar genezende krachten hangen als een vloek over haar. Meg weet dat ze op de brandstapel zal eindigen als ze gevangen wordt genomen, net zoals haar moeder. De winterse wind slaat genadeloos toe in de Hooglanden, wat hoofdman Caden MacBain dwingt om zijn wanhoopsplan in gang te zetten. Om zijn clan voor de hongerdood te behoeden, is hij zelfs bereid een onschuldige vrouw als onderhandelingsmiddel in te zetten. Maar Meg is niet wie Caden denkt. Als ze een man doodt uit zelfbescherming moet hij een keuze maken: zijn verantwoordelijkheden of haar leven. Hij heeft haar gevangen genomen om vrede af te dwingen, maar met haar kracht en moed heeft zij Cadens hart veroverd. Highland Hearts is een historische romantasy-reeks, die zich afspeelt in de 16e eeuw in de Schotse Hooglanden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Een kerst voor in de boeken]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047213413/een-kerst-voor-in-de-boeken-eveline-heijnen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047213413/een-kerst-voor-in-de-boeken-eveline-heijnen"/>
+        <updated>2026-12-09T21:55:47.431Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047213413?aid=kb-online-bibliotheek&sid=24&dts=1796806588077&sig=3677473b00e618045439da0b9ec002190291d9bd0b073a77d7e2b9a6f8f3cd29&width=320" alt="Omslag van 'Een kerst voor in de boeken'" title="Omslag van 'Een kerst voor in de boeken'">
+<p>Wanneer Katie terugkeert naar de boekwinkel uit haar jeugd wil ze maar één ding: haar eigen boekpresentatie vieren op de plek die altijd als thuis voelde. Maar de knappe én chagrijnige nieuwe eigenaar maakt meteen duidelijk dat hij geen tijd heeft voor signeersessies, kerstgevoel of dromerige schrijvers. Tobias probeert de geliefde, maar noodlijdende boekwinkel van zijn zieke vader overeind te houden, ondanks torenhoge schulden en het kleine detail dat hij zelf geen lezer is. Katie ziet precies wat er ontbreekt: warmte, sfeer en liefde voor verhalen. Dus sluit ze een deal met hem: zij blaast de winkel wat nieuw leven in, hij geeft haar de kans haar feest te organiseren. Over precies 24 dagen, op kerstavond, loopt hun afspraak af.  Terwijl buiten de lichtjes fonkelen, ontdekken Katie en Tobias dat niet alle verhalen verlopen zoals je ze van tevoren bedenkt. Sommige ontstaan juist tussen de regels door. En soms is één kerst genoeg om een nieuw hoofdstuk te beginnen. Een kerst voor in de boeken is een hartverwarmende kerstroman over liefde, verlies en de magie van boeken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Heather McCollum</name>
+            <name>Eveline Heijnen</name>
+        </author>
+        <author>
+            <name>Madelon van Tilborg</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dodelijk recept]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776228491/dodelijk-recept-karen-ann-hopkins</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776228491/dodelijk-recept-karen-ann-hopkins"/>
-        <updated>2026-12-07T20:24:54.643Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776228491?aid=kb-online-bibliotheek&sid=24&dts=1796654006648&sig=2fb6d3da9852df798799c1ab785e46b772aa038b0e62682724f95d5e321fe003&width=320" alt="Omslag van 'Dodelijk recept'" title="Omslag van 'Dodelijk recept'">
-<p>Net wanneer sheriff Serenity Adams denkt dat het leven weer zijn gewone gang begint te gaan, wordt Blood Rock opgeschrikt door de dood van een jonge, zwangere amish-vrouw. Is het een noodlottig toeval… of moord? Serenity en haar ex-amish vriend Daniel Bachman moeten de duistere geheimen ontrafelen van de nieuwe, sjamaanachtige genezer die zijn intrek heeft genomen in het stadje. Maar Serenity heeft zelf ook haar geheimen, en zolang Daniel en zij hun problemen niet oplossen, vormt een vrouw uit Daniels verleden een ernstig gevaar voor hun relatie. Hoe dieper ze doordringt in de mysterieuze wereld van de kruidengeneeskunde, handoplegging en andere bijzondere genezingsrituelen uit de amish-cultuur, hoe meer Serenity zich afvraagt of wonderen echt bestaan. Wat ze met eigen ogen ziet, lijkt bijna te ongelooflijk om waar te zijn. In dit meeslepende derde deel van De amish-moorden worden overtuigingen op de proef gesteld, komt een manier van leven ter discussie te staan en duiken er lang bewaarde familiegeheimen op – met gevolgen voor alle betrokkenen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Ja, ik wil (misschien)]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047211907/ja--ik-wil--misschien--denise-meijer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047211907/ja--ik-wil--misschien--denise-meijer"/>
+        <updated>2026-12-09T21:55:47.621Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047211907?aid=kb-online-bibliotheek&sid=24&dts=1796804868360&sig=fec00a75053a8663974419641e347c34374cb665b70c00d21fc71ea847cc9142&width=320" alt="Omslag van 'Ja, ik wil (misschien)'" title="Omslag van 'Ja, ik wil (misschien)'">
+<p>Ella en Jess zijn tegenpolen, maar één ding hebben ze gemeen: pech in de liefde. Jess blijft hopeloos verliefd op haar ex en bij Ella schiet het ook niet op. Maar dan ontmoet ze Quinten en gaat alles opeens héél snel. Als Ella plotseling aankondigt te gaan trouwen, lopen de spanningen tussen de zussen hoog op, tot alles tot een onverwachte botsing komt. 'Ja, ik wil. (misschien)' is een meeslepende feelgoodroman over liefde die was, liefde die had kunnen zijn, en liefde die nog moet komen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Karen Ann Hopkins</name>
+            <name>Denise Meijer</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De redder]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776226589/de-redder-kristin-s--%C3%A5lovsrud</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776226589/de-redder-kristin-s--%C3%A5lovsrud"/>
-        <updated>2026-12-07T20:24:54.833Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776226589?aid=kb-online-bibliotheek&sid=24&dts=1796653070833&sig=5b1483587bf66fd148b231d363635b18eb90ec65fcbcf644175ec71a79ca9386&width=320" alt="Omslag van 'De redder'" title="Omslag van 'De redder'">
-<p>Judith staat op het punt te verdrinken en kan niet om hulp roepen. Haar enige hoop is dat iemand haar opmerkt voordat het te laat is, maar Eivor heeft alleen maar oog voor Kåre Andersen. Kari wordt verscheurd tussen haar rol als moeder en die van verzetsstrijdster. Moet ze wel het risico nemen om gearresteerd te worden nu ze de kleine Haakon heeft? Het zijn de jaren ’40, de oorlog raast door Europa. In het Noorse stadje Lillestrøm wonen de drie vriendinnen Eivor, Judith en Kari. Al van kleins af aan zijn ze onafscheidelijk, ondanks hun verschillende achtergronden: Eivor is de dochter van een machtig zakenman, Kari komt uit de arbeidersklasse en Judith is Joods. Verschillen die tot dan toe geen betekenis hadden, drijven hen – nu de oorlog ook in Noorwegen is gearriveerd – stilletjes aan uit elkaar. Bloemen en bloed volgt drie Noorse jonge vrouwen tijdens de Tweede Wereldoorlog. In oorlog en liefde wordt hun vriendschap op de proef gesteld. De Redder is het vijfde deel in de serie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Achtentwintig letters]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026372360/achtentwintig-letters-rashid-novaire</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026372360/achtentwintig-letters-rashid-novaire"/>
+        <updated>2026-12-09T21:55:47.841Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026372360?aid=kb-online-bibliotheek&sid=24&dts=1796806441319&sig=336458d6a6300af15d0166f877cb73773f0b3d0232b1dc22ae83350e0cf041c0&width=320" alt="Omslag van 'Achtentwintig letters'" title="Omslag van 'Achtentwintig letters'">
+<p>‘Waarom zijn engelen eigenlijk allemaal wit?’ wil Jibril van der Woude als kleine jongen van zijn Marokkaanse vader weten. Als Marouan Mbarek zijn zoon een zwart engeltje noemt, is het of Jibril voor het eerst verbonden raakt met de geschiedenis van zijn voorouders. Een geschiedenis van slavernij, van de gedwongen reis van West-Afrika naar de Maghreb, maar ook van trouw aan de sultan van Marokko, die zich met slaafgemaakte mensen omringde. Als jongvolwassene raakt Jibril in de war, en na een opname vanwege een psychose hoort hij dat zijn vader is verdwenen in Marokko. Hij besluit hem te gaan zoeken. Die reis zal hem vleugels geven. Wat hij over zijn voorouders ontdekt herinnert hem eraan dat hij ooit de achtentwintig letters van het Arabische alfabet leerde, voor hij ze vergat. Zijn zoektocht, die leidt naar het hart van het Rifgebergte, is niet alleen een spiegel: het blijkt een nieuw begin. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Kristin S. Ålovsrud</name>
+            <name>Rashid Novaire</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De Duivel van Dunakin Castle]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002122/de-duivel-van-dunakin-castle-heather-mccollum</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002122/de-duivel-van-dunakin-castle-heather-mccollum"/>
-        <updated>2026-12-07T20:24:55.028Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788744002122?aid=kb-online-bibliotheek&sid=24&dts=1796662161478&sig=483d3e5c10784e854f3161027a3c62b4876a5927f9215419023704cb5f1e5f2c&width=320" alt="Omslag van 'De Duivel van Dunakin Castle'" title="Omslag van 'De Duivel van Dunakin Castle'">
-<p>De Engelse Grace Ellington heeft een goed leven opgebouwd in de Schotse Hooglanden en behandelt de inwoners van Aros met geneeskrachtige kruiden en drankjes – maar ze verlangt naar haar eigen avontuur. Wanneer Grace de kans krijgt om naar het noorden te reizen om Mairi MacNeil te helpen bij haar bevalling, grijpt ze die met beide handen aan. Kort na haar vertrek neemt het avontuur een drastische wending wanneer Grace tijdens een hevige sneeuwstorm wordt gered van een roedel hongerige wolven door de angstaanjagende krijger Keir Mackinnon, de broer van de heer van Dunakin Castle. Samen zoeken ze beschutting in een hut in het bos, en terwijl ze bijkomen en wachten tot de storm gaat liggen, bedenkt Keir een plan om zijn zieke neef te redden: hij zal Grace meenemen naar Dunakin Castle, of ze dat nu wil of niet. En Grace moet bepalen of de man bij wie ze gevangen zit het grootste avontuur van haar leven is, of een duivel in vermomming. De Duivel van Dunakin Castle is het vierde en laatste boek in de HIGHLAND ISLES-serie, een romantische, historische saga die zich afspeelt tussen traditionele clans op de Schotse eilanden in de 16e eeuw. In deze boekenreeks worden de wateren overgestoken tussen de trotse, gespierde stamhoofden die op de eilanden wonen, en onderweg stuiten we op edele avonturiers, bruidsschatten van Engelse jonkvrouwen, allianties, intriges, vurig verlangen en hartstochtelijke liefde. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Moord in de Upper East Side]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047212973/moord-in-de-upper-east-side-gigi-waldorf</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047212973/moord-in-de-upper-east-side-gigi-waldorf"/>
+        <updated>2026-12-09T21:55:48.034Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047212973?aid=kb-online-bibliotheek&sid=24&dts=1796807490578&sig=e0f0b507613f86a664cb3fa0644ade0e386ae790c1f81c00d579790d81796d42&width=320" alt="Omslag van 'Moord in de Upper East Side'" title="Omslag van 'Moord in de Upper East Side'">
+<p>2016. Hannah Miller begint aan haar laatste jaar op de prestigieuze Prescott Academy tussen de ultrarijken van de Upper East Side. Hier telt maar één ding: blijf uit de buurt van Queen Bees Madison DuPont en Elle Harrington. Zeker voor Hannah, want zonder rijke ouders is zij toch al een doelwit. 2026. De oud-leerlingen van de Academy komen weer bij elkaar op een benefietgala – georganiseerd door Queen Bee Madison. Maar het met champagne overladen feest ontaardt in chaos als zij dood wordt aangetroffen. Iedereen wijst naar Hannah, die niet eens op het gala had moeten zijn. Hannah moet de geheimen van de ultrarijken onthullen om zichzelf vrij te spreken, geheimen die zij koste wat kost verborgen willen houden. Deze schandalige thriller is perfect voor de fans van 'Gossip Girl' en 'The White Lotus'. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Heather McCollum</name>
+            <name>Gigi Waldorf</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gevaarlijk vuur]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788744000661/gevaarlijk-vuur-dorthe-erichsen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788744000661/gevaarlijk-vuur-dorthe-erichsen"/>
-        <updated>2026-12-07T20:24:55.210Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788744000661?aid=kb-online-bibliotheek&sid=24&dts=1796652830220&sig=e5b7f1afdc738441d4f6a19fb3081bfa617d323b696f20d452eaa4590f601b21&width=320" alt="Omslag van 'Gevaarlijk vuur'" title="Omslag van 'Gevaarlijk vuur'">
-<p>Romantiek op de zomerboerderij en het leven van de arbeiders in Hallingdal. Svartlia, 1905. Ingebjørg grijpt elke kans aan om bij Elias te zijn, maar tegelijkertijd is ze erg in de war omdat hij zo veranderlijk is. Waarom kan hij nooit vertellen wat hij heeft gedaan of wat zijn plannen zijn? Al die geheimen doen haar het ergste vermoeden, en het wordt er niet beter op wanneer ze hoort wat haar vader heeft gezien. Gevaarlijk vuur is het derde deel van de meeslepende Gouden Bergen-serie van Dorthe Erichsen. Een verhaal over liefde, familiegeheimen en vriendschappen op de steile Noorse hellingen aan het prille begin van de 20e eeuw. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Eilandgeluk]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047213383/eilandgeluk-nadya-viegas</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047213383/eilandgeluk-nadya-viegas"/>
+        <updated>2026-12-09T21:55:48.251Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047213383?aid=kb-online-bibliotheek&sid=24&dts=1796806035689&sig=89c8dcc0ed21f07e1d07903baf6b1bca2316f360ff3c9c04f43e5569a4c1fdad&width=320" alt="Omslag van 'Eilandgeluk'" title="Omslag van 'Eilandgeluk'">
+<p>Wanneer Malini erachter komt dat haar vader al jarenlang contact met haar zoekt, besluit ze op reis te gaan naar Sri Lanka om haar roots te verkennen.  Terwijl Malini zich onderdompelt in de cultuur van het prachtige eiland, blijkt dat Malini's oma een ongeluk heeft gehad. Haar vader Pradeep moet haar verzorgen, en Malini blijft achter om zijn excursiebureau Adventure Time draaiende te houden. Maar Sri Lanka zit vol met afleidingen… Niet alleen wil de knappe surfer Kamal Malini's aandacht trekken, maar ook Toby, de jongen uit haar verleden die er nooit voor haar was, strijdt om haar hart.  Een zonnige romance voor lezers van Gillian King, Chantal van Gastel en Jenny Colgan. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Dorthe Erichsen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De Slangenkuil]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788775712953/de-slangenkuil-dennis-j%C3%BCrgensen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788775712953/de-slangenkuil-dennis-j%C3%BCrgensen"/>
-        <updated>2026-12-07T20:24:55.400Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788775712953?aid=kb-online-bibliotheek&sid=24&dts=1796654145736&sig=4dde155af841dbdf09298213cb502276c44a3a8560bbc1c0b4cff004b4bc047d&width=320" alt="Omslag van 'De Slangenkuil'" title="Omslag van 'De Slangenkuil'">
-<p>In het derde boek in de populaire serie van Dennis Jürgensen laat een krankzinnige messentrekker een bloedig spoor na. 46. Met zoveel messteken wordt een jonge vrouw op een warme zomerdag omgebracht op een begraafplaats in Kopenhagen. De moordzaak is niet alleen opzienbarend en beestachtig, maar het is al de derde moord waar één element steeds terugkomt: het slachtoffer draagt een bepaald horloge: het populaire Clock Queen-horloge van een Deens familiebedrijf. Al snel gaat het verhaal als een lopend vuurtje over het internet: wie een dergelijk horloge heeft, loopt het risico het volgende slachtoffer te worden. Bijgeloof, een broodjeaapverhaal of de bloedige waarheid? Rechercheur Lykke Teit en haar Duitse collega Rudi Lehmann worden op de zaak gezet. Daarnaast wordt Lykke gebeld door een man die beweert de persoon te kennen die zes jaar geleden de dood van haar dochter veroorzaakte. Nu krijgt ze eindelijk de kans om het recht te laten zegevieren en het verleden achter zich te laten. Maar daarvoor betaalt ze een heftige prijs, vooral op persoonlijk vlak. Want hoe ver wil Lykke eigenlijk gaan? En krijgt ze de steun van Rudi? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Dennis Jürgensen</name>
-        </author>
-        <author>
-            <name>331</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Verdacht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225179/verdacht-anita-str%C3%B8m</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225179/verdacht-anita-str%C3%B8m"/>
-        <updated>2026-12-07T20:24:55.596Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776225179?aid=kb-online-bibliotheek&sid=24&dts=1796653223871&sig=22449ba102bef0018afef08754bf63d510e7184c04f624cfb5f816c54375607e&width=320" alt="Omslag van 'Verdacht'" title="Omslag van 'Verdacht'">
-<p>Trondheim, 1919. Op een warme zomerochtend wordt een jonge vrouw dood aangetroffen onder aan de vestingmuur van Fort Kristiansten, waarna de politie een omvangrijke zoekactie op touw zet. Want wie is deze vrouw, en wie is de man met de bruine ogen en de lichte zomerdracht met wie een getuige haar de avond ervoor bij de westpoort zag kibbelen? Als de politie Ulrik oppakt, moeten Margrete en Gustav de waarheid achterhalen. Hoever hebben wanhoop en verdriet Ulrik in werkelijkheid gedreven? Verdacht is het dertiende boek in de schitterende serie Vroedvrouw in Nidaros, over de jonge Margrete die menig lot in haar handen houdt. Het is een hartverwarmend verhaal over het wel en wee in statige herenhuizen en slapeloze nachten op de verlosgang van de kraamkliniek, over verlangen en liefde, en over de keuzes van het hart die noodlottige gevolgen kunnen hebben voor de toekomst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Anita Strøm</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hoe China ons bespeelt]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083628059/hoe-china-ons-bespeelt-anouk-eigenraam</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083628059/hoe-china-ons-bespeelt-anouk-eigenraam"/>
-        <updated>2026-12-07T20:24:55.778Z</updated>
-        <summary type="html"><![CDATA[En onze economie ontwricht]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083628059?aid=kb-online-bibliotheek&sid=24&dts=1796655547080&sig=6f662212d29181b2f2da925f1c4504882590cf2a0238c00585a65e095d58f15d&width=320" alt="Omslag van 'Hoe China ons bespeelt'" title="Omslag van 'Hoe China ons bespeelt'">
-<p>Het was een win-winsituatie, toch? China bracht ons goedkope spullen en Nederland had er een grote afzetmarkt bij. Nu blijkt dat de Chinese overheid haar deuren slechts op een kier zette. Terwijl wij dachten te profiteren, vergaarde China Nederlandse kennis via bedrijfsovernames, spionage en wetenschappelijke samenwerkingen. China is inmiddels de tweede economie van de wereld, en het wil op vrijwel alle gebieden onafhankelijk worden. Daarom pompt China veel geld in onderzoek en wetenschap. In cruciale sectoren, zoals robotica, is het land al leidend. Ondertussen neemt onze afhankelijkheid van Chinese grondstoffen en producten toe, kampt Europa met banenverlies, en dreigen we te verarmen. Hoe kan het dat de balans zo is doorgeslagen? Waardoor veranderde een 'vriend' in onze grootste rivaal? In 'Hoe China ons bespeelt' onderzoeken journalisten Siem Eikelenboom en Anouk Eigenraam hoe China zich tot een staatsgestuurde, kapitalistische supermacht kon ontwikkelen, wat de gevolgen daarvan zijn voor ons land, hoe groot China's invloed is op Nederland en waarom het zo lang duurde voor we anders over China zijn gaan denken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Anouk Eigenraam</name>
-        </author>
-        <author>
-            <name>Siem Eikelenboom</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oda uit Pipervika]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776223151/oda-uit-pipervika-katrine-wessel</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776223151/oda-uit-pipervika-katrine-wessel"/>
-        <updated>2026-12-07T20:24:55.969Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776223151?aid=kb-online-bibliotheek&sid=24&dts=1796652960913&sig=5fa5ad8ab7604275be56393f85034690cd5840655006852706055c19605f9cf2&width=320" alt="Omslag van 'Oda uit Pipervika'" title="Omslag van 'Oda uit Pipervika'">
-<p>In het winterse Kristiania van 1885 droomt de achttienjarige Oda Madsen van meer dan een leven vol armoede, naald en draad. Wanneer ze een jurk naar het theater brengt, gaat er een nieuwe wereld voor haar open: een wereld van glitter en kunst, maar ook van geheimen, macht en verborgen verdriet. Terwijl thuis de zorgen zich opstapelen en haar moeders zwijgen steeds zwaarder weegt, zorgt de onverwachte terugkeer van een jeugdvriend voor verwarring én verlangen. Kristiania is een sfeervolle serie over ambitie, afkomst en de prijs van verlangen. Wat kost het om je los te maken van de wereld waarin je geboren bent? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Katrine Wessel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vertel me alles]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776229436/vertel-me-alles-lyra-parish</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776229436/vertel-me-alles-lyra-parish"/>
-        <updated>2026-12-07T20:24:56.158Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776229436?aid=kb-online-bibliotheek&sid=24&dts=1796655484640&sig=b209e0b8625ea220981c318290c07d323a9fb5cf26c3040d1e7b798b45ac4990&width=320" alt="Omslag van 'Vertel me alles'" title="Omslag van 'Vertel me alles'">
-<p>Kinsley wordt vaak gezien als een opmerkelijk journalist. Ze laadt haar kristallen op in het maanlicht en voelt feilloos aan wat er speelt in Valentine, Texas. Zelden wordt ze verrast. Tot Hayden Shaw terugkeert. Na hun breuk zwoer hij nooit meer terug te komen. Maar nu is hij er toch, en Kinsley weet niet wat ze met zichzelf aan moet. Ze had juist zo haar best gedaan hem te vergeten. Sinds hun breuk hebben ze al een hekel aan elkaar, maar deze keer lijkt er meer achter zijn terugkeer te zitten. Zou hij echt teruggekomen kunnen zijn om haar hart te veroveren? Als journalist is het haar taak een gerucht tot op de bodem uit te zoeken… Vertel me alles is een modern verhaal over tweede kansen, haat-liefdeverhoudingen en romantiek in het zuiden. Elk boek in de Valentine Texas-reeks kan afzonderlijk worden gelezen. Waarschuwing: dit romantische boek bevat heel veel zwier, zweverigheid en vooral ook héél veel dorpsroddels, maar géén overspel of wegdraaiende camera’s als het pikant wordt. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lyra Parish</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Waar de wilde bloemen bloeien]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776226176/waar-de-wilde-bloemen-bloeien-louise--str%C3%B6mberg</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776226176/waar-de-wilde-bloemen-bloeien-louise--str%C3%B6mberg"/>
-        <updated>2026-12-07T20:24:56.350Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776226176?aid=kb-online-bibliotheek&sid=24&dts=1796654200331&sig=b8c1f19f44fa3a9f9c049c5075253b5407a6ef1ee7e27d9c2783db20bc0e1595&width=320" alt="Omslag van 'Waar de wilde bloemen bloeien'" title="Omslag van 'Waar de wilde bloemen bloeien'">
-<p>Maya Björk lijkt alles te hebben: een prestigieuze baan bij een succesvolle start-up, een partner op wie ze al sinds haar studietijd gek is en een luxe leven in de binnenstad van Stockholm waar de meeste mensen alleen maar van kunnen dromen. Dan raakt ze in een klap alles kwijt. Net wanneer Maya denkt dat haar leven is afgelopen, belandt ze in het Zweedse kustplaatsje Arkösund. Daar begint ze aan een reis die alles zal veranderen. Waar de wilde bloemen bloeien gaat over een vrouw die de weg kwijtraakt en zichzelf vervolgens op de meest onverwachte plaatsen leert kennen. Een roman over wat er mogelijk is als je alle verwachtingen los moet laten en leert te begrijpen wat echt belangrijk is. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Louise Strömberg</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tussen vete en verlangen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776229399/tussen-vete-en-verlangen-lyra-parish</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776229399/tussen-vete-en-verlangen-lyra-parish"/>
-        <updated>2026-12-07T20:24:56.545Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776229399?aid=kb-online-bibliotheek&sid=24&dts=1796652780999&sig=ea920243a97f8c7e0ce29f684c905b7e9cf9726bf5e76d670b36e3404f93ec51&width=320" alt="Omslag van 'Tussen vete en verlangen'" title="Omslag van 'Tussen vete en verlangen'">
-<p>Summer Jones wil maar drie dingen: 1. Haar planten in leven houden. 2. Een knusse bed and breakfast openen. 3. Vergeten dat Beckett Valentine bestaat. En geen van die dingen lijkt te lukken. Summers droom om haar eigen bed and breakfast te openen, spat uiteen wanneer Beckett ook interesse heeft in de Horseshoe Creek Ranch. Hij houdt voet bij stuk, en de twee eindigen in een meedogenloze biedingsoorlog. Ze hebben al sinds hun tienertijd een hekel aan elkaar, maar deze keer staat alles op het spel. En Summer is vastberadener dan ooit om de oudere broer van haar beste vriendin neer te halen, wat daar ook voor nodig is. Tussen vete en verlangen is een eigentijdse enemies-to-lovers-roman die zich afspeelt in het zuiden van de Verenigde Staten. Elk boek uit de Valentine Texas-serie kan afzonderlijk worden gelezen. Let op: dit boek bevat expliciete scènes. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lyra Parish</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het net sluit zich]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776226558/het-net-sluit-zich-kristin-s--%C3%A5lovsrud</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776226558/het-net-sluit-zich-kristin-s--%C3%A5lovsrud"/>
-        <updated>2026-12-07T20:24:56.749Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776226558?aid=kb-online-bibliotheek&sid=24&dts=1796653109063&sig=41c1274c2c9faf16d96e0d678aaff29fbac6a9d9bcffe3482fcdbe77fcc984d1&width=320" alt="Omslag van 'Het net sluit zich'" title="Omslag van 'Het net sluit zich'">
-<p>Kari ligt op haar knieën achter een stapel planken bij de zagerij van Gregersen. Van het hout druipt petroleum en de nachtwakers cirkelen om haar heen. Terwijl Eivor met de telefoon worstelt, tollen de vragen door haar hoofd. Hoe was de brand ontstaan? Was dat vanzelf gegaan? Of had een van de nachtwakers een sigaret weggegooid? Of ... Een monsterlijke gedachte kwam bij Eivor op: zou iemand de brand hebben aangestoken? Het zijn de jaren '40, de oorlog raast door Europa. In het Noorse stadje Lillestrøm wonen de drie vriendinnen Eivor, Judith en Kari. Al van kleins af aan zijn ze onafscheidelijk, ondanks hun verschillende achtergronden: Eivor is de dochter van een machtig zakenman, Kari komt uit de arbeidersklasse en Judith is Joods. Verschillen die tot dan toe geen betekenis hadden, drijven hen – nu de oorlog ook in Noorwegen is gearriveerd – stilletjesaan uit elkaar. Bloemen en bloed volgt drie Noorse jonge vrouwen tijdens de Tweede Wereldoorlog. In oorlog en liefde wordt hun vriendschap op de proef gesteld. Het net sluit zich is het vierde deel in de serie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Kristin S. Ålovsrud</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Een onverwachte ontmoeting]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225209/een-onverwachte-ontmoeting-anita-str%C3%B8m</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776225209/een-onverwachte-ontmoeting-anita-str%C3%B8m"/>
-        <updated>2026-12-07T20:24:56.930Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776225209?aid=kb-online-bibliotheek&sid=24&dts=1796656925563&sig=4d1cfd1d5e70431b686083144c7d664d8f6c40b842e042209a5dd6afbaadb1e2&width=320" alt="Omslag van 'Een onverwachte ontmoeting'" title="Omslag van 'Een onverwachte ontmoeting'">
-<p>Trondheim en Verdalen, 1919. De brand op de Storhaug-zomerboerderij leidt tot een schokkende onthulling, en Margrete moet een besluit nemen: moet ze het geheim van haar beste vriendin voor zich houden? Maar wat als iemand anders wél uit de school klapt? Een mysterieuze vreemdeling uit het verleden van Jonas staat opeens bij hem en Margrete op de stoep, en voor hij het weet, raakt hij verstrikt in een web van jaloezie en pijnlijke herinneringen. Een onverwachte ontmoeting is het veertiende boek in de schitterende serie Vroedvrouw in Nidaros, over de jonge Margrete die menig lot in haar handen houdt. Het is een hartverwarmend verhaal over het wel en wee in statige herenhuizen en slapeloze nachten op de verlosgang van de kraamkliniek, over verlangen en liefde, en over de keuzes van het hart die noodlottige gevolgen kunnen hebben voor de toekomst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Anita Strøm</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De Schurk van Islay Isle]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002184/de-schurk-van-islay-isle-heather-mccollum</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002184/de-schurk-van-islay-isle-heather-mccollum"/>
-        <updated>2026-12-07T20:24:57.115Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788744002184?aid=kb-online-bibliotheek&sid=24&dts=1796653163198&sig=1a198acb6de6ac23a59813309ff0a84c426c76528d3247c71df9fd9580a17ff9&width=320" alt="Omslag van 'De Schurk van Islay Isle'" title="Omslag van 'De Schurk van Islay Isle'">
-<p>Wanneer een vrouw met een touw om haar nek aanspoelt op Islay Isle, wekt dit zowel medeleven als verwondering bij de pas aangestelde Schotse clanleider Cullen Duffie. Hoewel de vrouw aan geheugenverlies lijdt, wordt al snel duidelijk dat ze Frans is. De angst om de woede van de Engelse koning over zich af te roepen, als hij erachter zou komen dat Dunyvaig Castle onderdak biedt aan een Française, ontketent een reeks conflicten tussen de twee families die het kasteel bewonen. Vooral omdat Cullen maar blijft denken aan haar schoonheid en de zachte geur die haar omringt. Ze ruikt naar bloemen en op haar jurk zijn rozen geborduurd, daarom besluit hij haar Rose te noemen. Maar kan hij haar wel in het kasteel houden, terwijl zijn plichten als clanleider iets anders van hem vragen? De Schurk van Islay Isle is het tweede boek in de HIGHLANDS ISLES-serie, een romantische, historische saga die zich afspeelt tussen traditionele clans op de Schotse eilanden in de 16e eeuw. In deze boekenreeks worden de wateren overgestoken tussen de trotse, gespierde stamhoofden die op de eilanden wonen, en onderweg stuiten we op edele avonturiers, bruidsschatten van Engelse jonkvrouwen, allianties, intriges, vurig verlangen en hartstochtelijke liefde. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Heather McCollum</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De Wolf van Kisimul Castle]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002207/de-wolf-van-kisimul-castle-heather-mccollum</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788744002207/de-wolf-van-kisimul-castle-heather-mccollum"/>
-        <updated>2026-12-07T20:24:57.325Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788744002207?aid=kb-online-bibliotheek&sid=24&dts=1796654062535&sig=bb31a14a46ccec1962f17d99fee03b6f0809010029fba3e3d81b708316475781&width=320" alt="Omslag van 'De Wolf van Kisimul Castle'" title="Omslag van 'De Wolf van Kisimul Castle'">
-<p>Op de dag van haar huwelijk wordt Mairi Maclean ontvoerd uit haar kamer door een lange, aantrekkelijke Schotse krijger die wraak wil nemen op haar ex-man. De onbekende man heet Alec MacNeil en hij is de heer van Kisimul Castle, een kasteel dat bijna onmogelijk te betreden is – en nog moeilijker te verlaten. Terwijl Mairi gevangen zit in de kelder diep onder Kisimul, raakt ze verwikkeld in een tedere, maar ingewikkelde machtsstrijd. Alec wil met haar trouwen, maar kan zij zich overgeven aan de man die haar tegen haar wil gevangenhoudt? Door slim en sluw te handelen, weet ze de machtsverhoudingen om te draaien, en wanneer een hevige opstand uitbreekt achter de anders ondoordringbare muren van Kisimul, heeft zij haar keuze gemaakt. De Wolf van Kisimul Castle is het derde boek in de HIGHLAND ISLES-serie, een romantische, historische saga die zich afspeelt tussen traditionele clans op de Schotse eilanden in de 16e eeuw. In deze boekenreeks worden de wateren overgestoken tussen de trotse, gespierde stamhoofden die op de eilanden wonen, en onderweg stuiten we op edele avonturiers, bruidsschatten van Engelse jonkvrouwen, allianties, intriges, vurig verlangen en hartstochtelijke liefde. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Heather McCollum</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Herfst & Hartstocht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9788776229740/herfst---hartstocht-nora-everly</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9788776229740/herfst---hartstocht-nora-everly"/>
-        <updated>2026-12-07T20:24:57.513Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9788776229740?aid=kb-online-bibliotheek&sid=24&dts=1796656647192&sig=87c62173d6f84b8b775c383fff950a52784eb9c61237fed8c69465dd9a66f0b7&width=320" alt="Omslag van 'Herfst & Hartstocht'" title="Omslag van 'Herfst & Hartstocht'">
-<p>Herfst & Hartstocht is een stomende, romantische komedie in een klein stadje, met een dromerige alleenstaande vader en brandweerman die misschien wel té heet is om aan te kunnen… Elk boek in de Cozy Creek-collectie staat volledig op zichzelf en heeft een happy end. Ik ben in Cozy Creek om twee redenen: mijn relatiebreuk vergeten en mijn oma helpen met haar bakkerij. Ik ben hier absoluut niet om verliefd te worden. Maar de bloedhete buurman van mijn oma, een brandweerman, blijft me redden. Langs de kant van de weg, uit een boom (vraag het maar niet), en uiteindelijk zelfs van mijn ex met een zinderende kus in een bar. Dus wanneer hij mijn hulp nodig heeft, hoe kan ik dan weigeren? Als partyplanner ben ik de perfecte persoon om samen met hem de herfstactie van de brandweer van Cozy Creek voor te bereiden. De vonken vliegen ervan af terwijl we meer tijd samen doorbrengen, maar we zijn allebei al eerder gekwetst door de liefde. Ik doe mijn best om de hitte te weerstaan, maar dan kust hij me écht, en ik besef me dat we misschien wel perfect voor elkaar zijn. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Nora Everly</name>
+            <name>Nadya Viegas</name>
         </author>
     </entry>
 </feed>
