@@ -2,11 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-09T21:55:48.253Z</updated>
+    <updated>2026-12-10T23:41:13.965Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
+    <entry>
+        <title type="html"><![CDATA[Tempt]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044940145/tempt-melanie-harlow</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044940145/tempt-melanie-harlow"/>
+        <updated>2026-12-10T23:41:13.728Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044940145?aid=kb-online-bibliotheek&sid=24&dts=1796911093199&sig=139d99cdaae436b1a98079158d36efa284d7b5b7a0600ce4bb696e24c92a0c3c&width=320" alt="Omslag van 'Tempt'" title="Omslag van 'Tempt'">
+<p>Je kent het verhaal vast wel: de weddingplanner die verliefd wordt op de bruidegom. Maar dit is een ander verhaal. Hier valt ze voor zijn vader. En die bruidegom? Dat is mijn ex. </p><p>Toen een norse maar aantrekkelijke man me in een hotel in Manhattan uit een benarde situatie redde, had ik geen idee wie hij was. Ik wist alleen dat deze bebaarde vreemdeling met zijn beschermende houding precies op het juiste moment verscheen. Door hem besefte ik dat echte gentlemen nog bestaan. Al liet hij die manieren behoorlijk varen toen hij me uitnodigde op zijn kamer. Het was de heetste nacht van mijn leven. Ik had alleen nooit verwacht dat ik de voormalige Navy SEAL ooit nog zou terugzien.</p><p>Tot hij een week later tijdens het repetitiediner dat ik organiseerde werd voorgesteld als Zach, de vader van de bruidegom. Mijn knappe vreemdeling.</p><p>En wat er in New York gebeurde? Dat was duidelijk niet eenmalig. In het openbaar doen we alsof er niets tussen ons speelt. Maar zodra we alleen zijn, kunnen we nauwelijks van elkaar afblijven. Het wordt alleen maar ingewikkelder. Zach ontdekte pas kort geleden dat hij een zoon heeft en wil diens vertrouwen en respect verdienen. Ik ben juist op zoek naar een man die samen met mij een gezin wil stichten. En Zach heeft heel duidelijk gemaakt dat hij die man niet is. Hij is een stuk ouder dan ik, pas gescheiden en woont aan de andere kant van het land. Maar hoe vaak we ook besluiten een grens te trekken, telkens weer gaan we eroverheen. Want iets wat zo verkeerd zou zijn, kan toch onmogelijk zo goed voelen?  'Tempt heeft alles wat ik zoek: spicy scènes, romantische spanning en humor. Voeg daar de aantrekkingskracht tussen Millie en Zach aan toe, en ik ben helemaal verslaafd. Vanaf de eerste pagina niet meer weg te leggen!' - Elsie Silver </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Melanie Harlow</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Zomer in Cervignano]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789054529255/zomer-in-cervignano-bill-mensema</id>
@@ -94,6 +105,17 @@
 <p>Op een terras in de Franse naturistenplaats Cap d'Agde raakt de Belgische Marc Hendrickx aan de praat met een groep landgenoten. Ze vertellen hem openhartig waarom ze naar de badplaats komen: om er de seksuele vrijheid te beleven waarover ze thuis zelden praten. Die ontmoeting is het begin van zes jaar onderzoek naar het vrije seksleven van de Belg.</p><p>In 'Seks buiten de lijntjes' neemt Hendrickx de lezer mee naar parenclubs, privéseksfeestjes, gemaskerde bals in de stijl van de film Eyes Wide Shut en de wereld van BDSM. Deelnemers en organisatoren vertellen wat hen aantrekt, welke afspraken ze maken en waar ze hun grenzen trekken. Hun verhalen laten ook zien hoe lastig het kan zijn om tegenover je partner, je vrienden of je collega's open te zijn over wat je verlangt.  Tegen de achtergrond van veranderende seksuele mores stelt Hendrickx een vraag die ook buiten dit milieu herkenbaar is: hoeveel vrijheid gunnen we onszelf en elkaar als het om seks gaat? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Marc Hendrickx</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aantekeningen van een oude vieze man]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412535/aantekeningen-van-een-oude-vieze-man-charles-bukowski</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412535/aantekeningen-van-een-oude-vieze-man-charles-bukowski"/>
+        <updated>2026-12-10T23:41:13.963Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412535?aid=kb-online-bibliotheek&sid=24&dts=1796909257359&sig=a3fd11f59e6e785f7159d4ddf21a1e38a835c24249d36b80c6c4b62742da085c&width=320" alt="Omslag van 'Aantekeningen van een oude vieze man'" title="Omslag van 'Aantekeningen van een oude vieze man'">
+<p>Lees de aantekeningen van het rauwe, harde bestaan, van drie levens die in één keer worden geleefd, kijk daarna in de spiegel. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Charles Bukowski</name>
         </author>
     </entry>
     <entry>
@@ -331,28 +353,6 @@
 <p>‘Waarom zijn engelen eigenlijk allemaal wit?’ wil Jibril van der Woude als kleine jongen van zijn Marokkaanse vader weten. Als Marouan Mbarek zijn zoon een zwart engeltje noemt, is het of Jibril voor het eerst verbonden raakt met de geschiedenis van zijn voorouders. Een geschiedenis van slavernij, van de gedwongen reis van West-Afrika naar de Maghreb, maar ook van trouw aan de sultan van Marokko, die zich met slaafgemaakte mensen omringde. Als jongvolwassene raakt Jibril in de war, en na een opname vanwege een psychose hoort hij dat zijn vader is verdwenen in Marokko. Hij besluit hem te gaan zoeken. Die reis zal hem vleugels geven. Wat hij over zijn voorouders ontdekt herinnert hem eraan dat hij ooit de achtentwintig letters van het Arabische alfabet leerde, voor hij ze vergat. Zijn zoektocht, die leidt naar het hart van het Rifgebergte, is niet alleen een spiegel: het blijkt een nieuw begin. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Rashid Novaire</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Moord in de Upper East Side]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047212973/moord-in-de-upper-east-side-gigi-waldorf</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047212973/moord-in-de-upper-east-side-gigi-waldorf"/>
-        <updated>2026-12-09T21:55:48.034Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047212973?aid=kb-online-bibliotheek&sid=24&dts=1796807490578&sig=e0f0b507613f86a664cb3fa0644ade0e386ae790c1f81c00d579790d81796d42&width=320" alt="Omslag van 'Moord in de Upper East Side'" title="Omslag van 'Moord in de Upper East Side'">
-<p>2016. Hannah Miller begint aan haar laatste jaar op de prestigieuze Prescott Academy tussen de ultrarijken van de Upper East Side. Hier telt maar één ding: blijf uit de buurt van Queen Bees Madison DuPont en Elle Harrington. Zeker voor Hannah, want zonder rijke ouders is zij toch al een doelwit. 2026. De oud-leerlingen van de Academy komen weer bij elkaar op een benefietgala – georganiseerd door Queen Bee Madison. Maar het met champagne overladen feest ontaardt in chaos als zij dood wordt aangetroffen. Iedereen wijst naar Hannah, die niet eens op het gala had moeten zijn. Hannah moet de geheimen van de ultrarijken onthullen om zichzelf vrij te spreken, geheimen die zij koste wat kost verborgen willen houden. Deze schandalige thriller is perfect voor de fans van 'Gossip Girl' en 'The White Lotus'. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Gigi Waldorf</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Eilandgeluk]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047213383/eilandgeluk-nadya-viegas</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047213383/eilandgeluk-nadya-viegas"/>
-        <updated>2026-12-09T21:55:48.251Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047213383?aid=kb-online-bibliotheek&sid=24&dts=1796806035689&sig=89c8dcc0ed21f07e1d07903baf6b1bca2316f360ff3c9c04f43e5569a4c1fdad&width=320" alt="Omslag van 'Eilandgeluk'" title="Omslag van 'Eilandgeluk'">
-<p>Wanneer Malini erachter komt dat haar vader al jarenlang contact met haar zoekt, besluit ze op reis te gaan naar Sri Lanka om haar roots te verkennen.  Terwijl Malini zich onderdompelt in de cultuur van het prachtige eiland, blijkt dat Malini's oma een ongeluk heeft gehad. Haar vader Pradeep moet haar verzorgen, en Malini blijft achter om zijn excursiebureau Adventure Time draaiende te houden. Maar Sri Lanka zit vol met afleidingen… Niet alleen wil de knappe surfer Kamal Malini's aandacht trekken, maar ook Toby, de jongen uit haar verleden die er nooit voor haar was, strijdt om haar hart.  Een zonnige romance voor lezers van Gillian King, Chantal van Gastel en Jenny Colgan. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Nadya Viegas</name>
         </author>
     </entry>
 </feed>
