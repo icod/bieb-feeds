@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-15T03:01:24.382Z</updated>
+    <updated>2026-12-16T02:44:02.647Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -58,6 +58,32 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Groeipijn]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812405/groeipijn-ray-klaassens</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812405/groeipijn-ray-klaassens"/>
+        <updated>2026-12-16T02:44:01.917Z</updated>
+        <summary type="html"><![CDATA[achter je liggen de lessen en voor je de kansen]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463812405?aid=kb-online-bibliotheek&sid=24&dts=1797343981341&sig=c00224fe2f3bca8ac35348ac6d8b91d5ff72d76de055a3d98db3cd3d5f9375b8&width=320" alt="Omslag van 'Groeipijn'" title="Omslag van 'Groeipijn'">
+<p>Persoonlijk getinte adviezen van de Nederlandse voormalig commando, inlichtingenofficier, ondernemer en tv-persoonlijkheid (1973) om uit de comfort zone te stappen en persoonlijke groei te stimuleren.</p>]]></content>
+        <author>
+            <name>Ray Klaassens</name>
+        </author>
+        <author>
+            <name>Wendy Kwaks</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kapitalisme is seksisme]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen"/>
+        <updated>2026-12-12T22:51:53.358Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463812429?aid=kb-online-bibliotheek&sid=24&dts=1797107297336&sig=34b231fb4a9bc9b6c11f7150a2d9ef29144184ca724b4b2d30e426994e219bf4&width=320" alt="Omslag van 'Kapitalisme is seksisme'" title="Omslag van 'Kapitalisme is seksisme'">
+<p>Jonge vrouwen bevinden zich in een onmogelijke spagaat. Ze willen carrière maken, maar ook een gezin. Niet onzeker worden door influencers, maar zijn ook bang te laat aan botox te beginnen.Binnen het kapitalisme wordt de ongelijkheid tussen man en vrouw schaamteloos uitgebuit. Mannen werken standaard buitenshuis, vrouwen worden nog steeds gezien als 'natuurlijke' verzorgers. Ze leven in een wereld die rijker wordt aan wellness, maar steeds armer aan autonomie en onderlinge verbinding.Doortje Smithuijsen analyseert aan de hand van persoonlijke ervaringen hoe schijnbaar onschuldige fenomenen als moedervloggers en Rocycle onderdeel zijn van een systeem dat vrouwen blijft marginaliseren. Met haar vlijmscherpe blik laat ze zien hoe moeilijk het is om als vrouw binnen dit systeem vrije keuzes te maken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Doortje Smithuijsen</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Narco's in Nederland]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046833063/narco-s-in-nederland-jan-meeus</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046833063/narco-s-in-nederland-jan-meeus"/>
@@ -70,14 +96,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kapitalisme is seksisme]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen"/>
-        <updated>2026-12-12T22:51:53.358Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463812429?aid=kb-online-bibliotheek&sid=24&dts=1797107297336&sig=34b231fb4a9bc9b6c11f7150a2d9ef29144184ca724b4b2d30e426994e219bf4&width=320" alt="Omslag van 'Kapitalisme is seksisme'" title="Omslag van 'Kapitalisme is seksisme'">
-<p>Jonge vrouwen bevinden zich in een onmogelijke spagaat. Ze willen carrière maken, maar ook een gezin. Niet onzeker worden door influencers, maar zijn ook bang te laat aan botox te beginnen.Binnen het kapitalisme wordt de ongelijkheid tussen man en vrouw schaamteloos uitgebuit. Mannen werken standaard buitenshuis, vrouwen worden nog steeds gezien als 'natuurlijke' verzorgers. Ze leven in een wereld die rijker wordt aan wellness, maar steeds armer aan autonomie en onderlinge verbinding.Doortje Smithuijsen analyseert aan de hand van persoonlijke ervaringen hoe schijnbaar onschuldige fenomenen als moedervloggers en Rocycle onderdeel zijn van een systeem dat vrouwen blijft marginaliseren. Met haar vlijmscherpe blik laat ze zien hoe moeilijk het is om als vrouw binnen dit systeem vrije keuzes te maken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De kracht van ouder worden]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464043440/de-kracht-van-ouder-worden-daphne-deckers</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464043440/de-kracht-van-ouder-worden-daphne-deckers"/>
+        <updated>2026-12-16T02:44:02.167Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464043440?aid=kb-online-bibliotheek&sid=24&dts=1797345591724&sig=72c1cfa9b887f8759852656912b84bdf4b9c24ffac1ac43f50f62d7f47c6481e&width=320" alt="Omslag van 'De kracht van ouder worden'" title="Omslag van 'De kracht van ouder worden'">
+<p>Alle vooroordelen aan de kant: Daphne Deckers over positief ouder worden  'Een must-read voor iedereen die op zoek is naar een positieve, verfrissende kijk op het leven van een vijftigplusser.' - Talkies'Een duidelijke boodschap als het gaat om ouder worden: het leven wordt eigenlijk alleen maar leuker.' - de Telegraaf Voor veel mensen heeft ouder worden een negatieve bijklank – zo niet voor Daphne Deckers. De bestsellerauteur van De geboorte van een moeder en Uitwaaien ziet voornamelijk voordelen in de zogeheten ‘derde helft’. Feit is namelijk dat iedereen boven de 40 steeds méér geluk ervaart en dat dit geluksgevoel blijft toenemen met de jaren. In De kracht van ouder worden veegt Deckers alle vooroordelen aan de kant. De tijd van anti-aging is voorbij. We kiezen voor positief ouder worden, en daar is ook alle reden toe: met het klimmen der jaren krijg je meer zelfvertrouwen, meer vrijheid en meer innerlijke kracht. Met humor en Hollandse nuchterheid beschrijft Daphne hoe je de lichamelijke en mentale uitdagingen kunt aanpakken en vaardig ouder wordt.• Openhartig, relativerend en optimistisch• Hét cadeau voor 40- en 50-plussers• Voor iedereen die snakt naar een positief tegengeluid over ouder worden• Voor alle lezers die met Daphne meegroeiden vanaf De geboorte van een moeder De kracht van ouder worden is …… dat je durft te varen op het kompas van je eigen-wijsheid.…. weten wanneer je nee moet zeggen.… dat je ogen achteruitgaan, maar dat je toch beter door mensen heen kunt kijken. Lezersreacties:'Ik ben op blz. 23 en lig nu al steeds slap van het lachen vanwege de grote hoeveelheid herkenbaarheid.''Gisteren ontvangen en ik kan het niet wegleggen. Zoals vroeger je boeken De geboorte van een moeder en De geboorte van een gezin me boeiden, is dit nu weer op me van toepassing.''Heel erg bedankt voor dit heerlijke boek. Ik heb heel veel gelachen en vaak gedacht: jij snapt het helemaal. Jammer genoeg heb ik het al uit. Ik kon gewoon niet ophouden met lezen.' 'Ik heb je boek uit! Het heeft me écht ontroerd en geïnspireerd.''Wat een handvatten, energie, humor en kennis.' 'Net je boek uitgelezen en genoten. Je hebt me al door meedere levensfases gesteund door je boeken die woorden gaven en geven aan mijn gevoel. [...] Deze gaat voor vriendinnen onder de kerstboom, want ik gun ieder van hen het positieve gevoel wat ik na het lezen heb overgehouden.'</p><p></p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Doortje Smithuijsen</name>
+            <name>Daphne Deckers</name>
         </author>
     </entry>
     <entry>
@@ -105,25 +131,27 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Als de zon schijnt]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026181511/als-de-zon-schijnt-ellie-dean</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026181511/als-de-zon-schijnt-ellie-dean"/>
-        <updated>2026-12-15T03:01:23.447Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026181511?aid=kb-online-bibliotheek&sid=24&dts=1797262056692&sig=54c1f335077c2ac5260c0c1f203f7238dceb003813923ad97a0aa2ac9b863a50&width=320" alt="Omslag van 'Als de zon schijnt'" title="Omslag van 'Als de zon schijnt'">
-<p>Engeland, 1944. Nadat een bomexplosie haar huis heeft verwoest, moet Doris Reilly haar toevlucht zoeken bij haar zus Peggy in Cliffehaven. De andere bewoners van pension Beach View zien hun rust al snel verstoord, en het duurt niet lang voordat zelfs Peggy haar geduld verliest. Maar dan volgt er nog meer slecht nieuws, waardoor Doris haar trots opzij zal moeten zetten. Ondertussen is Peggy's schoonvader Ron dolblij wanneer zijn geliefde Rosie naar hem terugkeert. Tot een hartverscheurende bekentenis doet vermoeden dat niets ooit meer hetzelfde zal zijn tussen hen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Vrijwilliger]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046833988/vrijwilliger-steven-van-der-hoeven</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046833988/vrijwilliger-steven-van-der-hoeven"/>
+        <updated>2026-12-16T02:44:02.410Z</updated>
+        <summary type="html"><![CDATA[Wanneer zijn voetbaltrainer wordt weggestuurd zijn alle ogen op de veertienjarige Simon gericht]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789046833988?aid=kb-online-bibliotheek&sid=24&dts=1797345304465&sig=30553134a0115340931fee139566c2902d1299e2ef9a6aadbe52106772202b99&width=320" alt="Omslag van 'Vrijwilliger'" title="Omslag van 'Vrijwilliger'">
+<p>De 14-jarige Simon hunkert naar een plek in de geschiedenis van zijn voetbalvereniging. Hij kijkt naar de spelers van het eerste elftal, naar de jongens van C1 en naar Ruurd, die als trainer en vrijwilliger een onuitwisbare indruk maakt op iedereen binnen de club. Ondanks de mooie woorden die Ruurd overheeft voor hem, vindt Simon zich als het seizoen begint toch weer terug in C2. Wel draagt Ruurd hem voor als Vrijwilliger van het Jaar, voor alles wat Simon in zijn kielzog in de keuken, de kleedkamers en achter de schermen doet.  Wanneer Ruurd zich van de ene op de andere dag niet meer laat zien en er steeds meer jongens stoppen met voetbal, weet Simon alle ogen op zich gericht. Want wat zat er verborgen achter al het vrijwilligerswerk dat ze samen deden? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Ellie Dean</name>
+            <name>Steven van der Hoeven</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Juliet]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge"/>
-        <updated>2026-12-15T03:01:23.760Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493472754?aid=kb-online-bibliotheek&sid=24&dts=1797262201952&sig=d2d87aa6939f41aacfea8e373519e060115576c3d0b38e5e56571108b79de608&width=320" alt="Omslag van 'Juliet'" title="Omslag van 'Juliet'">
-<p>Juni 1940 Lily heeft eindelijk een plek gevonden waar ze zich thuis voelt. Samen met Autumn probeert ze een nieuw leven op te bouwen, omringd door de mensen die haar dierbaar zijn. Maar wanneer de Tweede Wereldoorlog Europa in zijn greep krijgt, verandert alles in een oogwenk. Terwijl de Duitse bezetting levens op scherp zet, maken angst, verlies en onzekerheid elke dag zwaarder. Vrienden en familie worden gedwongen keuzes te maken die hun levens voorgoed zullen veranderen. Ook Lily ontdekt dat liefde, loyaliteit en moed soms een hoge prijs vragen. Kan ze haar dierbaren beschermen wanneer de wereld om haar heen langzaam instort? En hoeveel offers is een moeder bereid te brengen om haar kind een toekomst te geven? Dit derde en laatste deel van de historische trilogie 'Waar de mist niet kan komen'' is een aangrijpend verhaal over familie, liefde, moed en hoop in een tijd waarin menselijkheid kostbaarder is dan ooit. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De kunst van het ontgroenen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834046/de-kunst-van-het-ontgroenen-barend-last</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834046/de-kunst-van-het-ontgroenen-barend-last"/>
+        <updated>2026-12-16T02:44:02.645Z</updated>
+        <summary type="html"><![CDATA[Ontgroeningen - van studenten en militairen tot sportclubs en bedrijfsleven]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789046834046?aid=kb-online-bibliotheek&sid=24&dts=1797344070934&sig=4b3163443379ce8496f166bc17f270985ca7d92e85abee0a1cee42e568ead746&width=320" alt="Omslag van 'De kunst van het ontgroenen'" title="Omslag van 'De kunst van het ontgroenen'">
+<p>Een zoektocht naar de betekenis van een ritueel zo oud als de mensheid Interviews met (ervarings)deskundigen zoals Maarten van Rossem, Milou Deelen, Danielle Braun en Coks Donders Waarom onderwerpen mensen zich vrijwillig aan zware fysieke en mentale beproevingen, enkel om ergens bij te horen? En hoe kan het dat dezelfde rituelen die levenslange vriendschappen smeden, soms eindigen in tragedie? In De kunst van het ontgroenen zoekt Barend Last antwoorden in een persoonlijke ontdekkingsreis door de wereld van ontgroeningen. Hij put daarbij uit zijn eigen ervaringen – van marine tot dispuut – en verrijkt zijn zoektocht met rijke anekdotes en prikkelende voorbeelden uit Nederland en Vlaanderen. Met open vizier onderzoekt hij het fenomeen van alle kanten. Welke waarde hebben inwijdingsrituelen in een tijd waarin individualisme hoogtij viert? Dit boek is geen pleidooi voor of tegen, maar een zoektocht naar de betekenis van een ritueel zo oud als de mensheid. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Aster Borge</name>
+            <name>Barend Last</name>
         </author>
     </entry>
     <entry>
@@ -138,6 +166,17 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Als de zon schijnt]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026181511/als-de-zon-schijnt-ellie-dean</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026181511/als-de-zon-schijnt-ellie-dean"/>
+        <updated>2026-12-15T03:01:23.447Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026181511?aid=kb-online-bibliotheek&sid=24&dts=1797262056692&sig=54c1f335077c2ac5260c0c1f203f7238dceb003813923ad97a0aa2ac9b863a50&width=320" alt="Omslag van 'Als de zon schijnt'" title="Omslag van 'Als de zon schijnt'">
+<p>Engeland, 1944. Nadat een bomexplosie haar huis heeft verwoest, moet Doris Reilly haar toevlucht zoeken bij haar zus Peggy in Cliffehaven. De andere bewoners van pension Beach View zien hun rust al snel verstoord, en het duurt niet lang voordat zelfs Peggy haar geduld verliest. Maar dan volgt er nog meer slecht nieuws, waardoor Doris haar trots opzij zal moeten zetten. Ondertussen is Peggy's schoonvader Ron dolblij wanneer zijn geliefde Rosie naar hem terugkeert. Tot een hartverscheurende bekentenis doet vermoeden dat niets ooit meer hetzelfde zal zijn tussen hen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Ellie Dean</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Twaalf heilige nachten]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464644982/twaalf-heilige-nachten-cincy-tenb%C3%BClt</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464644982/twaalf-heilige-nachten-cincy-tenb%C3%BClt"/>
@@ -149,25 +188,48 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bloemen voor Algernon]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes"/>
-        <updated>2026-12-13T22:28:39.610Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493456259?aid=kb-online-bibliotheek&sid=24&dts=1797200911014&sig=c4c91df7ccb548a37714a50fdcfec85a32aa33a6663683311cdcbc790b47b600&width=320" alt="Omslag van 'Bloemen voor Algernon'" title="Omslag van 'Bloemen voor Algernon'">
-<p>Charlie Gordon heeft een IQ van 68 en werkt als bakkersknecht. Wanneer wetenschappers erin slagen de muis Algernon door een operatie slimmer te maken, krijgt hij als eerste mens diezelfde unieke kans aangeboden. In een wonderlijk, open en eerlijk verslag beschrijft Charlie de voorbereiding op zijn operatie en de tijd erna, wanneer zijn verstandelijke vermogens toenemen. Uit de eerste hand beleeft de lezer mee hoe de wereld voor Charlie steeds minder geheimen krijgt en hoe zijn intellect hem ook een andere blik op zijn verleden gunt. Zowel sociaal, intellectueel als professioneel ziet de toekomst er voor Charlie helemaal anders uit. Tot de laboratoriummuis Algernon zich ineens vreemd begint te gedragen. Bloemen voor Algernon is een ontroerend en bijzonder literair unicum waarvan wereldwijd meer dan vijf miljoen exemplaren verkocht werden. De roman verscheen voor het eerst in 1966 en werd in meer dan dertig landen gepubliceerd, maar de Nederlandse vertaling is al vijftig jaar oud en niet meer beschikbaar. Het bekroonde vertaalduo Annelies de hertogh en Els de Roon Hertoge brengt daar nu verandering in. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Juliet]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge"/>
+        <updated>2026-12-15T03:01:23.760Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493472754?aid=kb-online-bibliotheek&sid=24&dts=1797262201952&sig=d2d87aa6939f41aacfea8e373519e060115576c3d0b38e5e56571108b79de608&width=320" alt="Omslag van 'Juliet'" title="Omslag van 'Juliet'">
+<p>Juni 1940 Lily heeft eindelijk een plek gevonden waar ze zich thuis voelt. Samen met Autumn probeert ze een nieuw leven op te bouwen, omringd door de mensen die haar dierbaar zijn. Maar wanneer de Tweede Wereldoorlog Europa in zijn greep krijgt, verandert alles in een oogwenk. Terwijl de Duitse bezetting levens op scherp zet, maken angst, verlies en onzekerheid elke dag zwaarder. Vrienden en familie worden gedwongen keuzes te maken die hun levens voorgoed zullen veranderen. Ook Lily ontdekt dat liefde, loyaliteit en moed soms een hoge prijs vragen. Kan ze haar dierbaren beschermen wanneer de wereld om haar heen langzaam instort? En hoeveel offers is een moeder bereid te brengen om haar kind een toekomst te geven? Dit derde en laatste deel van de historische trilogie 'Waar de mist niet kan komen'' is een aangrijpend verhaal over familie, liefde, moed en hoop in een tijd waarin menselijkheid kostbaarder is dan ooit. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Daniel Keyes</name>
+            <name>Aster Borge</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Onze prachtige puinhoop]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770475/onze-prachtige-puinhoop-adele-parks</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770475/onze-prachtige-puinhoop-adele-parks"/>
-        <updated>2026-12-13T22:28:40.215Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083770475?aid=kb-online-bibliotheek&sid=24&dts=1797061914251&sig=f414c2aa9d3aa76518ff0abf810c8d29a44a666cb2e4ae8444244b3f5ad2da18&width=320" alt="Omslag van 'Onze prachtige puinhoop'" title="Omslag van 'Onze prachtige puinhoop'">
-<p>De verslavende internationale bestseller van de populairste Britse auteur van psychologische thrillers</p><p> Connie kan niet wachten tot haar dochters met Kerstmis weer thuis zijn. Haar oudste, Fran, brengt voor het eerst een vriend mee, en het lege nest zal weer vol zijn met vrienden, familie en jonge liefde.</p><p>Maar zodra ze Zac ziet, weet Connie dat er problemen op komst zijn. Zac herinnert haar aan de ergste fout die ze ooit heeft gemaakt: een man wiens charme en knappe uiterlijk ooit bijna haar huwelijk vernietigden.</p><p>Connie is doodsbang dat haar verleden de toekomst van haar gezin in gevaar zal brengen, maar zij is niet de enige die iets te verbergen heeft. Iemand in huis heeft nog een verwoestend geheim. Een bedrog dat Connies geliefden in levensgevaar zal brengen.</p><p>De nummer één-bestsellerauteur Adele Parks keert terug met een explosief en emotioneel familiedrama dat onderzoekt hoe ver een ouder zal gaan om een kind te beschermen; want er is niets sterker dan een vrouw wier gezin wordt bedreigd.</p><p> Perfect voor fans van Lisa Jewell, Louise Candlish, K.L. Slater, T.M. Logan en Claire Douglas.</p><p>  REACTIES OP ONZE PRACHTIGE PUINHOOP</p><p> 'Een geweldig boek.' - THE OBSERVER, Thriller van de Maand</p><p>'Dit goed opgebouwde, explosieve familiedrama, met voortreffelijke karakterisering, zit vol spanning en de bloedstollende dilemma's houden je op het puntje van je stoel.' - THE SUNDAY TIMES</p><p>'Adele Parks schrijft de ene knaller na de andere, en ONZE PRACHTIGE PUINHOOP is misschien wel haar beste boek tot dusver. Verslavend en briljant.' - Lisa Jewell</p><p>'ONZE PRACHTIGE PUINHOOP springt meteen naar de top van mijn Parks-ranglijst - wijs, intelligent, meelevend, met een meesterlijk gevoel voor dreiging. Je wordt volledig meegezogen.' - Louise Candlish</p><p>'Mijn favoriete Parks tot nu toe! Zo briljant, zo meeslepend, zo spannend! De spanning bouwt zich steeds verder op tot de adembenemende ontknoping. Van begin tot eind volkomen meeslepend.' - Lucy Clarke</p><p>'Hield me van begin tot eind in zijn greep. Meesterlijk geschreven, met keiharde plotwendingen en boordevol spanning: de beste Parks tot nu toe. Absoluut uitmuntend.' - Claire Douglas</p><p>'Adele Parks is terug met een bloedstollende thriller die je als een gek door de pagina's laat gieren.' - C.L. Taylor</p><p>'Een verslavend verhaal over familiedynamiek met lagen spanning die je meedogenloos in hun greep houden. Een voortreffelijk opgebouwde, spannende rit.' - K.L. Slater</p><p>'Niemand doet "family noir" zoals Adele Parks en ONZE PRACHTIGE PUINHOOP is een absolute meesterklas - waarin één vreselijke fout het perfecte leven van een vrouw aan een zijden draadje laat hangen.' - T.M. Logan </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Moord onder de mistletoe]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770468/moord-onder-de-mistletoe-liz-fielding</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770468/moord-onder-de-mistletoe-liz-fielding"/>
+        <updated>2026-12-13T22:28:41.575Z</updated>
+        <summary type="html"><![CDATA[Een cozy moordmysterie vol plottwists]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083770468?aid=kb-online-bibliotheek&sid=24&dts=1797109079787&sig=a917b76e1f133920d9a4261b6e2dd82de4d5d989bc7fa6d6740bd2ff1cda8411&width=320" alt="Omslag van 'Moord onder de mistletoe'" title="Omslag van 'Moord onder de mistletoe'">
+<p>Een meeslepend kerstmysterie vol plottwists Maak kennis met Abby, de drukke moeder van drie tieners, tuinexpert en de ster van je favoriete cozy moordmysterie! Abby Finch komt aan bij de oude parochiezaal, met feestelijke mistletoe en hulst, om te helpen met de kerstversiering. Maar als ze binnen is, slaat het noodlot toe. Edward Marsh reikt naar de antieke ster bovenin de boom om die te controleren. Er klinkt een knetterend geluid en de lichten gaan uit. Dan volgt een misselijkmakende klap. In het licht van haar telefoon ziet Abby dat Edward dood is. Al snel wordt duidelijk dat het geen ongeluk was. Het echte doelwit was Gregory Tatton. Een charmante zilvervos. Populair bij de dames van de seniorenclub. En een afperser, zo blijkt... Abby wil gerechtigheid voor Edward, maar zichzelf in gevaar brengen staat deze kerst niet op haar verlanglijst.  Wie is stout geweest? En wie braaf? Wie was de moordenaar?</p><p>Fans van Faith Martin, Richard Osman, Robert Thorogood en M.C. Beaton zullen genieten van MOORD ONDER DE MISTLETOE .  REACTIES OP MOORD ONDER DE MISTLETOE  'Een geweldig cosy mysterie met  slim speurwerk, goed uitgewerkte personages  en een paar  echte wow-verrassingen .' - Jan T. ⭐⭐⭐⭐⭐ 'Een  heerlijk cosy moordmysterie  met een gestaag tempo en boeiende personages. Ik kijk ernaar uit om meer van deze auteur te lezen.' - Karin H. ⭐⭐⭐⭐⭐ ' Een fijne cozy . Echt een verhaal om lekker mee onder de deken te kruipen met een kop thee. Cosy wintermysteries zijn de beste.' - Moniqua S. ⭐⭐⭐⭐⭐ ' Een eigenzinnige hoofdpersoon, een charmant dorpje, moord en chaos  - het perfecte recept voor een cosy mysterie. Weer een pageturner van deze getalenteerde auteur. Het verhaal leest vlot en heeft een cast van realistische personages.' - Brenda B. ⭐⭐⭐⭐⭐ 'Dit bleek  het ideale cosy mysterie  te zijn, perfect getimed voor de feestdagen.' - Miranda S. ⭐⭐⭐⭐⭐ 'Charmant, cozy kerstmysterie met een innemende vrouwelijke hoofdpersoon.  Ik vond Abby heel goed uitgewerkt; het voelt alsof je haar kent.  Een slimme plot en een paar echt hatelijke schurken.' - Amanda P. ⭐⭐⭐⭐⭐ 'Goed geschreven verhaal met een</p><p>heel slim plot en een geweldig mysterie  dat mijn aandacht van begin tot eind vasthield - dit keer had ik geen idee wie het gedaan kon hebben.' - Avril H. ⭐⭐⭐⭐⭐  DE DETECTIVE  Abby Finch gaf haar droom van goud winnen op de Chelsea Flower Show op om voor haar depressieve moeder te zorgen, waarna een zwangerschap en een huwelijk volgden. Het was geen rozegeur en maneschijn, maar ze hield er drie lieve kinderen aan over. Tegenwoordig heeft ze haar handen vol aan de zorg haar gezin, de nasleep van de dood van haar bijna-ex en het runnen van haar tuinbedrijf. Gelukkig kan ze leunen op geweldige vrienden.  DE SETTING  Het mooie Maybridge is een charmant dorp in de Engelse Cotswolds, met een lange geschiedenis die teruggaat tot de Tudor-tijd. Het is het soort plek waar iedereen elkaar kent, met een fraaie boekwinkel bij de brug, een populair café aan de rivier en een bruisende kerstmarkt. Bristol is niet ver en er is een grote supermarkt om de hoek. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Adele Parks</name>
+            <name>Liz Fielding</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nog één dag samen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low"/>
+        <updated>2026-12-13T22:28:43.504Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044396768?aid=kb-online-bibliotheek&sid=24&dts=1797156146332&sig=3d45f44ec732382f074c310167bc8ff6c80351f8b35c3374a238a7c9cc2b9b1b&width=320" alt="Omslag van 'Nog één dag samen'" title="Omslag van 'Nog één dag samen'">
+<p>Zou jij je dromen opgeven voor de liefde?  1990: Tijdens een hete, benauwde zomer in Hongkong genieten drie jonge zangeressen van het leven. Elke avond treden ze op voor een groot publiek in een chique hotelbar. De drieëntwintigjarige Schotse zangeres, Moira Chiles, leeft haar droom, samen met Carina Lloyd en Lisa Dixon. Ze werken hard, vieren het leven en staan altijd voor elkaar klaar... Totdat Moira op een dag een keuze moet maken die alles voorgoed verandert.  Vijfendertig jaar later  2025: Tijdens een regenachtige, frisse zomer in Glasgow is Moira net met pensioen, na dertig jaar te hebben gezongen in pubs in Glasgow en op cruiseschepen in het Caribisch gebied. Ze is klaar voor een nieuw avontuur: een reis naar Hongkong, de plek die ze ooit achterliet.  Moira heeft Carina en Lisa al meer dan dertig jaar niet gezien. Zal haar uitnodiging om samen de reis van hun leven te maken hun vriendschap, die ooit zo veel voor hen betekende, nieuw leven inblazen? Of brengt deze terugkeer naar het verleden lang verborgen geheimen aan het licht die hun harten voorgoed kunnen breken? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Shari Low</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blue mountain]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle"/>
+        <updated>2026-12-13T22:28:44.760Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390063?aid=kb-online-bibliotheek&sid=24&dts=1797192130915&sig=b2aa17ed2e3e1acc6263936e59675c54f6b6b501d378764a98d156cd221e48fb&width=320" alt="Omslag van 'Blue mountain'" title="Omslag van 'Blue mountain'">
+<p>Het is een hels jaar geweest voor Jessica Williams. Haar overspelige echtgenoot heeft haar niet alleen failliet laten gaan - hij is ook aangeklaagd. En nu is die klootzak spoorloos verdwenen. Godzijdank is haar oma er. Jess zou het zonder de wijsheid en meedogenloze eerlijkheid van de oude vrouw niet redden.  Maar wanneer haar geliefde oma wordt gearresteerd en verantwoordelijk wordt gehouden voor de grootste massamoord in de geschiedenis van Calaveras County, begint Jess te vermoeden dat haar echtgenoot het nieuwste slachtoffer van haar oma is. Haar oma is niet alleen de oudste gevangene in de gevangenis, ze is ook de enige verdachte seriemoordenaar. Wanneer haar oma's leven aan een zijden draadje hangt, krijgt ze bezoekrecht - en Jess eist de waarheid.  Terwijl haar oma's bekentenissen zich langzaam ontvouwen, wordt Jess meegesleurd in een meedogenloze zoektocht naar gerechtigheid. Gewapend met flarden uit een duister verleden onthult Jess geheimen die zo duister en verwrongen zijn dat ze haar weleens volledig zouden kunnen vernietigen.  Blue mountain is een meeslepende psychologische misdaadthriller vol vlijmscherpe plotwendingen tegen de adembenemend mooie, maar beklemmende achtergrond van de heuvels van Calaveras County. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lisa Michelle</name>
         </author>
     </entry>
     <entry>
@@ -182,15 +244,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Moord onder de mistletoe]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770468/moord-onder-de-mistletoe-liz-fielding</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770468/moord-onder-de-mistletoe-liz-fielding"/>
-        <updated>2026-12-13T22:28:41.575Z</updated>
-        <summary type="html"><![CDATA[Een cozy moordmysterie vol plottwists]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083770468?aid=kb-online-bibliotheek&sid=24&dts=1797109079787&sig=a917b76e1f133920d9a4261b6e2dd82de4d5d989bc7fa6d6740bd2ff1cda8411&width=320" alt="Omslag van 'Moord onder de mistletoe'" title="Omslag van 'Moord onder de mistletoe'">
-<p>Een meeslepend kerstmysterie vol plottwists Maak kennis met Abby, de drukke moeder van drie tieners, tuinexpert en de ster van je favoriete cozy moordmysterie! Abby Finch komt aan bij de oude parochiezaal, met feestelijke mistletoe en hulst, om te helpen met de kerstversiering. Maar als ze binnen is, slaat het noodlot toe. Edward Marsh reikt naar de antieke ster bovenin de boom om die te controleren. Er klinkt een knetterend geluid en de lichten gaan uit. Dan volgt een misselijkmakende klap. In het licht van haar telefoon ziet Abby dat Edward dood is. Al snel wordt duidelijk dat het geen ongeluk was. Het echte doelwit was Gregory Tatton. Een charmante zilvervos. Populair bij de dames van de seniorenclub. En een afperser, zo blijkt... Abby wil gerechtigheid voor Edward, maar zichzelf in gevaar brengen staat deze kerst niet op haar verlanglijst.  Wie is stout geweest? En wie braaf? Wie was de moordenaar?</p><p>Fans van Faith Martin, Richard Osman, Robert Thorogood en M.C. Beaton zullen genieten van MOORD ONDER DE MISTLETOE .  REACTIES OP MOORD ONDER DE MISTLETOE  'Een geweldig cosy mysterie met  slim speurwerk, goed uitgewerkte personages  en een paar  echte wow-verrassingen .' - Jan T. ⭐⭐⭐⭐⭐ 'Een  heerlijk cosy moordmysterie  met een gestaag tempo en boeiende personages. Ik kijk ernaar uit om meer van deze auteur te lezen.' - Karin H. ⭐⭐⭐⭐⭐ ' Een fijne cozy . Echt een verhaal om lekker mee onder de deken te kruipen met een kop thee. Cosy wintermysteries zijn de beste.' - Moniqua S. ⭐⭐⭐⭐⭐ ' Een eigenzinnige hoofdpersoon, een charmant dorpje, moord en chaos  - het perfecte recept voor een cosy mysterie. Weer een pageturner van deze getalenteerde auteur. Het verhaal leest vlot en heeft een cast van realistische personages.' - Brenda B. ⭐⭐⭐⭐⭐ 'Dit bleek  het ideale cosy mysterie  te zijn, perfect getimed voor de feestdagen.' - Miranda S. ⭐⭐⭐⭐⭐ 'Charmant, cozy kerstmysterie met een innemende vrouwelijke hoofdpersoon.  Ik vond Abby heel goed uitgewerkt; het voelt alsof je haar kent.  Een slimme plot en een paar echt hatelijke schurken.' - Amanda P. ⭐⭐⭐⭐⭐ 'Goed geschreven verhaal met een</p><p>heel slim plot en een geweldig mysterie  dat mijn aandacht van begin tot eind vasthield - dit keer had ik geen idee wie het gedaan kon hebben.' - Avril H. ⭐⭐⭐⭐⭐  DE DETECTIVE  Abby Finch gaf haar droom van goud winnen op de Chelsea Flower Show op om voor haar depressieve moeder te zorgen, waarna een zwangerschap en een huwelijk volgden. Het was geen rozegeur en maneschijn, maar ze hield er drie lieve kinderen aan over. Tegenwoordig heeft ze haar handen vol aan de zorg haar gezin, de nasleep van de dood van haar bijna-ex en het runnen van haar tuinbedrijf. Gelukkig kan ze leunen op geweldige vrienden.  DE SETTING  Het mooie Maybridge is een charmant dorp in de Engelse Cotswolds, met een lange geschiedenis die teruggaat tot de Tudor-tijd. Het is het soort plek waar iedereen elkaar kent, met een fraaie boekwinkel bij de brug, een populair café aan de rivier en een bruisende kerstmarkt. Bristol is niet ver en er is een grote supermarkt om de hoek. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Bloemen voor Algernon]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes"/>
+        <updated>2026-12-13T22:28:39.610Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493456259?aid=kb-online-bibliotheek&sid=24&dts=1797200911014&sig=c4c91df7ccb548a37714a50fdcfec85a32aa33a6663683311cdcbc790b47b600&width=320" alt="Omslag van 'Bloemen voor Algernon'" title="Omslag van 'Bloemen voor Algernon'">
+<p>Charlie Gordon heeft een IQ van 68 en werkt als bakkersknecht. Wanneer wetenschappers erin slagen de muis Algernon door een operatie slimmer te maken, krijgt hij als eerste mens diezelfde unieke kans aangeboden. In een wonderlijk, open en eerlijk verslag beschrijft Charlie de voorbereiding op zijn operatie en de tijd erna, wanneer zijn verstandelijke vermogens toenemen. Uit de eerste hand beleeft de lezer mee hoe de wereld voor Charlie steeds minder geheimen krijgt en hoe zijn intellect hem ook een andere blik op zijn verleden gunt. Zowel sociaal, intellectueel als professioneel ziet de toekomst er voor Charlie helemaal anders uit. Tot de laboratoriummuis Algernon zich ineens vreemd begint te gedragen. Bloemen voor Algernon is een ontroerend en bijzonder literair unicum waarvan wereldwijd meer dan vijf miljoen exemplaren verkocht werden. De roman verscheen voor het eerst in 1966 en werd in meer dan dertig landen gepubliceerd, maar de Nederlandse vertaling is al vijftig jaar oud en niet meer beschikbaar. Het bekroonde vertaalduo Annelies de hertogh en Els de Roon Hertoge brengt daar nu verandering in. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Liz Fielding</name>
+            <name>Daniel Keyes</name>
         </author>
     </entry>
     <entry>
@@ -220,17 +281,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nog één dag samen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low"/>
-        <updated>2026-12-13T22:28:43.504Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044396768?aid=kb-online-bibliotheek&sid=24&dts=1797156146332&sig=3d45f44ec732382f074c310167bc8ff6c80351f8b35c3374a238a7c9cc2b9b1b&width=320" alt="Omslag van 'Nog één dag samen'" title="Omslag van 'Nog één dag samen'">
-<p>Zou jij je dromen opgeven voor de liefde?  1990: Tijdens een hete, benauwde zomer in Hongkong genieten drie jonge zangeressen van het leven. Elke avond treden ze op voor een groot publiek in een chique hotelbar. De drieëntwintigjarige Schotse zangeres, Moira Chiles, leeft haar droom, samen met Carina Lloyd en Lisa Dixon. Ze werken hard, vieren het leven en staan altijd voor elkaar klaar... Totdat Moira op een dag een keuze moet maken die alles voorgoed verandert.  Vijfendertig jaar later  2025: Tijdens een regenachtige, frisse zomer in Glasgow is Moira net met pensioen, na dertig jaar te hebben gezongen in pubs in Glasgow en op cruiseschepen in het Caribisch gebied. Ze is klaar voor een nieuw avontuur: een reis naar Hongkong, de plek die ze ooit achterliet.  Moira heeft Carina en Lisa al meer dan dertig jaar niet gezien. Zal haar uitnodiging om samen de reis van hun leven te maken hun vriendschap, die ooit zo veel voor hen betekende, nieuw leven inblazen? Of brengt deze terugkeer naar het verleden lang verborgen geheimen aan het licht die hun harten voorgoed kunnen breken? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Shari Low</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Met mijn vijand op het ijs]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390179/met-mijn-vijand-op-het-ijs-dineen-miller</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390179/met-mijn-vijand-op-het-ijs-dineen-miller"/>
@@ -239,17 +289,6 @@
 <p>Na het grootste verlies van zijn leven terugkeren naar het ijs. Kan deze gedesillusioneerde verdediger zijn liefde voor de sport terugvinden... én voor een beeldschone fotojournalist?  Ik had gezworen nooit meer te ijshockeyen. Toen mijn moeder omkwam bij een auto-ongeluk, gaf ik mijn NHL-droom op om voor mijn zestienjarige zusje te zorgen. Maar nu studeert mijn zus aan een peperdure universiteit en heeft een goede vriend de coaching van de door schandalen geteisterde Florida Sun Kings overgenomen. Hij smeekt me om opnieuw de stick op te pakken. Deze keer als teamcaptain.  Op mijn eerste dag terug in de kleedkamer word ik aangezien voor een bouwvakker door een prachtige, maar nieuwsgierige journaliste. Ik zie geen reden om haar te verbeteren. Journalisten hebben me eerder al genoeg ellende bezorgd. Maar zij is anders. Ze schrijft geen sappige sportverslagen, maar menselijke verhalen. Ze bezit een warmte die ik nog nooit eerder heb gevoeld. En ze weet zelfs mijn zusje te inspireren. Kan ik haar mijn diepste geheimen toevertrouwen? Of zal mijn hart opnieuw gebroken worden?  De perfect sportromance voor lezers die houden van gekwetste helden, gevoelige sporters en een liefde die langzaam tot bloei komt. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Dineen Miller</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blue mountain]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle"/>
-        <updated>2026-12-13T22:28:44.760Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390063?aid=kb-online-bibliotheek&sid=24&dts=1797192130915&sig=b2aa17ed2e3e1acc6263936e59675c54f6b6b501d378764a98d156cd221e48fb&width=320" alt="Omslag van 'Blue mountain'" title="Omslag van 'Blue mountain'">
-<p>Het is een hels jaar geweest voor Jessica Williams. Haar overspelige echtgenoot heeft haar niet alleen failliet laten gaan - hij is ook aangeklaagd. En nu is die klootzak spoorloos verdwenen. Godzijdank is haar oma er. Jess zou het zonder de wijsheid en meedogenloze eerlijkheid van de oude vrouw niet redden.  Maar wanneer haar geliefde oma wordt gearresteerd en verantwoordelijk wordt gehouden voor de grootste massamoord in de geschiedenis van Calaveras County, begint Jess te vermoeden dat haar echtgenoot het nieuwste slachtoffer van haar oma is. Haar oma is niet alleen de oudste gevangene in de gevangenis, ze is ook de enige verdachte seriemoordenaar. Wanneer haar oma's leven aan een zijden draadje hangt, krijgt ze bezoekrecht - en Jess eist de waarheid.  Terwijl haar oma's bekentenissen zich langzaam ontvouwen, wordt Jess meegesleurd in een meedogenloze zoektocht naar gerechtigheid. Gewapend met flarden uit een duister verleden onthult Jess geheimen die zo duister en verwrongen zijn dat ze haar weleens volledig zouden kunnen vernietigen.  Blue mountain is een meeslepende psychologische misdaadthriller vol vlijmscherpe plotwendingen tegen de adembenemend mooie, maar beklemmende achtergrond van de heuvels van Calaveras County. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lisa Michelle</name>
         </author>
     </entry>
     <entry>
@@ -286,6 +325,17 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Onze prachtige puinhoop]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770475/onze-prachtige-puinhoop-adele-parks</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770475/onze-prachtige-puinhoop-adele-parks"/>
+        <updated>2026-12-13T22:28:40.215Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083770475?aid=kb-online-bibliotheek&sid=24&dts=1797061914251&sig=f414c2aa9d3aa76518ff0abf810c8d29a44a666cb2e4ae8444244b3f5ad2da18&width=320" alt="Omslag van 'Onze prachtige puinhoop'" title="Omslag van 'Onze prachtige puinhoop'">
+<p>De verslavende internationale bestseller van de populairste Britse auteur van psychologische thrillers</p><p> Connie kan niet wachten tot haar dochters met Kerstmis weer thuis zijn. Haar oudste, Fran, brengt voor het eerst een vriend mee, en het lege nest zal weer vol zijn met vrienden, familie en jonge liefde.</p><p>Maar zodra ze Zac ziet, weet Connie dat er problemen op komst zijn. Zac herinnert haar aan de ergste fout die ze ooit heeft gemaakt: een man wiens charme en knappe uiterlijk ooit bijna haar huwelijk vernietigden.</p><p>Connie is doodsbang dat haar verleden de toekomst van haar gezin in gevaar zal brengen, maar zij is niet de enige die iets te verbergen heeft. Iemand in huis heeft nog een verwoestend geheim. Een bedrog dat Connies geliefden in levensgevaar zal brengen.</p><p>De nummer één-bestsellerauteur Adele Parks keert terug met een explosief en emotioneel familiedrama dat onderzoekt hoe ver een ouder zal gaan om een kind te beschermen; want er is niets sterker dan een vrouw wier gezin wordt bedreigd.</p><p> Perfect voor fans van Lisa Jewell, Louise Candlish, K.L. Slater, T.M. Logan en Claire Douglas.</p><p>  REACTIES OP ONZE PRACHTIGE PUINHOOP</p><p> 'Een geweldig boek.' - THE OBSERVER, Thriller van de Maand</p><p>'Dit goed opgebouwde, explosieve familiedrama, met voortreffelijke karakterisering, zit vol spanning en de bloedstollende dilemma's houden je op het puntje van je stoel.' - THE SUNDAY TIMES</p><p>'Adele Parks schrijft de ene knaller na de andere, en ONZE PRACHTIGE PUINHOOP is misschien wel haar beste boek tot dusver. Verslavend en briljant.' - Lisa Jewell</p><p>'ONZE PRACHTIGE PUINHOOP springt meteen naar de top van mijn Parks-ranglijst - wijs, intelligent, meelevend, met een meesterlijk gevoel voor dreiging. Je wordt volledig meegezogen.' - Louise Candlish</p><p>'Mijn favoriete Parks tot nu toe! Zo briljant, zo meeslepend, zo spannend! De spanning bouwt zich steeds verder op tot de adembenemende ontknoping. Van begin tot eind volkomen meeslepend.' - Lucy Clarke</p><p>'Hield me van begin tot eind in zijn greep. Meesterlijk geschreven, met keiharde plotwendingen en boordevol spanning: de beste Parks tot nu toe. Absoluut uitmuntend.' - Claire Douglas</p><p>'Adele Parks is terug met een bloedstollende thriller die je als een gek door de pagina's laat gieren.' - C.L. Taylor</p><p>'Een verslavend verhaal over familiedynamiek met lagen spanning die je meedogenloos in hun greep houden. Een voortreffelijk opgebouwde, spannende rit.' - K.L. Slater</p><p>'Niemand doet "family noir" zoals Adele Parks en ONZE PRACHTIGE PUINHOOP is een absolute meesterklas - waarin één vreselijke fout het perfecte leven van een vrouw aan een zijden draadje laat hangen.' - T.M. Logan </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Adele Parks</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Een bundel vol liefde]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390407/een-bundel-vol-liefde-andrea-cumbo</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390407/een-bundel-vol-liefde-andrea-cumbo"/>
@@ -305,55 +355,6 @@
 <p>Ze werden op slag verliefd en zijn elkaar nooit vergeten. In de zonovergoten heuvels van de Provence krijgen ze misschien wel een tweede kans.</p><p>Wanneer Annies perfecte leven in Londen instort, vlucht ze naar het chateau van haar grootmoeder in Frankrijk. Daar wordt ze herenigd met haar jeugdliefde Sebastian.  Terwijl ze samen een dorpsfeest organiseren, laaien oude gevoelens weer op. Maar Annies bedrijf en haar ex-vriend in Londen maken het moeilijk om verder te gaan. Ondertussen houdt Sebastian een geheim verborgen dat alles zou kunnen veranderen.  Kiest Annie voor de veiligheid van haar oude leven of zet ze alles op het spel voor de liefde?  Liefde in de Provence is een hartverwarmend verhaal over de liefde vinden op de plek waar je die het minst verwacht met schilderachtige decors, oprechte romantiek en een vleugje nostalgie. Perfect voor lezers die dol zijn op knusse feelgoodromans. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Poppy Pennington-Smith</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tempt]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044940145/tempt-melanie-harlow</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044940145/tempt-melanie-harlow"/>
-        <updated>2026-12-10T23:41:13.728Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044940145?aid=kb-online-bibliotheek&sid=24&dts=1796911093199&sig=139d99cdaae436b1a98079158d36efa284d7b5b7a0600ce4bb696e24c92a0c3c&width=320" alt="Omslag van 'Tempt'" title="Omslag van 'Tempt'">
-<p>Je kent het verhaal vast wel: de weddingplanner die verliefd wordt op de bruidegom. Maar dit is een ander verhaal. Hier valt ze voor zijn vader. En die bruidegom? Dat is mijn ex. </p><p>Toen een norse maar aantrekkelijke man me in een hotel in Manhattan uit een benarde situatie redde, had ik geen idee wie hij was. Ik wist alleen dat deze bebaarde vreemdeling met zijn beschermende houding precies op het juiste moment verscheen. Door hem besefte ik dat echte gentlemen nog bestaan. Al liet hij die manieren behoorlijk varen toen hij me uitnodigde op zijn kamer. Het was de heetste nacht van mijn leven. Ik had alleen nooit verwacht dat ik de voormalige Navy SEAL ooit nog zou terugzien.</p><p>Tot hij een week later tijdens het repetitiediner dat ik organiseerde werd voorgesteld als Zach, de vader van de bruidegom. Mijn knappe vreemdeling.</p><p>En wat er in New York gebeurde? Dat was duidelijk niet eenmalig. In het openbaar doen we alsof er niets tussen ons speelt. Maar zodra we alleen zijn, kunnen we nauwelijks van elkaar afblijven. Het wordt alleen maar ingewikkelder. Zach ontdekte pas kort geleden dat hij een zoon heeft en wil diens vertrouwen en respect verdienen. Ik ben juist op zoek naar een man die samen met mij een gezin wil stichten. En Zach heeft heel duidelijk gemaakt dat hij die man niet is. Hij is een stuk ouder dan ik, pas gescheiden en woont aan de andere kant van het land. Maar hoe vaak we ook besluiten een grens te trekken, telkens weer gaan we eroverheen. Want iets wat zo verkeerd zou zijn, kan toch onmogelijk zo goed voelen?  'Tempt heeft alles wat ik zoek: spicy scènes, romantische spanning en humor. Voeg daar de aantrekkingskracht tussen Millie en Zach aan toe, en ik ben helemaal verslaafd. Vanaf de eerste pagina niet meer weg te leggen!' - Elsie Silver </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Melanie Harlow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Veertien dagen zonder likes]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271361/veertien-dagen-zonder-likes-nancy-brands</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271361/veertien-dagen-zonder-likes-nancy-brands"/>
-        <updated>2026-12-13T22:28:48.254Z</updated>
-        <summary type="html"><![CDATA[Deze kerst ontdekt Naomi wat écht telt]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465271361?aid=kb-online-bibliotheek&sid=24&dts=1797168483315&sig=cc91bc91b60ff7b675a50ae42b8ef753648b0c15f76020268089081d8ff276e6&width=320" alt="Omslag van 'Veertien dagen zonder likes'" title="Omslag van 'Veertien dagen zonder likes'">
-<p>Voor influencer Naomi klinkt veertien dagen zonder likes als een regelrechte nachtmerrie. Maar nu haar bereik terugloopt, komt een challenge van Qmusic precies op het juiste moment: twee weken volledig offline én vrijwilligerswerk doen in een opvangcentrum voor daklozen. In ruil daarvoor krijgt ze de media-aandacht die ze zo hard nodig heeft. Naomi gaat ervoor. Alleen blijkt het leven zonder scherm verrassend anders dan verwacht. Zeker wanneer ze vrijwilliger Matthijs ontmoet en ze zich steeds meer betrokken voelt bij de mensen in het opvangcentrum. Voor ze het weet, is ze niet alleen soep aan het uitdelen, maar tovert ze de hele plek om in kerstsfeer. En terwijl Naomi dacht precies te weten wat deze challenge haar zou opleveren, ontdekt ze dat sommige dingen niet in likes te vangen zijn. Maar lukt het haar om veertien dagen offline te blijven als de challenge ineens veel persoonlijker wordt dan ze had verwacht? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Nancy Brands</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Write a Love Story]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044937619/how-to-write-a-love-story-catherine-walsh</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044937619/how-to-write-a-love-story-catherine-walsh"/>
-        <updated>2026-12-13T22:28:48.794Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044937619?aid=kb-online-bibliotheek&sid=24&dts=1797152067473&sig=a9ae0db294526dda80e2acc1f079d4919ae5f40580912b4a554ca9516b57d9ce&width=320" alt="Omslag van 'How to Write a Love Story'" title="Omslag van 'How to Write a Love Story'">
-<p>Ciara Sheridan erft van haar vader drie dingen: een verwaarloosd landgoed aan de Ierse kust, het idee voor het laatste deel van zijn succesvolle fantasyserie, én zijn gigantische writer’s block. Alsof dat nog niet genoeg is, stuurt haar vaders New Yorkse uitgever Sam Avery naar Ierland: veelbelovend redacteur en Frank Sheridan-superfan, met als opdracht het langverwachte slotdeel af te maken. Met Sams rode pen in de aanslag en een genadeloze deadline in zicht, moeten Ciara en Sam hun gekibbel en onderlinge irritaties opzijzetten om samen het manuscript af te ronden. Maar terwijl de zomerse temperaturen stijgen, loopt ook de spanning tussen hen op. Wordt hun eigen liefdesverhaal de onverwachte plotwending? ‘Walsh mag zich gerust de feelgood-kroonprinses noemen!’ – Telegraaf ‘Een verhaal dat weet te overtuigen door het interessante hoofdpersonage, de mooie verhaallijn, humor en de pakkende schrijfstijl van Walsh!’ – Boekhopper over Niet meer dan een nacht ‘Kan zo verfilmd worden met de leuke karakters, humor en familierelaties.’ – Boekenkrant </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Catherine Walsh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hoe voeding echt werkt]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044933895/hoe-voeding-echt-werkt-julia-belluz</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044933895/hoe-voeding-echt-werkt-julia-belluz"/>
-        <updated>2026-12-13T22:28:49.373Z</updated>
-        <summary type="html"><![CDATA[De wetenschap die verandert wat je eet]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044933895?aid=kb-online-bibliotheek&sid=24&dts=1797163439856&sig=005e2902fda9947474c792de0a04b000b4ab961c9ad7e9ef92b86703ce0b8b9a&width=320" alt="Omslag van 'Hoe voeding echt werkt'" title="Omslag van 'Hoe voeding echt werkt'">
-<p>Hoe voeding echt werkt ontrafelen Julia Belluz en Kevin Hall alle gezondheidsmythes en afvalhypes. Ze laten zien hoe je omgeving je eetgedrag beïnvloedt en geven inzicht in wat er op je bord ligt, hoe het daar terechtkomt en waarom je het eet. Dit boek helpt je om eindelijk de juiste voedingskeuzes te maken.</p><p></p><p>‘Als je wilt begrijpen hoe alles rond voeding zo omstreden is geworden en waarom we nog steeds discussiëren over de vraag of je beter meer of minder vetten, koolhydraten, eiwitten of vitaminen kunt eten, móét je Hoe voeding echt werkt lezen.’ – Marion Nestle, NYU-professor en auteur van What to Eat Now </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Julia Belluz</name>
-        </author>
-        <author>
-            <name>Kevin Hall</name>
         </author>
     </entry>
 </feed>
