@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-16T02:44:02.647Z</updated>
+    <updated>2026-12-16T17:42:40.652Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -22,18 +22,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Als een vlieg in een spinnenweb]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272637/als-een-vlieg-in-een-spinnenweb-mark-smit</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272637/als-een-vlieg-in-een-spinnenweb-mark-smit"/>
-        <updated>2026-12-15T03:01:21.043Z</updated>
-        <summary type="html"><![CDATA[anders omgaan met dementie]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272637?aid=kb-online-bibliotheek&sid=24&dts=1797264383425&sig=5855200e2e55059bc35b7be7f1d0031625d5e3645ae1d47c525c1f8b508fbd3c&width=320" alt="Omslag van 'Als een vlieg in een spinnenweb'" title="Omslag van 'Als een vlieg in een spinnenweb'">
-<p>Persoonlijke verhalen over het belang van het centraal stellen van de mens, niet de ziekte, in de zorg voor mensen met dementie.</p>]]></content>
-        <author>
-            <name>Mark Smit</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[ADHD]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272644/adhd-laura-batstra</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272644/adhd-laura-batstra"/>
@@ -43,6 +31,18 @@
 <p>Uitleg over wat ADHD wel en niet is en een pleidooi om ADHD niet als ziekte te beschouwen.</p>]]></content>
         <author>
             <name>Laura Batstra</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Als een vlieg in een spinnenweb]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272637/als-een-vlieg-in-een-spinnenweb-mark-smit</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272637/als-een-vlieg-in-een-spinnenweb-mark-smit"/>
+        <updated>2026-12-15T03:01:21.043Z</updated>
+        <summary type="html"><![CDATA[anders omgaan met dementie]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272637?aid=kb-online-bibliotheek&sid=24&dts=1797264383425&sig=5855200e2e55059bc35b7be7f1d0031625d5e3645ae1d47c525c1f8b508fbd3c&width=320" alt="Omslag van 'Als een vlieg in een spinnenweb'" title="Omslag van 'Als een vlieg in een spinnenweb'">
+<p>Persoonlijke verhalen over het belang van het centraal stellen van de mens, niet de ziekte, in de zorg voor mensen met dementie.</p>]]></content>
+        <author>
+            <name>Mark Smit</name>
         </author>
     </entry>
     <entry>
@@ -73,17 +73,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kapitalisme is seksisme]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen"/>
-        <updated>2026-12-12T22:51:53.358Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463812429?aid=kb-online-bibliotheek&sid=24&dts=1797107297336&sig=34b231fb4a9bc9b6c11f7150a2d9ef29144184ca724b4b2d30e426994e219bf4&width=320" alt="Omslag van 'Kapitalisme is seksisme'" title="Omslag van 'Kapitalisme is seksisme'">
-<p>Jonge vrouwen bevinden zich in een onmogelijke spagaat. Ze willen carrière maken, maar ook een gezin. Niet onzeker worden door influencers, maar zijn ook bang te laat aan botox te beginnen.Binnen het kapitalisme wordt de ongelijkheid tussen man en vrouw schaamteloos uitgebuit. Mannen werken standaard buitenshuis, vrouwen worden nog steeds gezien als 'natuurlijke' verzorgers. Ze leven in een wereld die rijker wordt aan wellness, maar steeds armer aan autonomie en onderlinge verbinding.Doortje Smithuijsen analyseert aan de hand van persoonlijke ervaringen hoe schijnbaar onschuldige fenomenen als moedervloggers en Rocycle onderdeel zijn van een systeem dat vrouwen blijft marginaliseren. Met haar vlijmscherpe blik laat ze zien hoe moeilijk het is om als vrouw binnen dit systeem vrije keuzes te maken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Doortje Smithuijsen</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Narco's in Nederland]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046833063/narco-s-in-nederland-jan-meeus</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046833063/narco-s-in-nederland-jan-meeus"/>
@@ -93,6 +82,17 @@
 <p>‘Zijn personages, van sneue sukkels tot levensgevaarlijke gekken en allemaal geil van geld, zijn kleurrijk. En zijn boodschap overtuigt.’ de Volkskrant‘Legt feilloos bloot hoe Nederland kon uitgroeien tot draaischijf van de internationale drugshandel.’ Wouter Laumans, auteur van Mocro Maffia Een Brabants crimineel netwerk verovert vanaf de jaren negentig de mondiale markt voor xtc en verdient daarmee vele honderden miljoenen euro’s. Kopstukken uit de Amsterdamse onderwereld onderkennen dit succes en willen samenwerken. Zo ontstaat de Brabants-Amsterdamse connectie. Dankzij de zeer winstgevende handel in xtc gaat dit verbond in de onderwereld ook een cruciale rol spelen bij de smokkel van cocaïne naar West-Europa. In Narco’s in Nederland beschrijft onderzoeksjournalist Jan Meeus de complete geschiedenis van de samenwerking tussen Brabantse criminelen als Peter van Dijk, Peer Schoofs en John Gubbels en de Amsterdamse partners, zoals Mink Kok, Dino Soerel en Samir Bouyakhrichan. Het is een relaas over Brabants vernuft en Amsterdamse branie, gepaard gaande met structurele corruptie en huiveringwekkend geweld. Dit verhaal laat glashelder zien hoe Nederland de spil is geworden in de internationale cocaïnehandel, waar pillenboeren uit Brabant de basis voor hebben gelegd.  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Jan Meeus</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kapitalisme is seksisme]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463812429/kapitalisme-is-seksisme-doortje-smithuijsen"/>
+        <updated>2026-12-12T22:51:53.358Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463812429?aid=kb-online-bibliotheek&sid=24&dts=1797107297336&sig=34b231fb4a9bc9b6c11f7150a2d9ef29144184ca724b4b2d30e426994e219bf4&width=320" alt="Omslag van 'Kapitalisme is seksisme'" title="Omslag van 'Kapitalisme is seksisme'">
+<p>Jonge vrouwen bevinden zich in een onmogelijke spagaat. Ze willen carrière maken, maar ook een gezin. Niet onzeker worden door influencers, maar zijn ook bang te laat aan botox te beginnen.Binnen het kapitalisme wordt de ongelijkheid tussen man en vrouw schaamteloos uitgebuit. Mannen werken standaard buitenshuis, vrouwen worden nog steeds gezien als 'natuurlijke' verzorgers. Ze leven in een wereld die rijker wordt aan wellness, maar steeds armer aan autonomie en onderlinge verbinding.Doortje Smithuijsen analyseert aan de hand van persoonlijke ervaringen hoe schijnbaar onschuldige fenomenen als moedervloggers en Rocycle onderdeel zijn van een systeem dat vrouwen blijft marginaliseren. Met haar vlijmscherpe blik laat ze zien hoe moeilijk het is om als vrouw binnen dit systeem vrije keuzes te maken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Doortje Smithuijsen</name>
         </author>
     </entry>
     <entry>
@@ -155,17 +155,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hazeldorp heeft goede voornemens]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa"/>
-        <updated>2026-12-15T03:01:24.047Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083266787?aid=kb-online-bibliotheek&sid=24&dts=1797262939938&sig=a43d8163abd0e21ae69c7961deb6e8b6079d68141570c6ab2c891a89e62491b0&width=320" alt="Omslag van 'Hazeldorp heeft goede voornemens'" title="Omslag van 'Hazeldorp heeft goede voornemens'">
-<p>Een ontroerend cosy verhaal over goede voornemens, oude dromen en een boekencafé in het hart van een dorp. Welkom terug in Hazeldorp. De oliebollenkraam is gesloten, de ijsbaan is afgebroken en in Het Hazelnootje is de decemberdrukte voorbij. Het nieuwe jaar is begonnen, en heel Hazeldorp lijkt goede voornemens te hebben. Emiel eigenlijk niet. Hij vindt zijn leventje wel fijn zo. Hij heeft een boekencafé te runnen terwijl de prijs van koffiebonen door het dak gaat, en Brownie en Maple houden hem ook flink bezig. Met Kimmie wordt het steeds moeilijker om te doen alsof er niets tussen hen is, aangezien hij als een blok voor haar gevallen is. Dus tja... goede voornemens? Wat Emiel betreft mag alles blijven zoals het is. Inclusief zijn lieve, bemoeizuchtige buurvrouw. Maar het dorp heeft andere plannen... Het vierde deel van de Hazeldorp-serie. Los te lezen, maar nog fijner als je Emiel en Brownie al kent. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Marli Elisa</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Als de zon schijnt]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026181511/als-de-zon-schijnt-ellie-dean</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026181511/als-de-zon-schijnt-ellie-dean"/>
@@ -188,6 +177,17 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Hazeldorp heeft goede voornemens]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa"/>
+        <updated>2026-12-15T03:01:24.047Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083266787?aid=kb-online-bibliotheek&sid=24&dts=1797262939938&sig=a43d8163abd0e21ae69c7961deb6e8b6079d68141570c6ab2c891a89e62491b0&width=320" alt="Omslag van 'Hazeldorp heeft goede voornemens'" title="Omslag van 'Hazeldorp heeft goede voornemens'">
+<p>Een ontroerend cosy verhaal over goede voornemens, oude dromen en een boekencafé in het hart van een dorp. Welkom terug in Hazeldorp. De oliebollenkraam is gesloten, de ijsbaan is afgebroken en in Het Hazelnootje is de decemberdrukte voorbij. Het nieuwe jaar is begonnen, en heel Hazeldorp lijkt goede voornemens te hebben. Emiel eigenlijk niet. Hij vindt zijn leventje wel fijn zo. Hij heeft een boekencafé te runnen terwijl de prijs van koffiebonen door het dak gaat, en Brownie en Maple houden hem ook flink bezig. Met Kimmie wordt het steeds moeilijker om te doen alsof er niets tussen hen is, aangezien hij als een blok voor haar gevallen is. Dus tja... goede voornemens? Wat Emiel betreft mag alles blijven zoals het is. Inclusief zijn lieve, bemoeizuchtige buurvrouw. Maar het dorp heeft andere plannen... Het vierde deel van de Hazeldorp-serie. Los te lezen, maar nog fijner als je Emiel en Brownie al kent. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Marli Elisa</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Juliet]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge"/>
@@ -196,6 +196,17 @@
 <p>Juni 1940 Lily heeft eindelijk een plek gevonden waar ze zich thuis voelt. Samen met Autumn probeert ze een nieuw leven op te bouwen, omringd door de mensen die haar dierbaar zijn. Maar wanneer de Tweede Wereldoorlog Europa in zijn greep krijgt, verandert alles in een oogwenk. Terwijl de Duitse bezetting levens op scherp zet, maken angst, verlies en onzekerheid elke dag zwaarder. Vrienden en familie worden gedwongen keuzes te maken die hun levens voorgoed zullen veranderen. Ook Lily ontdekt dat liefde, loyaliteit en moed soms een hoge prijs vragen. Kan ze haar dierbaren beschermen wanneer de wereld om haar heen langzaam instort? En hoeveel offers is een moeder bereid te brengen om haar kind een toekomst te geven? Dit derde en laatste deel van de historische trilogie 'Waar de mist niet kan komen'' is een aangrijpend verhaal over familie, liefde, moed en hoop in een tijd waarin menselijkheid kostbaarder is dan ooit. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Aster Borge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tempt]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044940145/tempt-melanie-harlow</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044940145/tempt-melanie-harlow"/>
+        <updated>2026-12-10T23:41:13.728Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044940145?aid=kb-online-bibliotheek&sid=24&dts=1796911093199&sig=139d99cdaae436b1a98079158d36efa284d7b5b7a0600ce4bb696e24c92a0c3c&width=320" alt="Omslag van 'Tempt'" title="Omslag van 'Tempt'">
+<p>Je kent het verhaal vast wel: de weddingplanner die verliefd wordt op de bruidegom. Maar dit is een ander verhaal. Hier valt ze voor zijn vader. En die bruidegom? Dat is mijn ex. </p><p>Toen een norse maar aantrekkelijke man me in een hotel in Manhattan uit een benarde situatie redde, had ik geen idee wie hij was. Ik wist alleen dat deze bebaarde vreemdeling met zijn beschermende houding precies op het juiste moment verscheen. Door hem besefte ik dat echte gentlemen nog bestaan. Al liet hij die manieren behoorlijk varen toen hij me uitnodigde op zijn kamer. Het was de heetste nacht van mijn leven. Ik had alleen nooit verwacht dat ik de voormalige Navy SEAL ooit nog zou terugzien.</p><p>Tot hij een week later tijdens het repetitiediner dat ik organiseerde werd voorgesteld als Zach, de vader van de bruidegom. Mijn knappe vreemdeling.</p><p>En wat er in New York gebeurde? Dat was duidelijk niet eenmalig. In het openbaar doen we alsof er niets tussen ons speelt. Maar zodra we alleen zijn, kunnen we nauwelijks van elkaar afblijven. Het wordt alleen maar ingewikkelder. Zach ontdekte pas kort geleden dat hij een zoon heeft en wil diens vertrouwen en respect verdienen. Ik ben juist op zoek naar een man die samen met mij een gezin wil stichten. En Zach heeft heel duidelijk gemaakt dat hij die man niet is. Hij is een stuk ouder dan ik, pas gescheiden en woont aan de andere kant van het land. Maar hoe vaak we ook besluiten een grens te trekken, telkens weer gaan we eroverheen. Want iets wat zo verkeerd zou zijn, kan toch onmogelijk zo goed voelen?  'Tempt heeft alles wat ik zoek: spicy scènes, romantische spanning en humor. Voeg daar de aantrekkingskracht tussen Millie en Zach aan toe, en ik ben helemaal verslaafd. Vanaf de eerste pagina niet meer weg te leggen!' - Elsie Silver </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Melanie Harlow</name>
         </author>
     </entry>
     <entry>
@@ -211,50 +222,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nog één dag samen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low"/>
-        <updated>2026-12-13T22:28:43.504Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044396768?aid=kb-online-bibliotheek&sid=24&dts=1797156146332&sig=3d45f44ec732382f074c310167bc8ff6c80351f8b35c3374a238a7c9cc2b9b1b&width=320" alt="Omslag van 'Nog één dag samen'" title="Omslag van 'Nog één dag samen'">
-<p>Zou jij je dromen opgeven voor de liefde?  1990: Tijdens een hete, benauwde zomer in Hongkong genieten drie jonge zangeressen van het leven. Elke avond treden ze op voor een groot publiek in een chique hotelbar. De drieëntwintigjarige Schotse zangeres, Moira Chiles, leeft haar droom, samen met Carina Lloyd en Lisa Dixon. Ze werken hard, vieren het leven en staan altijd voor elkaar klaar... Totdat Moira op een dag een keuze moet maken die alles voorgoed verandert.  Vijfendertig jaar later  2025: Tijdens een regenachtige, frisse zomer in Glasgow is Moira net met pensioen, na dertig jaar te hebben gezongen in pubs in Glasgow en op cruiseschepen in het Caribisch gebied. Ze is klaar voor een nieuw avontuur: een reis naar Hongkong, de plek die ze ooit achterliet.  Moira heeft Carina en Lisa al meer dan dertig jaar niet gezien. Zal haar uitnodiging om samen de reis van hun leven te maken hun vriendschap, die ooit zo veel voor hen betekende, nieuw leven inblazen? Of brengt deze terugkeer naar het verleden lang verborgen geheimen aan het licht die hun harten voorgoed kunnen breken? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Shari Low</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blue mountain]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle"/>
-        <updated>2026-12-13T22:28:44.760Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390063?aid=kb-online-bibliotheek&sid=24&dts=1797192130915&sig=b2aa17ed2e3e1acc6263936e59675c54f6b6b501d378764a98d156cd221e48fb&width=320" alt="Omslag van 'Blue mountain'" title="Omslag van 'Blue mountain'">
-<p>Het is een hels jaar geweest voor Jessica Williams. Haar overspelige echtgenoot heeft haar niet alleen failliet laten gaan - hij is ook aangeklaagd. En nu is die klootzak spoorloos verdwenen. Godzijdank is haar oma er. Jess zou het zonder de wijsheid en meedogenloze eerlijkheid van de oude vrouw niet redden.  Maar wanneer haar geliefde oma wordt gearresteerd en verantwoordelijk wordt gehouden voor de grootste massamoord in de geschiedenis van Calaveras County, begint Jess te vermoeden dat haar echtgenoot het nieuwste slachtoffer van haar oma is. Haar oma is niet alleen de oudste gevangene in de gevangenis, ze is ook de enige verdachte seriemoordenaar. Wanneer haar oma's leven aan een zijden draadje hangt, krijgt ze bezoekrecht - en Jess eist de waarheid.  Terwijl haar oma's bekentenissen zich langzaam ontvouwen, wordt Jess meegesleurd in een meedogenloze zoektocht naar gerechtigheid. Gewapend met flarden uit een duister verleden onthult Jess geheimen die zo duister en verwrongen zijn dat ze haar weleens volledig zouden kunnen vernietigen.  Blue mountain is een meeslepende psychologische misdaadthriller vol vlijmscherpe plotwendingen tegen de adembenemend mooie, maar beklemmende achtergrond van de heuvels van Calaveras County. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lisa Michelle</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De dochter van Hongkong]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044397277/de-dochter-van-hongkong-siobhan-daiko</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044397277/de-dochter-van-hongkong-siobhan-daiko"/>
-        <updated>2026-12-13T22:28:40.914Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044397277?aid=kb-online-bibliotheek&sid=24&dts=1797088022354&sig=a0c40e29c4e08555ad6f9f3acf72ba563f4ea345dd6687f6e1d257637d5dd140&width=320" alt="Omslag van 'De dochter van Hongkong'" title="Omslag van 'De dochter van Hongkong'">
-<p>Gebaseerd op een waargebeurd verhaal: een meeslepende roman over liefde en overleven tegen alle verwachtingen in.  Voorjaar 1939. De charmante William Burton en de beeldschone Constance Han vertrekken met hetzelfde passagiersschip vanuit Londen naar Hongkong.  Connie raakt gefascineerd door Wills talent voor het schrijven van poëzie. Terwijl de liefde tussen hen opbloeit, biedt ze aan hem Kantonees te leren om hem te helpen bij zijn nieuwe functie als cadet in de koloniale dienst.  Eenmaal aangekomen in Hongkong wordt Connie echter geconfronteerd met haar plicht tegenover haar Euraziatische ouders, die willen dat ze trouwt met iemand uit haar eigen gemeenschap.  Wanneer de oorlog uitbreekt worden Connie en Will meegesleurd in een conflict dat veel groter is dan hun strijd tegen vooroordelen. Kunnen ze de oorlog overleven en samen een toekomst opbouwen? Of zullen krachten buiten hun macht hen voorgoed uit elkaar drijven?  Een aangrijpende historische roman over liefde, doorzettingsvermogen en hoop. Voor fans van Santa Montefiore en Corina Bomann. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Siobhan Daiko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bloemen voor Algernon]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes"/>
-        <updated>2026-12-13T22:28:39.610Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493456259?aid=kb-online-bibliotheek&sid=24&dts=1797200911014&sig=c4c91df7ccb548a37714a50fdcfec85a32aa33a6663683311cdcbc790b47b600&width=320" alt="Omslag van 'Bloemen voor Algernon'" title="Omslag van 'Bloemen voor Algernon'">
-<p>Charlie Gordon heeft een IQ van 68 en werkt als bakkersknecht. Wanneer wetenschappers erin slagen de muis Algernon door een operatie slimmer te maken, krijgt hij als eerste mens diezelfde unieke kans aangeboden. In een wonderlijk, open en eerlijk verslag beschrijft Charlie de voorbereiding op zijn operatie en de tijd erna, wanneer zijn verstandelijke vermogens toenemen. Uit de eerste hand beleeft de lezer mee hoe de wereld voor Charlie steeds minder geheimen krijgt en hoe zijn intellect hem ook een andere blik op zijn verleden gunt. Zowel sociaal, intellectueel als professioneel ziet de toekomst er voor Charlie helemaal anders uit. Tot de laboratoriummuis Algernon zich ineens vreemd begint te gedragen. Bloemen voor Algernon is een ontroerend en bijzonder literair unicum waarvan wereldwijd meer dan vijf miljoen exemplaren verkocht werden. De roman verscheen voor het eerst in 1966 en werd in meer dan dertig landen gepubliceerd, maar de Nederlandse vertaling is al vijftig jaar oud en niet meer beschikbaar. Het bekroonde vertaalduo Annelies de hertogh en Els de Roon Hertoge brengt daar nu verandering in. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Daniel Keyes</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[De boekverkoper]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396829/de-boekverkoper-valerie-keogh</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396829/de-boekverkoper-valerie-keogh"/>
@@ -263,32 +230,6 @@
 <p>Helen hoopt dat de boekwinkel haar een nieuwe kans biedt, maar haar verleden sluipt tussen de boekenkasten door, fluistert vanuit de schappen en weigert te verdwijnen.  Helen Appleby verlangt naar een rustig bestaan. Sinds haar vrijlating uit de gevangenis, waar ze vastzat voor doodslag op haar partner, probeert ze haar fouten - al haar fouten - achter zich te laten, haar leven opnieuw op te bouwen en verder te gaan.  Wanneer ze besluit een boekwinkel te openen, weet ze zeker dat dit de perfecte nieuwe start is. Hier, tussen de stilte van de boekenkasten en de pagina's van haar geliefde boeken, kan ze zich verschuilen voor de buitenwereld en opnieuw beginnen. De wereld van boeken lijkt de ideale plek om geluk te vinden - ook al is dat misschien slechts een illusie.  Terwijl Helen zich steeds meer thuis begint te voelen in haar rol als ogenschijnlijk verlegen boekverkoper, lijkt iemand vastbesloten haar nieuwe leven te saboteren en alles wat ze heeft opgebouwd te vernietigen. Maar Helen heeft al eens eerder gedood. Zou ze bereid zijn om het opnieuw te doen om haar toekomst te beschermen?  Voor de lezers van Gemma Rogers, Freida McFadden en Lisa Jewell. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Valerie Keogh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Breken met Big Tech]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083629681/breken-met-big-tech-merijn-de-waal</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083629681/breken-met-big-tech-merijn-de-waal"/>
-        <updated>2026-12-13T22:28:42.918Z</updated>
-        <summary type="html"><![CDATA[Hoe de techbro's jouw leven bepalen en hoe je daarvan te bevrijden]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083629681?aid=kb-online-bibliotheek&sid=24&dts=1797197990557&sig=f5508ffb9f192037696957f84a6dd6dfcc78842d2c7a0979c73a2d6a1c999a65&width=320" alt="Omslag van 'Breken met Big Tech'" title="Omslag van 'Breken met Big Tech'">
-<p>De kans is groot dat je ’s ochtends eerder naar je telefoon grijpt dan naar een kop koffie. En dat een Amerikaans techbedrijf eerder weet dat je wakker bent dan vrijwel iedereen die je kent. De miljardairs uit Silicon Valley achter bedrijven als Apple, Google en Meta zitten in je broekzak, wijzen je de weg, bepalen wat je leest, ziet en luistert en met wie je contact hebt. En ze kunnen, als ze dat willen, je ook van dat alles afsluiten. Onze afhankelijkheid van deze Amerikaanse techbro’s is zo alomvattend dat het bijna onmogelijk lijkt er iets aan te doen. Ondertussen zijn we gevaarlijk kwetsbaar, nu die mannen een verbond zijn aangegaan met de machthebbers in Washington, die Europa inmiddels als rivaal of zelfs als vijand zien. Wie zijn de techbro’s in jouw leven? Hoe ver reikt hun macht? Kun je onafhankelijker van ze worden - en zo ja, hoe? Breken met Big Tech laat helder zien wat er op het spel staat, -voor Europa en voor Nederland- en geeft tips om de regels weer zelf te bepalen. “Dit boek gaat over de strijd van onze tijd. Het is inhoudelijk heel goed, maar het is ook praktisch: je kunt meteen aan de slag.” - Joris Luyendijk </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Merijn de Waal</name>
-        </author>
-        <author>
-            <name>Hanneke Chin-A-Fo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Met mijn vijand op het ijs]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390179/met-mijn-vijand-op-het-ijs-dineen-miller</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390179/met-mijn-vijand-op-het-ijs-dineen-miller"/>
-        <updated>2026-12-13T22:28:44.061Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390179?aid=kb-online-bibliotheek&sid=24&dts=1797182867113&sig=e174947daa0d52a0e86c2b656f6cf17cbb96a82a8a082f5cd6c56fb35e7ad483&width=320" alt="Omslag van 'Met mijn vijand op het ijs'" title="Omslag van 'Met mijn vijand op het ijs'">
-<p>Na het grootste verlies van zijn leven terugkeren naar het ijs. Kan deze gedesillusioneerde verdediger zijn liefde voor de sport terugvinden... én voor een beeldschone fotojournalist?  Ik had gezworen nooit meer te ijshockeyen. Toen mijn moeder omkwam bij een auto-ongeluk, gaf ik mijn NHL-droom op om voor mijn zestienjarige zusje te zorgen. Maar nu studeert mijn zus aan een peperdure universiteit en heeft een goede vriend de coaching van de door schandalen geteisterde Florida Sun Kings overgenomen. Hij smeekt me om opnieuw de stick op te pakken. Deze keer als teamcaptain.  Op mijn eerste dag terug in de kleedkamer word ik aangezien voor een bouwvakker door een prachtige, maar nieuwsgierige journaliste. Ik zie geen reden om haar te verbeteren. Journalisten hebben me eerder al genoeg ellende bezorgd. Maar zij is anders. Ze schrijft geen sappige sportverslagen, maar menselijke verhalen. Ze bezit een warmte die ik nog nooit eerder heb gevoeld. En ze weet zelfs mijn zusje te inspireren. Kan ik haar mijn diepste geheimen toevertrouwen? Of zal mijn hart opnieuw gebroken worden?  De perfect sportromance voor lezers die houden van gekwetste helden, gevoelige sporters en een liefde die langzaam tot bloei komt. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Dineen Miller</name>
         </author>
     </entry>
     <entry>
@@ -314,17 +255,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hemelhoge obsessie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396867/hemelhoge-obsessie-zara-cox</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396867/hemelhoge-obsessie-zara-cox"/>
-        <updated>2026-12-13T22:28:46.589Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044396867?aid=kb-online-bibliotheek&sid=24&dts=1797153966631&sig=ccefa35df878674bf7a14e224bb95acc906b3c66638a31c2f11c4ce29289a0ac&width=320" alt="Omslag van 'Hemelhoge obsessie'" title="Omslag van 'Hemelhoge obsessie'">
-<p>Welkom bij de Indigo Lounge: stap aan boord en laat je remmingen los.  Wanneer Bethany zich weer aan boord van de Indigo Lounge bevindt, dit keer voor haar werk, weet ze dat haar leven opnieuw in een vrije val terecht zal komen. Zachary Savage heeft zich in haar geheugen gegrift en ondanks haar pogingen om haar hart te beschermen, wordt ze teruggetrokken in zijn zinderende, intense wereld van genot, verleiding en duistere geheimen. Tijdens hun vlucht van New York naar Parijs is er geen ontkomen aan hun chemie. Want als je eenmaal lid bent van de Mile High Club, is er geen weg terug.  Maar zelfs de meest fantastische seks zal Bethany's hart niet beschermen wanneer Zach eindelijk klaar is om de waarheid te onthullen... maar is zij wel klaar voor de gevolgen?  Flirterig en stout: dit boek is de zinderende ontknoping van Zach & Bethany's liefdesverhaal. Perfect voor fans van Liz Tomforde en Ana Huang. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Zara Cox</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Onze prachtige puinhoop]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770475/onze-prachtige-puinhoop-adele-parks</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083770475/onze-prachtige-puinhoop-adele-parks"/>
@@ -336,6 +266,87 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[De dochter van Hongkong]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044397277/de-dochter-van-hongkong-siobhan-daiko</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044397277/de-dochter-van-hongkong-siobhan-daiko"/>
+        <updated>2026-12-13T22:28:40.914Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044397277?aid=kb-online-bibliotheek&sid=24&dts=1797088022354&sig=a0c40e29c4e08555ad6f9f3acf72ba563f4ea345dd6687f6e1d257637d5dd140&width=320" alt="Omslag van 'De dochter van Hongkong'" title="Omslag van 'De dochter van Hongkong'">
+<p>Gebaseerd op een waargebeurd verhaal: een meeslepende roman over liefde en overleven tegen alle verwachtingen in.  Voorjaar 1939. De charmante William Burton en de beeldschone Constance Han vertrekken met hetzelfde passagiersschip vanuit Londen naar Hongkong.  Connie raakt gefascineerd door Wills talent voor het schrijven van poëzie. Terwijl de liefde tussen hen opbloeit, biedt ze aan hem Kantonees te leren om hem te helpen bij zijn nieuwe functie als cadet in de koloniale dienst.  Eenmaal aangekomen in Hongkong wordt Connie echter geconfronteerd met haar plicht tegenover haar Euraziatische ouders, die willen dat ze trouwt met iemand uit haar eigen gemeenschap.  Wanneer de oorlog uitbreekt worden Connie en Will meegesleurd in een conflict dat veel groter is dan hun strijd tegen vooroordelen. Kunnen ze de oorlog overleven en samen een toekomst opbouwen? Of zullen krachten buiten hun macht hen voorgoed uit elkaar drijven?  Een aangrijpende historische roman over liefde, doorzettingsvermogen en hoop. Voor fans van Santa Montefiore en Corina Bomann. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Siobhan Daiko</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bloemen voor Algernon]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456259/bloemen-voor-algernon-daniel-keyes"/>
+        <updated>2026-12-13T22:28:39.610Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493456259?aid=kb-online-bibliotheek&sid=24&dts=1797200911014&sig=c4c91df7ccb548a37714a50fdcfec85a32aa33a6663683311cdcbc790b47b600&width=320" alt="Omslag van 'Bloemen voor Algernon'" title="Omslag van 'Bloemen voor Algernon'">
+<p>Charlie Gordon heeft een IQ van 68 en werkt als bakkersknecht. Wanneer wetenschappers erin slagen de muis Algernon door een operatie slimmer te maken, krijgt hij als eerste mens diezelfde unieke kans aangeboden. In een wonderlijk, open en eerlijk verslag beschrijft Charlie de voorbereiding op zijn operatie en de tijd erna, wanneer zijn verstandelijke vermogens toenemen. Uit de eerste hand beleeft de lezer mee hoe de wereld voor Charlie steeds minder geheimen krijgt en hoe zijn intellect hem ook een andere blik op zijn verleden gunt. Zowel sociaal, intellectueel als professioneel ziet de toekomst er voor Charlie helemaal anders uit. Tot de laboratoriummuis Algernon zich ineens vreemd begint te gedragen. Bloemen voor Algernon is een ontroerend en bijzonder literair unicum waarvan wereldwijd meer dan vijf miljoen exemplaren verkocht werden. De roman verscheen voor het eerst in 1966 en werd in meer dan dertig landen gepubliceerd, maar de Nederlandse vertaling is al vijftig jaar oud en niet meer beschikbaar. Het bekroonde vertaalduo Annelies de hertogh en Els de Roon Hertoge brengt daar nu verandering in. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Daniel Keyes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Breken met Big Tech]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083629681/breken-met-big-tech-merijn-de-waal</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083629681/breken-met-big-tech-merijn-de-waal"/>
+        <updated>2026-12-13T22:28:42.918Z</updated>
+        <summary type="html"><![CDATA[Hoe de techbro's jouw leven bepalen en hoe je daarvan te bevrijden]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083629681?aid=kb-online-bibliotheek&sid=24&dts=1797197990557&sig=f5508ffb9f192037696957f84a6dd6dfcc78842d2c7a0979c73a2d6a1c999a65&width=320" alt="Omslag van 'Breken met Big Tech'" title="Omslag van 'Breken met Big Tech'">
+<p>De kans is groot dat je ’s ochtends eerder naar je telefoon grijpt dan naar een kop koffie. En dat een Amerikaans techbedrijf eerder weet dat je wakker bent dan vrijwel iedereen die je kent. De miljardairs uit Silicon Valley achter bedrijven als Apple, Google en Meta zitten in je broekzak, wijzen je de weg, bepalen wat je leest, ziet en luistert en met wie je contact hebt. En ze kunnen, als ze dat willen, je ook van dat alles afsluiten. Onze afhankelijkheid van deze Amerikaanse techbro’s is zo alomvattend dat het bijna onmogelijk lijkt er iets aan te doen. Ondertussen zijn we gevaarlijk kwetsbaar, nu die mannen een verbond zijn aangegaan met de machthebbers in Washington, die Europa inmiddels als rivaal of zelfs als vijand zien. Wie zijn de techbro’s in jouw leven? Hoe ver reikt hun macht? Kun je onafhankelijker van ze worden - en zo ja, hoe? Breken met Big Tech laat helder zien wat er op het spel staat, -voor Europa en voor Nederland- en geeft tips om de regels weer zelf te bepalen. “Dit boek gaat over de strijd van onze tijd. Het is inhoudelijk heel goed, maar het is ook praktisch: je kunt meteen aan de slag.” - Joris Luyendijk </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Merijn de Waal</name>
+        </author>
+        <author>
+            <name>Hanneke Chin-A-Fo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hemelhoge obsessie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396867/hemelhoge-obsessie-zara-cox</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396867/hemelhoge-obsessie-zara-cox"/>
+        <updated>2026-12-13T22:28:46.589Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044396867?aid=kb-online-bibliotheek&sid=24&dts=1797153966631&sig=ccefa35df878674bf7a14e224bb95acc906b3c66638a31c2f11c4ce29289a0ac&width=320" alt="Omslag van 'Hemelhoge obsessie'" title="Omslag van 'Hemelhoge obsessie'">
+<p>Welkom bij de Indigo Lounge: stap aan boord en laat je remmingen los.  Wanneer Bethany zich weer aan boord van de Indigo Lounge bevindt, dit keer voor haar werk, weet ze dat haar leven opnieuw in een vrije val terecht zal komen. Zachary Savage heeft zich in haar geheugen gegrift en ondanks haar pogingen om haar hart te beschermen, wordt ze teruggetrokken in zijn zinderende, intense wereld van genot, verleiding en duistere geheimen. Tijdens hun vlucht van New York naar Parijs is er geen ontkomen aan hun chemie. Want als je eenmaal lid bent van de Mile High Club, is er geen weg terug.  Maar zelfs de meest fantastische seks zal Bethany's hart niet beschermen wanneer Zach eindelijk klaar is om de waarheid te onthullen... maar is zij wel klaar voor de gevolgen?  Flirterig en stout: dit boek is de zinderende ontknoping van Zach & Bethany's liefdesverhaal. Perfect voor fans van Liz Tomforde en Ana Huang. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Zara Cox</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nog één dag samen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044396768/nog-%C3%A9%C3%A9n-dag-samen-shari-low"/>
+        <updated>2026-12-13T22:28:43.504Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044396768?aid=kb-online-bibliotheek&sid=24&dts=1797156146332&sig=3d45f44ec732382f074c310167bc8ff6c80351f8b35c3374a238a7c9cc2b9b1b&width=320" alt="Omslag van 'Nog één dag samen'" title="Omslag van 'Nog één dag samen'">
+<p>Zou jij je dromen opgeven voor de liefde?  1990: Tijdens een hete, benauwde zomer in Hongkong genieten drie jonge zangeressen van het leven. Elke avond treden ze op voor een groot publiek in een chique hotelbar. De drieëntwintigjarige Schotse zangeres, Moira Chiles, leeft haar droom, samen met Carina Lloyd en Lisa Dixon. Ze werken hard, vieren het leven en staan altijd voor elkaar klaar... Totdat Moira op een dag een keuze moet maken die alles voorgoed verandert.  Vijfendertig jaar later  2025: Tijdens een regenachtige, frisse zomer in Glasgow is Moira net met pensioen, na dertig jaar te hebben gezongen in pubs in Glasgow en op cruiseschepen in het Caribisch gebied. Ze is klaar voor een nieuw avontuur: een reis naar Hongkong, de plek die ze ooit achterliet.  Moira heeft Carina en Lisa al meer dan dertig jaar niet gezien. Zal haar uitnodiging om samen de reis van hun leven te maken hun vriendschap, die ooit zo veel voor hen betekende, nieuw leven inblazen? Of brengt deze terugkeer naar het verleden lang verborgen geheimen aan het licht die hun harten voorgoed kunnen breken? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Shari Low</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Met mijn vijand op het ijs]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390179/met-mijn-vijand-op-het-ijs-dineen-miller</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390179/met-mijn-vijand-op-het-ijs-dineen-miller"/>
+        <updated>2026-12-13T22:28:44.061Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390179?aid=kb-online-bibliotheek&sid=24&dts=1797182867113&sig=e174947daa0d52a0e86c2b656f6cf17cbb96a82a8a082f5cd6c56fb35e7ad483&width=320" alt="Omslag van 'Met mijn vijand op het ijs'" title="Omslag van 'Met mijn vijand op het ijs'">
+<p>Na het grootste verlies van zijn leven terugkeren naar het ijs. Kan deze gedesillusioneerde verdediger zijn liefde voor de sport terugvinden... én voor een beeldschone fotojournalist?  Ik had gezworen nooit meer te ijshockeyen. Toen mijn moeder omkwam bij een auto-ongeluk, gaf ik mijn NHL-droom op om voor mijn zestienjarige zusje te zorgen. Maar nu studeert mijn zus aan een peperdure universiteit en heeft een goede vriend de coaching van de door schandalen geteisterde Florida Sun Kings overgenomen. Hij smeekt me om opnieuw de stick op te pakken. Deze keer als teamcaptain.  Op mijn eerste dag terug in de kleedkamer word ik aangezien voor een bouwvakker door een prachtige, maar nieuwsgierige journaliste. Ik zie geen reden om haar te verbeteren. Journalisten hebben me eerder al genoeg ellende bezorgd. Maar zij is anders. Ze schrijft geen sappige sportverslagen, maar menselijke verhalen. Ze bezit een warmte die ik nog nooit eerder heb gevoeld. En ze weet zelfs mijn zusje te inspireren. Kan ik haar mijn diepste geheimen toevertrouwen? Of zal mijn hart opnieuw gebroken worden?  De perfect sportromance voor lezers die houden van gekwetste helden, gevoelige sporters en een liefde die langzaam tot bloei komt. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Dineen Miller</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blue mountain]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390063/blue-mountain-lisa-michelle"/>
+        <updated>2026-12-13T22:28:44.760Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390063?aid=kb-online-bibliotheek&sid=24&dts=1797192130915&sig=b2aa17ed2e3e1acc6263936e59675c54f6b6b501d378764a98d156cd221e48fb&width=320" alt="Omslag van 'Blue mountain'" title="Omslag van 'Blue mountain'">
+<p>Het is een hels jaar geweest voor Jessica Williams. Haar overspelige echtgenoot heeft haar niet alleen failliet laten gaan - hij is ook aangeklaagd. En nu is die klootzak spoorloos verdwenen. Godzijdank is haar oma er. Jess zou het zonder de wijsheid en meedogenloze eerlijkheid van de oude vrouw niet redden.  Maar wanneer haar geliefde oma wordt gearresteerd en verantwoordelijk wordt gehouden voor de grootste massamoord in de geschiedenis van Calaveras County, begint Jess te vermoeden dat haar echtgenoot het nieuwste slachtoffer van haar oma is. Haar oma is niet alleen de oudste gevangene in de gevangenis, ze is ook de enige verdachte seriemoordenaar. Wanneer haar oma's leven aan een zijden draadje hangt, krijgt ze bezoekrecht - en Jess eist de waarheid.  Terwijl haar oma's bekentenissen zich langzaam ontvouwen, wordt Jess meegesleurd in een meedogenloze zoektocht naar gerechtigheid. Gewapend met flarden uit een duister verleden onthult Jess geheimen die zo duister en verwrongen zijn dat ze haar weleens volledig zouden kunnen vernietigen.  Blue mountain is een meeslepende psychologische misdaadthriller vol vlijmscherpe plotwendingen tegen de adembenemend mooie, maar beklemmende achtergrond van de heuvels van Calaveras County. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lisa Michelle</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Een bundel vol liefde]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390407/een-bundel-vol-liefde-andrea-cumbo</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390407/een-bundel-vol-liefde-andrea-cumbo"/>
@@ -344,17 +355,6 @@
 <p>Wanneer de bekroonde schrijfster Lucia Andrews bij de boekwinkel van Min aankomt voor een lezing, zorgt een plotseling sneeuwstorm ervoor dat Lucia noodgedwongen bij Min moet overnachten. Terwijl de sneeuw zich opstapelt, ontstaan er vonken tussen hen. Er ontstaat een band die geen van beiden hadden voorzien, aangewakkerd door Marvel-films en nachtelijke gesprekken in het gezellige appartement van Min boven The Literary Lantern. Maar wanneer hun weekend samen ten einde loopt, dringt de realiteit zich op. Mins angst en Lucia's drukke leven zorgen voor onverwachte obstakels terwijl ze vorm proberen te geven aan hun langeafstandsrelatie.  Kunnen de boekhandelaar die stabiliteit hoog in het vaandel heeft staan en een tourende schrijfster die naar vrijheid hunkert, elkaar vinden in het kleine dorp Barbourton?</p><p>Een bundel vol liefdeis het charmante tweede deel van de De club van rode vlaggen-serie, perfect voor lezers die dol zijn op romantiek in de boekenwereld, langeafstandsrelaties en banden die sterk genoeg zijn om elke kloof te overbruggen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Andrea Cumbo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Liefde in de Provence]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390445/liefde-in-de-provence-poppy-pennington-smith</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390445/liefde-in-de-provence-poppy-pennington-smith"/>
-        <updated>2026-12-13T22:28:47.737Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390445?aid=kb-online-bibliotheek&sid=24&dts=1797156799202&sig=0038d5607dd7a5cf3c45297e285e35e5235ddd32c358f42d81cb2ed1f8cbbc99&width=320" alt="Omslag van 'Liefde in de Provence'" title="Omslag van 'Liefde in de Provence'">
-<p>Ze werden op slag verliefd en zijn elkaar nooit vergeten. In de zonovergoten heuvels van de Provence krijgen ze misschien wel een tweede kans.</p><p>Wanneer Annies perfecte leven in Londen instort, vlucht ze naar het chateau van haar grootmoeder in Frankrijk. Daar wordt ze herenigd met haar jeugdliefde Sebastian.  Terwijl ze samen een dorpsfeest organiseren, laaien oude gevoelens weer op. Maar Annies bedrijf en haar ex-vriend in Londen maken het moeilijk om verder te gaan. Ondertussen houdt Sebastian een geheim verborgen dat alles zou kunnen veranderen.  Kiest Annie voor de veiligheid van haar oude leven of zet ze alles op het spel voor de liefde?  Liefde in de Provence is een hartverwarmend verhaal over de liefde vinden op de plek waar je die het minst verwacht met schilderachtige decors, oprechte romantiek en een vleugje nostalgie. Perfect voor lezers die dol zijn op knusse feelgoodromans. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Poppy Pennington-Smith</name>
         </author>
     </entry>
 </feed>
