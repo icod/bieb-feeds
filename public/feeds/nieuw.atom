@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-16T17:42:40.652Z</updated>
+    <updated>2026-12-17T13:55:22.140Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
@@ -43,6 +43,17 @@
 <p>Persoonlijke verhalen over het belang van het centraal stellen van de mens, niet de ziekte, in de zorg voor mensen met dementie.</p>]]></content>
         <author>
             <name>Mark Smit</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Autonoom]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272958/autonoom-daan-ruiter</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272958/autonoom-daan-ruiter"/>
+        <updated>2026-12-17T13:55:22.139Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272958?aid=kb-online-bibliotheek&sid=24&dts=1797500925607&sig=0138baddd41fe27438c6eea770101d7d32fe52e513a986b06069d77e618b468b&width=320" alt="Omslag van 'Autonoom'" title="Omslag van 'Autonoom'">
+<p>In een wereld waarin de illusie van maakbaarheid hoogtij viert, doet gedragscoach Daan Ruiter het anders. Hij heeft weinig op met zaken als manifesteren en affirmeren. Deze populaire mindsetstroming maakt mensen tot eenheidsworsten die elkaar blindelings volgen en steeds meer op elkaar lijken, terwijl er juist behoefte is aan unieke en krachtige persoonlijkheden die emotioneel en geestelijk onafhankelijk het verschil kunnen maken. Autonoom helpt je bij het ontwikkelen van je eigen persoonlijkheid. Daan moedigt je aan om jezelf mentaal en emotioneel te verkennen. Wie ben jij echt, los van de ander? In dit boek ga je naar de wortels van je gedrag. Je wordt je bewust van welke patronen uit je familiesysteem en sociale systemen je onbewust hebt overgenomen en je ontdekt welke impact oud zeer uit je jeugd heeft op je huidige leven. Dit boek bevat theoretische inzichten en praktijkvoorbeelden uit Daans werk met topsporters en artiesten die op de grootste podia optreden. Het biedt inzichten en concrete tools om een krachtige persoonlijkheid te ontwikkelen, die in de eerste plaats loyaal is aan zichzelf en van daaruit in staat is tot verrijkende verbindingen met anderen. Ben je het zat vast te zitten in belemmerende denk- en gedragspatronen, maskers te dragen om te overleven en volgzaam te leven naar de verwachtingen van anderen? Dan vormt Autonoom het ideale vertrekpunt naar een leven vanuit emotionele en geestelijke onafhankelijkheid. Daan Ruiter is gedragscoach, gespecialiseerd in systemisch werken, familieopstellingen, lichaams- en ademwerk. Hij begeleidt mensen in de topsport, entertainmentwereld en media. Met dit boek wil hij de mentale en emotionele gezondheid van huidige en volgende generaties versterken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Daan Ruiter</name>
         </author>
     </entry>
     <entry>
@@ -107,18 +118,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ijsbrekers]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834435/ijsbrekers-frits-van-rijn</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834435/ijsbrekers-frits-van-rijn"/>
-        <updated>2026-12-15T03:01:22.772Z</updated>
-        <summary type="html"><![CDATA[Hoe Ard Schenk en Kees Verkerk schaatsen professionaliseerden]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789046834435?aid=kb-online-bibliotheek&sid=24&dts=1797303682391&sig=21338d164fdce46da70990955d1e0c2cfd918d9237688a291505aa216e26786d&width=320" alt="Omslag van 'Ijsbrekers'" title="Omslag van 'Ijsbrekers'">
-<p>‘Ard Schenk en Kees Verkerk zijn vijftig jaar geleden de strijd aangegaan met de gevestigde orde om een betere beloning voor de schaatsers af te dwingen. De generaties daarna hebben daarvan geprofiteerd.’ Mark Tuitert Na de successen van Ard Schenk en Kees Verkerk eind jaren 60 en begin jaren 70 groeiden zij uit  tot de boegbeelden van het Nederlandse allround schaatsen. Schaatsen was bij uitstek een amateursport, maar vereiste wel een professionele inzet. Toch kregen de schaatsers in die tijd slechts een vergoeding van 15 gulden per dag van de knsb. Samen met andere internationale toppers uit die tijd probeerden zij in 1972 een commerciële schaatscompetitie op poten te zetten, met hulp van een Amerikaanse miljonair. De nieuwe sportbond issl wilde met de grote namen een revolutie ontketenen door voor het eerst hun sporters te betalen voor hun prestaties. De schaatsprofs werden geboycot door de traditionele internationale schaatsbond met een keiharde concurrentiestrijd als gevolg. IJsbrekers is een journalistieke zoektocht naar het intreden van de commercie in de mondiale schaatssport en onderzoekt vooral ook hoe die ontwikkeling is tegengewerkt en slechts van korte duur is geweest. Was de tijd er nog niet rijp voor? Was de organisatie van de nieuwe bond niet professioneel genoeg, of waren de tegenkrachten te machtig?  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Frits van Rijn</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Komt dit nog goed?]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834534/komt-dit-nog-goed--kristien-bouter</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834534/komt-dit-nog-goed--kristien-bouter"/>
@@ -128,6 +127,18 @@
 <p>Een heerlijke dokters romcom voor liefhebbers van Grey’s Anatomy Wanneer Tess begint als arts-assistent, komt haar droom uit. Hoeveel levens zal ze gaan redden? De realiteit blijkt ietsje anders. Als ze eindelijk doorheeft hoe je een röntgenfoto regelt is ze alweer vergeten wat je moet voorschrijven bij hevige pijnen. Geen enkel college heeft haar kunnen voorbereiden op deze chaos. Bovendien kunnen patiënten behoorlijk veeleisend zijn en gaan sommige gewoon dood! On her watch! Gelukkig is Tess een doorzetter en redt ze zich met haar vlotte babbel meestal goed uit benarde situaties. En het flirten met die leuke Thomas van chirurgie maakt sowieso een hoop goed. Maar is hij wel zo leuk als hij lijkt?  Komt dit nog goed? is een sprankelende ziekenhuisroman vol humor, hectiek en romantiek – gebaseerd op waargebeurde gebeurtenissen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Kristien Bouter</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ijsbrekers]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834435/ijsbrekers-frits-van-rijn</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789046834435/ijsbrekers-frits-van-rijn"/>
+        <updated>2026-12-15T03:01:22.772Z</updated>
+        <summary type="html"><![CDATA[Hoe Ard Schenk en Kees Verkerk schaatsen professionaliseerden]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789046834435?aid=kb-online-bibliotheek&sid=24&dts=1797303682391&sig=21338d164fdce46da70990955d1e0c2cfd918d9237688a291505aa216e26786d&width=320" alt="Omslag van 'Ijsbrekers'" title="Omslag van 'Ijsbrekers'">
+<p>‘Ard Schenk en Kees Verkerk zijn vijftig jaar geleden de strijd aangegaan met de gevestigde orde om een betere beloning voor de schaatsers af te dwingen. De generaties daarna hebben daarvan geprofiteerd.’ Mark Tuitert Na de successen van Ard Schenk en Kees Verkerk eind jaren 60 en begin jaren 70 groeiden zij uit  tot de boegbeelden van het Nederlandse allround schaatsen. Schaatsen was bij uitstek een amateursport, maar vereiste wel een professionele inzet. Toch kregen de schaatsers in die tijd slechts een vergoeding van 15 gulden per dag van de knsb. Samen met andere internationale toppers uit die tijd probeerden zij in 1972 een commerciële schaatscompetitie op poten te zetten, met hulp van een Amerikaanse miljonair. De nieuwe sportbond issl wilde met de grote namen een revolutie ontketenen door voor het eerst hun sporters te betalen voor hun prestaties. De schaatsprofs werden geboycot door de traditionele internationale schaatsbond met een keiharde concurrentiestrijd als gevolg. IJsbrekers is een journalistieke zoektocht naar het intreden van de commercie in de mondiale schaatssport en onderzoekt vooral ook hoe die ontwikkeling is tegengewerkt en slechts van korte duur is geweest. Was de tijd er nog niet rijp voor? Was de organisatie van de nieuwe bond niet professioneel genoeg, of waren de tegenkrachten te machtig?  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Frits van Rijn</name>
         </author>
     </entry>
     <entry>
@@ -177,17 +188,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hazeldorp heeft goede voornemens]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa"/>
-        <updated>2026-12-15T03:01:24.047Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083266787?aid=kb-online-bibliotheek&sid=24&dts=1797262939938&sig=a43d8163abd0e21ae69c7961deb6e8b6079d68141570c6ab2c891a89e62491b0&width=320" alt="Omslag van 'Hazeldorp heeft goede voornemens'" title="Omslag van 'Hazeldorp heeft goede voornemens'">
-<p>Een ontroerend cosy verhaal over goede voornemens, oude dromen en een boekencafé in het hart van een dorp. Welkom terug in Hazeldorp. De oliebollenkraam is gesloten, de ijsbaan is afgebroken en in Het Hazelnootje is de decemberdrukte voorbij. Het nieuwe jaar is begonnen, en heel Hazeldorp lijkt goede voornemens te hebben. Emiel eigenlijk niet. Hij vindt zijn leventje wel fijn zo. Hij heeft een boekencafé te runnen terwijl de prijs van koffiebonen door het dak gaat, en Brownie en Maple houden hem ook flink bezig. Met Kimmie wordt het steeds moeilijker om te doen alsof er niets tussen hen is, aangezien hij als een blok voor haar gevallen is. Dus tja... goede voornemens? Wat Emiel betreft mag alles blijven zoals het is. Inclusief zijn lieve, bemoeizuchtige buurvrouw. Maar het dorp heeft andere plannen... Het vierde deel van de Hazeldorp-serie. Los te lezen, maar nog fijner als je Emiel en Brownie al kent. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Marli Elisa</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Juliet]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493472754/juliet-aster-borge"/>
@@ -196,6 +196,17 @@
 <p>Juni 1940 Lily heeft eindelijk een plek gevonden waar ze zich thuis voelt. Samen met Autumn probeert ze een nieuw leven op te bouwen, omringd door de mensen die haar dierbaar zijn. Maar wanneer de Tweede Wereldoorlog Europa in zijn greep krijgt, verandert alles in een oogwenk. Terwijl de Duitse bezetting levens op scherp zet, maken angst, verlies en onzekerheid elke dag zwaarder. Vrienden en familie worden gedwongen keuzes te maken die hun levens voorgoed zullen veranderen. Ook Lily ontdekt dat liefde, loyaliteit en moed soms een hoge prijs vragen. Kan ze haar dierbaren beschermen wanneer de wereld om haar heen langzaam instort? En hoeveel offers is een moeder bereid te brengen om haar kind een toekomst te geven? Dit derde en laatste deel van de historische trilogie 'Waar de mist niet kan komen'' is een aangrijpend verhaal over familie, liefde, moed en hoop in een tijd waarin menselijkheid kostbaarder is dan ooit. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Aster Borge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hazeldorp heeft goede voornemens]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083266787/hazeldorp-heeft-goede-voornemens-marli-elisa"/>
+        <updated>2026-12-15T03:01:24.047Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083266787?aid=kb-online-bibliotheek&sid=24&dts=1797262939938&sig=a43d8163abd0e21ae69c7961deb6e8b6079d68141570c6ab2c891a89e62491b0&width=320" alt="Omslag van 'Hazeldorp heeft goede voornemens'" title="Omslag van 'Hazeldorp heeft goede voornemens'">
+<p>Een ontroerend cosy verhaal over goede voornemens, oude dromen en een boekencafé in het hart van een dorp. Welkom terug in Hazeldorp. De oliebollenkraam is gesloten, de ijsbaan is afgebroken en in Het Hazelnootje is de decemberdrukte voorbij. Het nieuwe jaar is begonnen, en heel Hazeldorp lijkt goede voornemens te hebben. Emiel eigenlijk niet. Hij vindt zijn leventje wel fijn zo. Hij heeft een boekencafé te runnen terwijl de prijs van koffiebonen door het dak gaat, en Brownie en Maple houden hem ook flink bezig. Met Kimmie wordt het steeds moeilijker om te doen alsof er niets tussen hen is, aangezien hij als een blok voor haar gevallen is. Dus tja... goede voornemens? Wat Emiel betreft mag alles blijven zoals het is. Inclusief zijn lieve, bemoeizuchtige buurvrouw. Maar het dorp heeft andere plannen... Het vierde deel van de Hazeldorp-serie. Los te lezen, maar nog fijner als je Emiel en Brownie al kent. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Marli Elisa</name>
         </author>
     </entry>
     <entry>
@@ -344,17 +355,6 @@
 <p>Het is een hels jaar geweest voor Jessica Williams. Haar overspelige echtgenoot heeft haar niet alleen failliet laten gaan - hij is ook aangeklaagd. En nu is die klootzak spoorloos verdwenen. Godzijdank is haar oma er. Jess zou het zonder de wijsheid en meedogenloze eerlijkheid van de oude vrouw niet redden.  Maar wanneer haar geliefde oma wordt gearresteerd en verantwoordelijk wordt gehouden voor de grootste massamoord in de geschiedenis van Calaveras County, begint Jess te vermoeden dat haar echtgenoot het nieuwste slachtoffer van haar oma is. Haar oma is niet alleen de oudste gevangene in de gevangenis, ze is ook de enige verdachte seriemoordenaar. Wanneer haar oma's leven aan een zijden draadje hangt, krijgt ze bezoekrecht - en Jess eist de waarheid.  Terwijl haar oma's bekentenissen zich langzaam ontvouwen, wordt Jess meegesleurd in een meedogenloze zoektocht naar gerechtigheid. Gewapend met flarden uit een duister verleden onthult Jess geheimen die zo duister en verwrongen zijn dat ze haar weleens volledig zouden kunnen vernietigen.  Blue mountain is een meeslepende psychologische misdaadthriller vol vlijmscherpe plotwendingen tegen de adembenemend mooie, maar beklemmende achtergrond van de heuvels van Calaveras County. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Lisa Michelle</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Een bundel vol liefde]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390407/een-bundel-vol-liefde-andrea-cumbo</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789044390407/een-bundel-vol-liefde-andrea-cumbo"/>
-        <updated>2026-12-13T22:28:47.158Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789044390407?aid=kb-online-bibliotheek&sid=24&dts=1797163210360&sig=8b708d5d461f56e940452678eaf56a7527daf3b35081078dd110d3d0445ab349&width=320" alt="Omslag van 'Een bundel vol liefde'" title="Omslag van 'Een bundel vol liefde'">
-<p>Wanneer de bekroonde schrijfster Lucia Andrews bij de boekwinkel van Min aankomt voor een lezing, zorgt een plotseling sneeuwstorm ervoor dat Lucia noodgedwongen bij Min moet overnachten. Terwijl de sneeuw zich opstapelt, ontstaan er vonken tussen hen. Er ontstaat een band die geen van beiden hadden voorzien, aangewakkerd door Marvel-films en nachtelijke gesprekken in het gezellige appartement van Min boven The Literary Lantern. Maar wanneer hun weekend samen ten einde loopt, dringt de realiteit zich op. Mins angst en Lucia's drukke leven zorgen voor onverwachte obstakels terwijl ze vorm proberen te geven aan hun langeafstandsrelatie.  Kunnen de boekhandelaar die stabiliteit hoog in het vaandel heeft staan en een tourende schrijfster die naar vrijheid hunkert, elkaar vinden in het kleine dorp Barbourton?</p><p>Een bundel vol liefdeis het charmante tweede deel van de De club van rode vlaggen-serie, perfect voor lezers die dol zijn op romantiek in de boekenwereld, langeafstandsrelaties en banden die sterk genoeg zijn om elke kloof te overbruggen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Andrea Cumbo</name>
         </author>
     </entry>
 </feed>
