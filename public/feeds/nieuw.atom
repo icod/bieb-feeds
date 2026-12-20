@@ -2,11 +2,197 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-19T12:53:36.181Z</updated>
+    <updated>2026-12-20T12:59:10.188Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
+    <entry>
+        <title type="html"><![CDATA[Lolita]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789023465584/lolita-vladimir-nabokov</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789023465584/lolita-vladimir-nabokov"/>
+        <updated>2026-12-20T12:58:59.227Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789023465584?aid=kb-online-bibliotheek&sid=24&dts=1797663295793&sig=dc6d15784cdf8eb278675485e0174243cd5f820acd2e040cf9bea420ad501aed&width=320" alt="Omslag van 'Lolita'" title="Omslag van 'Lolita'">
+<p>Relaas van de fatale liefde van een volwassen man voor een nog heel jong, maar geraffineerd meisje.</p>]]></content>
+        <author>
+            <name>Vladimir Nabokov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De verborgen geschiedenis]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789023483151/de-verborgen-geschiedenis-donna-tartt</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789023483151/de-verborgen-geschiedenis-donna-tartt"/>
+        <updated>2026-12-20T12:58:59.853Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789023483151?aid=kb-online-bibliotheek&sid=24&dts=1797702834364&sig=63cc5c4523a2a0d2b7ec5da1fce9f46e9b389543262ac47dc0557e1fac783b36&width=320" alt="Omslag van 'De verborgen geschiedenis'" title="Omslag van 'De verborgen geschiedenis'">
+<p>Vier jongens en een meisje vormen een exclusief groepje studenten klassiek Grieks aan een Amerikaans college waar hun experimenten met oude Griekse riten leiden tot twee moorden.</p>]]></content>
+        <author>
+            <name>Donna Tartt</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De vreemdeling]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789023491125/de-vreemdeling-albert-camus</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789023491125/de-vreemdeling-albert-camus"/>
+        <updated>2026-12-20T12:59:00.592Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789023491125?aid=kb-online-bibliotheek&sid=24&dts=1797771540001&sig=be1bb3ecb5c048673c9355bd7b16e719a4a4d8b283973edaafac713a6a58aacd&width=320" alt="Omslag van 'De vreemdeling'" title="Omslag van 'De vreemdeling'">
+<p>Een wegens moord ter dood veroordeelde jonge man hervindt zichzelf in het aanvaarden van een zekerheid zonder hoop.</p>]]></content>
+        <author>
+            <name>Albert Camus</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De glazen stolp]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789023485346/de-glazen-stolp-sylvia-plath</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789023485346/de-glazen-stolp-sylvia-plath"/>
+        <updated>2026-12-20T12:59:01.214Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789023485346?aid=kb-online-bibliotheek&sid=24&dts=1797766778036&sig=6ac5c6da8dfa8364978ccf6d44073f3163b4f5834743e1f4a1a05f742b2cfdeb&width=320" alt="Omslag van 'De glazen stolp'" title="Omslag van 'De glazen stolp'">
+<p>Terugblik van een jonge vrouw op een crisisperiode die zij op 19-jarige leeftijd doormaakte en waarin zij ingrijpende psychiatrische behandelingen moest ondergaan.</p>]]></content>
+        <author>
+            <name>Sylvia Plath</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Waar de wolken eindigen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464069167/waar-de-wolken-eindigen-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464069167/waar-de-wolken-eindigen-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:01.809Z</updated>
+        <summary type="html"><![CDATA[literaire thriller]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464069167?aid=kb-online-bibliotheek&sid=24&dts=1797763003027&sig=bf463cd24e3864e0a4ebab1d10715f0129718c5ac59132d9b5963a44093e0d14&width=320" alt="Omslag van 'Waar de wolken eindigen'" title="Omslag van 'Waar de wolken eindigen'">
+<p>Het dagelijks leven in het centrum van de Amerikaanse filmindustrie wordt ruw verstoord als de steenrijke Roma systematisch toonaangevende bedrijven begint over te nemen. Behalve geld gebruikt de jonge vrouw ook moeiteloos chantage en seks om het machtigste bedrijf in Hollywood te realiseren. Tegelijkertijd verschijnt de wulpse Morgan, die haar zinnen heeft gezet op de supersterren uit de filmindustrie, ook in de Stad van de Engelen. Zonder blikken of blozen gooit de jonge vrouw al haar charmes in de strijd om de beroemdste mannen en vrouwen in Hollywood tussen de lakens te krijgen. Niets is echter wat het lijkt. "Vierentwintig jaren telt ons bestaan sinds vandaag. Een leven dat voor driekwart is gevuld met eenzaamheid, verdriet, pijn en wreedheden die ons voorgoed hebben getekend. De diepste littekens zijn echter onzichtbaar voor het oog. Ze zijn in onze zielen gekerfd, net als onze wrok." Twee vrouwen met een verleden en een onstilbare wraakzucht. Hollywood zal nooit meer hetzelfde zijn. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[On the road]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789403119212/on-the-road-jack-kerouac</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789403119212/on-the-road-jack-kerouac"/>
+        <updated>2026-12-20T12:59:02.581Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789403119212?aid=kb-online-bibliotheek&sid=24&dts=1797771541929&sig=c7f6a9bfb58d1247690622b30009e4a853dad7f849607b98f5c04a47099a81fc&width=320" alt="Omslag van 'On the road'" title="Omslag van 'On the road'">
+<p>Zoals er in de jaren twintig van de twintigste eeuw de lost generation is geweest, zo was er in de jaren vijfitg de beat generation. De bijbel van die generatie was de roman die Jack Kerouac in 1957 publiceerde: On the Road. De roman vertelt het verhaal van Sal Paradise en zijn aan alcohol, seks, drugs en muziek verslaafde vriend Dean Moriarty, die liftend of in gestolen auto's kriskras door de Verenigde Staten reizen. Hun levenswijze is anti-intellectueel, zonder binding en zonder moraal en ze zetten zich af tegen de gevestigde normen en waarden: ze kiezen voor een ongeremd en onaangepast bestaan.</p><p>  Meer lezen over On the road en Kerouac? Zie dan ook Beatland van Frank Albers. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jack Kerouac</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lage winterzon]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875096/lage-winterzon-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875096/lage-winterzon-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:03.245Z</updated>
+        <summary type="html"><![CDATA[literaire thriller]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789082875096?aid=kb-online-bibliotheek&sid=24&dts=1797683698641&sig=a2d3d09d543a21a883cd08788f352124f91d030084d65ded96612a035f50cbf8&width=320" alt="Omslag van 'Lage winterzon'" title="Omslag van 'Lage winterzon'">
+<p>Lage winterzon is het derde deel van de thrillerserie over Madeline Dawson en het vervolg op Dag van de zon. Nauwelijks hersteld van de gevolgen van de vorige missie moet Madeline Dawson door onvoorziene gebeurtenissen noodgedwongen in de huid kruipen van het ultieme kwaad, een vrouw die op alle continenten zowel gevreesd als bewonderd wordt door de meest gewelddadige en invloedrijke misdaadorganisaties en inlichtingendiensten. In Brighton Beach, het meest zuidelijke deel van Brooklyn, New York City, tussen nietsontziende onderwereldfiguren en corrupte politieagenten, zal Madeline de duisternis in zichzelf moeten bovenhalen om met bloed de weg te plaveien naar het ware doelwit: een onbekend persoon die al decennialang op meedogenloze wijze leiding geeft aan een van 's wereld machtigste misdaadsyndicaten. Een missie die Madeline opnieuw zwaar op de proef zal stellen. Maar ook een missie die haar leven voorgoed zal veranderen... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dag van de zon]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875058/dag-van-de-zon-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875058/dag-van-de-zon-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:03.968Z</updated>
+        <summary type="html"><![CDATA[literaire thriller]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789082875058?aid=kb-online-bibliotheek&sid=24&dts=1797771543392&sig=b8afe63a59b1dda8b4c31a4ae860e9d782dd22de76d1dac42f2cbd2e084d6fd6&width=320" alt="Omslag van 'Dag van de zon'" title="Omslag van 'Dag van de zon'">
+<p>Dag van de zon is het tweede deel van de thrillerserie over Madeline Dawson en het vervolg op Zon van de nacht. Op een geheime locatie in de Florida Keys komt Madeline te weten wie de mensen zijn die haar uit Idaho hebben meegenomen en wat haar rol bij hen was. Tijdens het leven dat ze vóór haar geheugenverlies leidde, telde een mensenleven niet en kon iedere dag de laatste zijn. Hoewel herinneringen ontbreken, is het een leven waarnaar ze terugverlangt. Dat leven brengt Madeline nu via metropolen en prachtige oorden, over vele hindernissen en langs talrijke doden, naar een levensgevaarlijke plek aan de andere kant van de wereld om een duivels regime ten val te brengen. Falen zal niet alleen haar eigen dood betekenen, maar ook die van een aanzienlijk deel van de wereldbevolking. Dan lijkt een persoon uit een ver verleden roet in het eten te gooien... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zon van de nacht]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875034/zon-van-de-nacht-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875034/zon-van-de-nacht-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:04.643Z</updated>
+        <summary type="html"><![CDATA[literaire thriller]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789082875034?aid=kb-online-bibliotheek&sid=24&dts=1797695641583&sig=690a8832d8542456b8a4654db61b2553a2f8a0e93dca1c11c182280cc90096a7&width=320" alt="Omslag van 'Zon van de nacht'" title="Omslag van 'Zon van de nacht'">
+<p>Tijdens een winterse nacht verliest een jonge vrouw ogenschijnlijk door een auto-ongeluk haar geheugen waardoor ze noodgedwongen een nieuw bestaan moet opbouwen in het barre noorden van Idaho. Geplaagd door afschuwelijke nachtmerries, morbide gedachten en een stem in haar hoofd, begint Madeline gaandeweg steeds meer te beseffen dat ze allerminst de vrouw is die zijzelf, en met name haar nieuwe omgeving, denkt te zijn. Wanneer de door haar ingehuurde privédetective ontdekkingen doet over haar nachtmerries en vervolgens over haar leven vóór het ongeluk, blijkt dat zij haar verleden niet met zijn hulp heeft gevonden, maar dat het verleden haar nooit uit het oog heeft verloren. Dat verleden maakt Madeline duidelijk dat ze nog steeds een beslissende rol speelt in een levensgevaarlijk plan om de naderende dreiging van wereldwijde conflicten en chaos af te wenden. Weigeren is een optie. Behalve als bepaalde personen uit Madeline's nieuwe leven haar echt dierbaar zijn... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sant'Anna]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464069150/sant-anna-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464069150/sant-anna-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:05.408Z</updated>
+        <summary type="html"><![CDATA[Een geheim. Een liefde. Een leven.]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464069150?aid=kb-online-bibliotheek&sid=24&dts=1797750011286&sig=afbf636848e0248396d541bf74e54fa92a1c477a477ec1ae1f478825d4e533cd&width=320" alt="Omslag van 'Sant'Anna'" title="Omslag van 'Sant'Anna'">
+<p>Levensverhaal van de bekende Italiaanse modeontwerpster Chiara Arrighetti die een onmenselijk geheim torst sinds 1944.</p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Een leven geleden]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875041/een-leven-geleden-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875041/een-leven-geleden-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:06.021Z</updated>
+        <summary type="html"><![CDATA[roman]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789082875041?aid=kb-online-bibliotheek&sid=24&dts=1797682865081&sig=0ec42289cb52b7709ae56db1e3b2d1e1504e76bafbf2882cdfe0f619a0159bdc&width=320" alt="Omslag van 'Een leven geleden'" title="Omslag van 'Een leven geleden'">
+<p>1972 is het jaar dat voor de 22-jarige Sarah Miller opnieuw alles voorgoed verandert.⁣⁣ ⁣⁣ Worstelend met verschrikkelijke gebeurtenissen uit haar jeugd besluit Sarah de zomer door te brengen op Gasparilla Island, een vredig en rustiek barrière-eilandje in de Golf van Mexico. Op een dag ontmoet ze Evan Bennett; een aantrekkelijke advocaat die na een onbekommerde jeugd een gouden toekomst tegemoet gaat bij het advocatenkantoor van zijn steenrijke ouders.⁣⁣ ⁣⁣ Ondanks hun compleet tegengestelde levens ontstaat algauw een bijzondere liefde tussen beiden. Terwijl de zomer op zijn eind loopt en de dag dat Sarah het eiland zal verlaten snel dichterbij komt, beginnen beiden te beseffen dat ze niet meer zonder elkaar kunnen.⁣⁣ ⁣⁣ Het leven heeft echter andere plannen met hen.⁣⁣ ⁣⁣ Vier decennia later bewijzen Sarah en Evan dat liefde een blijvende kracht kan zijn die levens voor altijd met elkaar verbindt. Echter niet op de wijze zoals ze in de zomer van 1972 droomden.⁣⁣ ⁣⁣ En alweer heeft het leven andere plannen met hen...⁣⁣ </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Een leven lang]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875072/een-leven-lang-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789082875072/een-leven-lang-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:06.769Z</updated>
+        <summary type="html"><![CDATA[roman]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789082875072?aid=kb-online-bibliotheek&sid=24&dts=1797771546179&sig=9ed4ec91c44004ed17793187f2032d135a7c27e69c89a21e424d24641062b658&width=320" alt="Omslag van 'Een leven lang'" title="Omslag van 'Een leven lang'">
+<p>Brianna, dochter van Sarah Miller, en in navolging van haar moeder een van de meest geliefde auteurs van de wereld, leidt met haar man Jake en hun drie jonge kinderen een droomleven aan de prachtige, landelijke oostkust van de VS. Op een schijnbaar fraaie dag komt aan dat droomleven onverwachts een eind en wordt de ergst denkbare nachtmerrie de nieuwe realiteit. De hartverscheurende gebeurtenissen zetten niet alleen haar bestaan volledig op zijn kop, maar brengen Brianna ook aan de rand van de afgrond. "In de stilte van de nacht lijkt het verdriet het grootst. Net als de alsmaar terugkerende vraag dan het hardst klinkt. Een antwoord heb ik echter nog steeds niet. Ik heb echt geen idee wat ik met mijn leven aan moet." Dan, op een allesbepalend moment, kruist Hollywoodster Ethan Hunter, berucht om zijn onberekenbare gedrag en talrijke kortstondige relaties, Brianna's pad. Als ze iemand niet in haar leven kan gebruiken, dan is het wel een man als Ethan... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[November]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464816228/november-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464816228/november-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:07.360Z</updated>
+        <summary type="html"><![CDATA[roman]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464816228?aid=kb-online-bibliotheek&sid=24&dts=1797753918288&sig=4be89bbc6e7b1eb3d9a95e5a25687d4199bf184f87ff06bf4012fd2f576898aa&width=320" alt="Omslag van 'November'" title="Omslag van 'November'">
+<p>Een vrouw die is opgegroeid in een liefdeloos gezin ontmoet een man en sticht een gezin, en verhuist naar een landelijke Engelse plaats. Ze heeft alles waar ze in haar jeugd van droomde, maar ontdekt dat de liefde ook een keerzijde heeft en het slechtste in een mens naar boven kan halen.</p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Het begin]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464816181/het-begin-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464816181/het-begin-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:07.936Z</updated>
+        <summary type="html"><![CDATA[Ieder begin heeft een einde. Behalve in de liefde. Soms dan.]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464816181?aid=kb-online-bibliotheek&sid=24&dts=1797771517760&sig=f29494a9dbb70b322f651246069bd7ed3d59e7f5e9801067ff8c8e185d716325&width=320" alt="Omslag van 'Het begin'" title="Omslag van 'Het begin'">
+<p>Een vrouw verlaat in 1962 New York City om haar geluk te zoeken in South Carolina. Ze is tevreden met haar eenvoudige bestaan, maar mist iemand die het leven echt de moeite waard maakt. Dan ontmoet ze een bijzondere man. Zijn haar dromen opgewassen tegen zijn verleden en haar geheimen?</p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De jaren zonder zomer]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464816204/de-jaren-zonder-zomer-jerrad-hoff</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464816204/de-jaren-zonder-zomer-jerrad-hoff"/>
+        <updated>2026-12-20T12:59:08.812Z</updated>
+        <summary type="html"><![CDATA[roman]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464816204?aid=kb-online-bibliotheek&sid=24&dts=1797771548066&sig=80901efc22248a001e6bf1a1462d810ba42a75dc42b06a5dca0d5afba648becb&width=320" alt="Omslag van 'De jaren zonder zomer'" title="Omslag van 'De jaren zonder zomer'">
+<p>Een 70-jarige vrouw onthult aan de hand van haar dagboek de geheimen van haar tijd in Cuba in de jaren 80, toen zij door velen werd veracht. Alles verandert als een bijzondere man haar pad kruist, maar het verleden blijft hen achtervolgen.</p>]]></content>
+        <author>
+            <name>Jerrad Hoff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[La Chute de la Belgique]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417313/la-chute-de-la-belgique-wouter-verschelden</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417313/la-chute-de-la-belgique-wouter-verschelden"/>
+        <updated>2026-12-20T12:59:09.553Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789460417313?aid=kb-online-bibliotheek&sid=24&dts=1797771548951&sig=7e90998cb051ad297b29f25a7b20b13c2e46251d15bbf30ac2eb0659d64d1dcc&width=320" alt="Omslag van 'La Chute de la Belgique'" title="Omslag van 'La Chute de la Belgique'">
+<p>Comment la Belgique a-t-elle pu sombrer entre 2019 et 2024 ? Qu'est-ce qui fait que ce pays est soudainement devenu l'un des élèves les plus faibles de la classe européenne, au point d'être placé sous la tutelle de la Commission européenne ? La chute de la Belgique reconstitue avec précision et en détail cette descente, cette chute. L'échec douloureux du gouvernement fédéral Vivaldi apparaît avant tout comme un échec humain des hauts responsables politiques qui voulaient pourtant faire le contraire. Ce gouvernement était censé prouver que la Belgique fonctionne bel et bien. Vivaldi devait en outre le faire en tant qu'" équipe ", comme l'avait promis le Premier ministre Alexander De Croo en 2020, car "Le travail d'équipe fait gagner des championnats".  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Wouter Verschelden</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Enigma]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460412776/enigma-deflo</id>
@@ -42,17 +228,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De golden Sixties]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460416927/de-golden-sixties-korneel-de-rynck</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789460416927/de-golden-sixties-korneel-de-rynck"/>
-        <updated>2026-12-19T12:53:22.758Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789460416927?aid=kb-online-bibliotheek&sid=24&dts=1797612919595&sig=2c5174834bf8498c9c95441579c03c3c1c4e4d24c15a749adae3f3e235923fdb&width=320" alt="Omslag van 'De golden Sixties'" title="Omslag van 'De golden Sixties'">
-<p>Tijdens de golden sixties nam de welvaart in ons land spectaculair toe. Het dagelijks leven veranderde compleet. Mensen kochten een auto, een televisie, allerlei huishoudtoestellen en er kwam een telefoon in huis. Woningen kregen een badkamer en een binnentoilet. Almaar meer vrouwen gingen uit werken, de pil werd geïntroduceerd en de eerste supermarkten openden hun deuren. Historicus en schrijver Korneel De Rynck vertelt hoe het gewone leven veranderde tussen 1958, het jaar van de Expo, en 1973, toen de oliecrisis uitbrak. Met ook tal van sprekende foto’s. Een boek over spaghetti en Soubry-kamelen, de Melk-brigade en sponzig Expobrood. Over de wagens van toen, de nieuwe snelwegen en het rijbewijs dat je zomaar kon afhalen. En over draaibare tv-antennes en de stofzuigers van Theofiel Boemerang. Herkenbaar voor wie deze periode meemaakte, verrassend voor wie later werd geboren. Opvolger van Vroeger was alles anders, waarvan meer dan 10.000 exemplaren werden verkocht. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Korneel De Rynck</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Wijn]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464369809/wijn-dennis-van-den-buijs</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464369809/wijn-dennis-van-den-buijs"/>
@@ -65,14 +240,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Een teckel in Prada]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820058/een-teckel-in-prada-stefanie-london</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820058/een-teckel-in-prada-stefanie-london"/>
-        <updated>2026-12-19T12:53:24.016Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464820058?aid=kb-online-bibliotheek&sid=24&dts=1797611707993&sig=88daa4fb807c6afc545ad069284e7981b8445dcb022bc1c883c4ba9c6f6791e9&width=320" alt="Omslag van 'Een teckel in Prada'" title="Omslag van 'Een teckel in Prada'">
-<p>Eerste deel in de grappige en sexy romcomserie 'Stad op pootjes'! Influencer zijn klinkt leuk, totdat je een gigantische misser maakt. Dat overkomt social media-consultant Isla Thompson als ze per ongeluk een livestream maakt die een jonge actrice haar carrière kost. Van het ene op het andere moment staat ze op de zwarte lijst bij zo'n beetje iedereen die ertoe doet in het wereldje. Omdat Isla hard geld nodig heeft, neemt ze de eerste baan aan die ze kan krijgen: de zorg voor Camilla – een verwende teckel met een overvolle agenda vol speeldates, beautybehandelingen en huisdierpsychologen. Het is niet alleen Camilla die in Isla's leven komt, het is ook haar baasje, Theo. Al staat hij bekend als 'de kluizenaar van Fifth Avenue', voor Isla stelt hij zich langzaam maar zeker open. En zij? Zij valt harder voor Theo dan ze zichzelf zou moeten toestaan... en ze kan er helemaal niks tegen doen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De golden Sixties]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460416927/de-golden-sixties-korneel-de-rynck</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789460416927/de-golden-sixties-korneel-de-rynck"/>
+        <updated>2026-12-19T12:53:22.758Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789460416927?aid=kb-online-bibliotheek&sid=24&dts=1797612919595&sig=2c5174834bf8498c9c95441579c03c3c1c4e4d24c15a749adae3f3e235923fdb&width=320" alt="Omslag van 'De golden Sixties'" title="Omslag van 'De golden Sixties'">
+<p>Tijdens de golden sixties nam de welvaart in ons land spectaculair toe. Het dagelijks leven veranderde compleet. Mensen kochten een auto, een televisie, allerlei huishoudtoestellen en er kwam een telefoon in huis. Woningen kregen een badkamer en een binnentoilet. Almaar meer vrouwen gingen uit werken, de pil werd geïntroduceerd en de eerste supermarkten openden hun deuren. Historicus en schrijver Korneel De Rynck vertelt hoe het gewone leven veranderde tussen 1958, het jaar van de Expo, en 1973, toen de oliecrisis uitbrak. Met ook tal van sprekende foto’s. Een boek over spaghetti en Soubry-kamelen, de Melk-brigade en sponzig Expobrood. Over de wagens van toen, de nieuwe snelwegen en het rijbewijs dat je zomaar kon afhalen. En over draaibare tv-antennes en de stofzuigers van Theofiel Boemerang. Herkenbaar voor wie deze periode meemaakte, verrassend voor wie later werd geboren. Opvolger van Vroeger was alles anders, waarvan meer dan 10.000 exemplaren werden verkocht. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Stefanie London</name>
+            <name>Korneel De Rynck</name>
         </author>
     </entry>
     <entry>
@@ -102,26 +277,14 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Frans en toch Vlaams]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750485/frans-en-toch-vlaams-wido-bourel</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750485/frans-en-toch-vlaams-wido-bourel"/>
-        <updated>2026-12-19T12:53:25.934Z</updated>
-        <summary type="html"><![CDATA[Het verhaal van Frans-Vlaanderen]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464750485?aid=kb-online-bibliotheek&sid=24&dts=1797614535514&sig=f5d66ff1c812c1000d5b283b3732af5e49e237efb707c4e03aeb6d078c3f0f1f&width=320" alt="Omslag van 'Frans en toch Vlaams'" title="Omslag van 'Frans en toch Vlaams'">
-<p>Tijdens de bekerwedstrijd voetbal tussen de Franse kampioen Paris Saint Germain en het kleine Frans-Vlaamse stadje Kassel kleurden 35.000 supporters, getooid met evenveel Vlaamse leeuwen, het stadion volledig geel-zwart. We bevinden ons hier in het noorden van Frankrijk. En toch noemen de inwoners zich Vlamingen. Hoe Vlaams zijn die Frans-Vlamingen? Spreken ze nog de streektaal? Wat kunnen we leren uit de geschiedenis van deze streek? Hoe is de schreve - de staatsgrens - ontstaan? En wat is er gebeurd nadat de regio door Frankijk werd geannexeerd? Wido Bourel schetst het verhaal van Frans-Vlaanderen door de eeuwen heen. Van de plaats en belang van de regio als rijk deel van het graafschap Vlaanderen, het hertogdom Bourgondië en de Nederlanden, tot het cultureel en economisch verval na de Franse aanhechting. De auteur heeft het zelf beleefd: de onmogelijkheid om de eigen taal te kunnen leren, de censuur op de eigen cultuur en geschiedenis en de strijd voor het behoud van de Vlaamse/Nederlandse identiteit van de streek. Uit het verhaal van Frans-Vlaanderen, maar ook vanuit zijn eigen beleving, schetst hij enkele interessante uitdagingen voor de toekomst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De laatste persoon]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820096/de-laatste-persoon-amy-daws</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820096/de-laatste-persoon-amy-daws"/>
+        <updated>2026-12-20T12:59:10.187Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464820096?aid=kb-online-bibliotheek&sid=24&dts=1797716075505&sig=fa1ee95463620f163f287fd00eedf8fcf76c273f10ff34cb1df8e9df23b5b4f2&width=320" alt="Omslag van 'De laatste persoon'" title="Omslag van 'De laatste persoon'">
+<p>Cozy zit midden in een 'gap year' waarin ze hard bezig is om zich los te maken van haar verleden. Dus als haar zus haar smeekt om te solliciteren als nanny van een lastige cliënt, CEO Max Fletcher, heeft ze niet echt reden om nee te zeggen. Gelukkig verpest ze het gesprek faliekant in haar tie-dye trainingspak en met haar gewauwel over dagdromen. Maar waar Max haar direct wil lozen, ziet zijn dochtertje haar als nieuwe bestie. Hij neemt haar aan en zit opgescheept met een nanny die alles haat waar hij voor staat - geld, status, macht. Maar als tijdens een storm de stroom uitvalt, ontdekt hij dat Cozy hem helemaal niet haat. Sterker nog, hij speelt de hoofd-rol in haar fantasieën. Fantasieën die hij heel graag zou laten uitkomen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Wido Bourel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reünie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417085/re%C3%BCnie-jonas-boets</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417085/re%C3%BCnie-jonas-boets"/>
-        <updated>2026-12-19T12:53:26.646Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789460417085?aid=kb-online-bibliotheek&sid=24&dts=1797613252189&sig=0408388dc3ba2e7accce2fa48257fc178c827fd0e6a393f257ec49ad15cc2c93&width=320" alt="Omslag van 'Reünie'" title="Omslag van 'Reünie'">
-<p>Maak kennis met de jonge Pieter Van In.   Tijdens een reünie in het Brugse Sint-Lodewijkscollege wordt een priester-leraar dood aangetroffen in zijn klaslokaal. De jonge commissaris Pieter Van In gelooft niet in de theorie van misbruik en wraak. Samen met zijn onafscheidelijke collega Guido Versavel graaft hij dieper in het verleden van de aanwezigen op de reünie. Ze komen steeds meer te weten over wat zich tien jaar geleden heeft afgespeeld op de school, en welke trauma's dat heeft veroorzaakt. Zijn superieuren waarderen Van Ins onconventionele methoden allerminst, maar hij moet uitzoeken wie de dader is voor er weer een dode valt.   Jonas Boets treedt in de voetsporen van Aspe met groot respect voor zijn - nog steeds springlevende - oeuvre. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Jonas Boets</name>
+            <name>Amy Daws</name>
         </author>
     </entry>
     <entry>
@@ -148,6 +311,40 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Frans en toch Vlaams]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750485/frans-en-toch-vlaams-wido-bourel</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750485/frans-en-toch-vlaams-wido-bourel"/>
+        <updated>2026-12-19T12:53:25.934Z</updated>
+        <summary type="html"><![CDATA[Het verhaal van Frans-Vlaanderen]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464750485?aid=kb-online-bibliotheek&sid=24&dts=1797614535514&sig=f5d66ff1c812c1000d5b283b3732af5e49e237efb707c4e03aeb6d078c3f0f1f&width=320" alt="Omslag van 'Frans en toch Vlaams'" title="Omslag van 'Frans en toch Vlaams'">
+<p>Tijdens de bekerwedstrijd voetbal tussen de Franse kampioen Paris Saint Germain en het kleine Frans-Vlaamse stadje Kassel kleurden 35.000 supporters, getooid met evenveel Vlaamse leeuwen, het stadion volledig geel-zwart. We bevinden ons hier in het noorden van Frankrijk. En toch noemen de inwoners zich Vlamingen. Hoe Vlaams zijn die Frans-Vlamingen? Spreken ze nog de streektaal? Wat kunnen we leren uit de geschiedenis van deze streek? Hoe is de schreve - de staatsgrens - ontstaan? En wat is er gebeurd nadat de regio door Frankijk werd geannexeerd? Wido Bourel schetst het verhaal van Frans-Vlaanderen door de eeuwen heen. Van de plaats en belang van de regio als rijk deel van het graafschap Vlaanderen, het hertogdom Bourgondië en de Nederlanden, tot het cultureel en economisch verval na de Franse aanhechting. De auteur heeft het zelf beleefd: de onmogelijkheid om de eigen taal te kunnen leren, de censuur op de eigen cultuur en geschiedenis en de strijd voor het behoud van de Vlaamse/Nederlandse identiteit van de streek. Uit het verhaal van Frans-Vlaanderen, maar ook vanuit zijn eigen beleving, schetst hij enkele interessante uitdagingen voor de toekomst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Wido Bourel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reünie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417085/re%C3%BCnie-jonas-boets</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417085/re%C3%BCnie-jonas-boets"/>
+        <updated>2026-12-19T12:53:26.646Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789460417085?aid=kb-online-bibliotheek&sid=24&dts=1797613252189&sig=0408388dc3ba2e7accce2fa48257fc178c827fd0e6a393f257ec49ad15cc2c93&width=320" alt="Omslag van 'Reünie'" title="Omslag van 'Reünie'">
+<p>Maak kennis met de jonge Pieter Van In.   Tijdens een reünie in het Brugse Sint-Lodewijkscollege wordt een priester-leraar dood aangetroffen in zijn klaslokaal. De jonge commissaris Pieter Van In gelooft niet in de theorie van misbruik en wraak. Samen met zijn onafscheidelijke collega Guido Versavel graaft hij dieper in het verleden van de aanwezigen op de reünie. Ze komen steeds meer te weten over wat zich tien jaar geleden heeft afgespeeld op de school, en welke trauma's dat heeft veroorzaakt. Zijn superieuren waarderen Van Ins onconventionele methoden allerminst, maar hij moet uitzoeken wie de dader is voor er weer een dode valt.   Jonas Boets treedt in de voetsporen van Aspe met groot respect voor zijn - nog steeds springlevende - oeuvre. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jonas Boets</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Een teckel in Prada]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820058/een-teckel-in-prada-stefanie-london</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820058/een-teckel-in-prada-stefanie-london"/>
+        <updated>2026-12-19T12:53:24.016Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464820058?aid=kb-online-bibliotheek&sid=24&dts=1797611707993&sig=88daa4fb807c6afc545ad069284e7981b8445dcb022bc1c883c4ba9c6f6791e9&width=320" alt="Omslag van 'Een teckel in Prada'" title="Omslag van 'Een teckel in Prada'">
+<p>Eerste deel in de grappige en sexy romcomserie 'Stad op pootjes'! Influencer zijn klinkt leuk, totdat je een gigantische misser maakt. Dat overkomt social media-consultant Isla Thompson als ze per ongeluk een livestream maakt die een jonge actrice haar carrière kost. Van het ene op het andere moment staat ze op de zwarte lijst bij zo'n beetje iedereen die ertoe doet in het wereldje. Omdat Isla hard geld nodig heeft, neemt ze de eerste baan aan die ze kan krijgen: de zorg voor Camilla – een verwende teckel met een overvolle agenda vol speeldates, beautybehandelingen en huisdierpsychologen. Het is niet alleen Camilla die in Isla's leven komt, het is ook haar baasje, Theo. Al staat hij bekend als 'de kluizenaar van Fifth Avenue', voor Isla stelt hij zich langzaam maar zeker open. En zij? Zij valt harder voor Theo dan ze zichzelf zou moeten toestaan... en ze kan er helemaal niks tegen doen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Stefanie London</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Only in Belgium?]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750812/only-in-belgium--nicolas-bouteca</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750812/only-in-belgium--nicolas-bouteca"/>
@@ -157,205 +354,6 @@
 <p>Weinig Belgen liggen wakker van staatshervormingen. Politici zouden zich beter met de 'echte' problemen van de mensen bezighouden, klinkt het vaak. Hoe je die staat organiseert, vormt nochtans de basis om het politieke spel te kunnen spelen. Bouteca probeert het stof van de Belgische staatshervorming af te slaan door de boeiende geschiedenis ervan te vertellen en de belangrijkste hedendaagse discussies toe te lichten. Waarom is dat federalisme eigenlijk nodig? Zouden we niet beter terugkeren naar de goede oude tijd van het unitaire België? Of is er een tussenweg mogelijk door zaken te herfederaliseren? Om die vragen te kunnen beantwoorden is een inkijk in de ontstaansgeschiedenis onontbeerlijk. Only in Belgium is een politieke geschiedenis van België doorheen de bril van de staatshervormingen die het unieke en soms absurde uitzicht van ons land tracht te verklaren. Het verhaal begint in 1830, loopt tot op vandaag en kijkt vooruit naar de verkiezingen van juni 2024. Het is geen pessimistische kijk op hoe ons land in elkaar steekt, maar een poging om begrip en respect bij te brengen voor de flinterdunne grens tussen gek en geniaal die de voorbije zes staatshervormingen werd afgetast om de communautaire spanningen in ons land te ontmijnen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Nicolas Bouteca</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pak een nummertje]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820010/pak-een-nummertje-amy-daws</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464820010/pak-een-nummertje-amy-daws"/>
-        <updated>2026-12-19T12:53:29.100Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464820010?aid=kb-online-bibliotheek&sid=24&dts=1797618454866&sig=4cf467915c91a46c0bbd0c4b1d58bfaa8e849dc62fb3d3f4f7266c96a8d78f73&width=320" alt="Omslag van 'Pak een nummertje'" title="Omslag van 'Pak een nummertje'">
-<p>Norah heeft meer interesse in het uitbouwen van haar eigen bedrijf Rise and Shine Bakery dan in huisje-boompje-beestje, maar haar moeder blijft pogingen doen om cupido te spelen. Als ze een nepdate nodig heeft voor het huwelijksjubileum van haar ouders, is haar nieuwe investeerder Dean de perfecte kandidaat. Deze knappe man flirt al tijden met haar en beweert dat hij het kan doen als vriendendienst. Het lijkt een waterdicht plan… totdat Norah besluit haar grootste regel te overtreden en Dean te zoenen midden op het feest. Gelukkig weet hij een manier waarop ze de gunst kan terugbetalen: als zijn date – weliswaar weer nep, hartstikke nep – meegaan naar de bruiloft van zijn beste vriendin. O ja, en naar het stellenweekend in Aspen dat eraan voorafgaat. En als ze toch bezig zijn, kunnen ze net zo goed wat meer nepdingen met elkaar doen… toch? Pak een nummertje is het vierde deel in de grappige en sexy romcomserie van Amy Daws over een vriendengroep in Boulder, Colorado. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Amy Daws</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Doodgewoon]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750805/doodgewoon-barbara-ceuleers</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750805/doodgewoon-barbara-ceuleers"/>
-        <updated>2026-12-19T12:53:29.739Z</updated>
-        <summary type="html"><![CDATA[Euthanasie van Alzheimer tot zelfbeschikking]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464750805?aid=kb-online-bibliotheek&sid=24&dts=1797622476115&sig=9220c43a226431f7cd65de13f9858e4380414cefb12d5519859f5d8a1876fde5&width=320" alt="Omslag van 'Doodgewoon'" title="Omslag van 'Doodgewoon'">
-<p>'Als de tijd rijp is, wil ik euthanasie, dochter.' Aan het woord is Jan, de papa van Barbara, net na zijn Alzheimer-diagnose. Hij zag zijn moeder mensonwaardig aftakelen aan de ziekte en besloot voor zichzelf een andere toekomst te schrijven. Hij stierf anderhalf jaar later, op 23 november 2020, in het beginstadium van de ziekte, want euthanasie kan je enkel krijgen als je nog wilsbekwaam bent. Bij dementie komt euthanasie dus sowieso te vroeg. Maar wat is dat, euthanasie? Wat, en wie, komt er allemaal bij kijken? En kan je daar in alle situaties voor kiezen? Is je leven - en je dood - echt van jou? Barbara Ceuleers zocht het uit, van A tot Z, van Alzheimer en artsen tot zelfbeschikking en ziekenhuizen. Ze sprak met experten, ervaringsdeskundigen, artsen en politici. Het werd een persoonlijk relaas, van een vader en zijn dochter. Van een dodelijke keuze. Van onmacht en onrecht. Maar vooral eentje van liefde. Want hij was bij haar geboorte; zij bij zijn dood. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Barbara Ceuleers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Eiland in zicht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493297906/eiland-in-zicht-trish-doller</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493297906/eiland-in-zicht-trish-doller"/>
-        <updated>2026-12-19T12:53:30.300Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493297906?aid=kb-online-bibliotheek&sid=24&dts=1797613732396&sig=3b12bd40127e6b8a59dacc8ddf4a4fe40a10d0ed0157a6c68f72335ec48102b6&width=320" alt="Omslag van 'Eiland in zicht'" title="Omslag van 'Eiland in zicht'">
-<p>Een alleenstaande moeder die plotseling wordt ontslagen, krijgt de kans op een nieuw begin als haar een managementfunctie wordt aangeboden in een brouwerijhotel op Kelleys Island.</p>]]></content>
-        <author>
-            <name>Trish Doller</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De trein naar het Imperium]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417207/de-trein-naar-het-imperium-maja-wolny</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789460417207/de-trein-naar-het-imperium-maja-wolny"/>
-        <updated>2026-12-19T12:53:30.823Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789460417207?aid=kb-online-bibliotheek&sid=24&dts=1797610951634&sig=43cd37ae6014dc25e423d42233551c1fc6b08e27c07a59931f360a591a2b3bc1&width=320" alt="Omslag van 'De trein naar het Imperium'" title="Omslag van 'De trein naar het Imperium'">
-<p>Journalistiek verslag van de reis die de Poolse auteur (1976) in navolging van journalist Ryszard Kapuściński (1932-2007) maakte naar Siberië, Rusland, Oekraïne en Wit-Rusland tussen 2021 en 2023, waar ze sprak met Russen met verschillende opvattingen en achtergronden. Met zwart-witfoto’s.</p>]]></content>
-        <author>
-            <name>Maja Wolny</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De afrekening]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750799/de-afrekening-antoon-vrints</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750799/de-afrekening-antoon-vrints"/>
-        <updated>2026-12-19T12:53:31.422Z</updated>
-        <summary type="html"><![CDATA[Geweld tegen collaborateurs in Antwerpen. 1918-1945]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464750799?aid=kb-online-bibliotheek&sid=24&dts=1797619756362&sig=24df483b9d1f57a21bcef21938db2c728ba0dca80e8400c19e5b1e7be8b2fb90&width=320" alt="Omslag van 'De afrekening'" title="Omslag van 'De afrekening'">
-<p>Bespreking van de achtergronden van de volkswoede en het straatgeweld tegen collaborateurs in de nasleep van de Eerste en Tweede Wereldoorlog in Antwerpen. Met zwart-witfoto’s.</p>]]></content>
-        <author>
-            <name>Antoon Vrints</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tot alles in beweging komt]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789028254343/tot-alles-in-beweging-komt-ester-naomi-perquin</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789028254343/tot-alles-in-beweging-komt-ester-naomi-perquin"/>
-        <updated>2026-12-19T12:53:32.041Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789028254343?aid=kb-online-bibliotheek&sid=24&dts=1797613732730&sig=b28e43193b21835fff8d1cd6ce044d7fa0449075a14697afe990f3e5f32a199f&width=320" alt="Omslag van 'Tot alles in beweging komt'" title="Omslag van 'Tot alles in beweging komt'">
-<p>'Achteraf weet ik dat we het over de stilte hadden moeten hebben; hoe die precies verdeeld werd over de leden van dit gezin, over de familie, mensen die we niet eens kennen, die generaties eerder al keuzes maakten. Nooit hebben we het over de macht van de zwijger; praten over stilte is alsof je een zaklamp op een donker hoekje richt om de schaduw aan te wijzen.' Aan voormalig gevangenisbewaarder Ela dringt zich, na jaren van vertellen over andermans leven achter tralies, een persoonlijker verhaal op. Over een vader en twee broers, de werkelijke omvang van een familiegeheim en haar neiging de werkelijkheid te vervormen. Het blijkt al snel ondoenlijk om het daarbij niet over daderschap te hebben - en wat mag ze eigenlijk 'persoonlijk' noemen? 'Niet alles is van jou,' zoals haar oudste broer zegt. 'Dit gaat mij ook aan.' </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Ester Naomi Perquin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De dialoog-paradox]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750966/de-dialoog-paradox-arno-steenackers</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464750966/de-dialoog-paradox-arno-steenackers"/>
-        <updated>2026-12-19T12:53:32.780Z</updated>
-        <summary type="html"><![CDATA[Over ruimer denken in een vluchtige samenleving]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464750966?aid=kb-online-bibliotheek&sid=24&dts=1797614843723&sig=a63ccbed27967fd5214a3b68f5a11b2afa5340d9a940138c410860aa2a2ea024&width=320" alt="Omslag van 'De dialoog-paradox'" title="Omslag van 'De dialoog-paradox'">
-<p>In een tijd gedomineerd door vluchtigheid en polarisering, roepen Arno en Amory op tot een herwaardering van het gesprek in De Dialoog-paradox. Na meer dan 150 dialogen met vooraanstaande denkers uit de podcast Discours met de Boys delen we onze inzichten voor het overstijgen van het wij-zij denken. Lessen uit diepgaande gedachtewisselingen met onder anderen psychiater Dirk De Wachter, zanger Jelle Cleymans, zuster Jeanne Devos, partijvoorzitter Tom Van Grieken en imam Khalid Benhaddou – dagen de lezer uit om voorbij eigen vooroordelen te kijken en het groot scala aan perspectieven te omarmen. De dialoogparadox is niet alleen een handleiding om breder te leren denken, maar ook een pleidooi voor intellectuele moed. Omarm de kracht van nieuwsgierigheid, herken denkfouten en gebruik de socratische methode voor het voeren van inzichtelijke gesprekken. Ontdek hoe een redelijke dialoog leidt tot nuance, verantwoordelijkheid en uiteindelijk een sterkere sociale cohesie. Een mustread voor iedereen die de beste versie van zichzelf wil zijn. Samen kunnen we de dialoog terugbrengen in het hart van onze samenleving. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Arno Steenackers</name>
-        </author>
-        <author>
-            <name>Amory Gillot</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De perfecte echtgenoot]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271255/de-perfecte-echtgenoot-diantha-heimgartner</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271255/de-perfecte-echtgenoot-diantha-heimgartner"/>
-        <updated>2026-12-19T12:53:33.329Z</updated>
-        <summary type="html"><![CDATA[Hij verdween. Maar de vragen bleven.]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465271255?aid=kb-online-bibliotheek&sid=24&dts=1797610554252&sig=fbe0377731365609ef7b6bd7577bd58fe715712eff4e0e226543a20034353de9&width=320" alt="Omslag van 'De perfecte echtgenoot'" title="Omslag van 'De perfecte echtgenoot'">
-<p>Wanneer Marcel plotseling verdwijnt, lijkt niemand zich echt zorgen te maken. Zijn vrouw Steffie herstelt van een zware operatie en kan nauwelijks voor zichzelf zorgen. Zijn telefoon staat uit. En Shay, Steffies zus, raakt steeds verder uitgeput door slapeloze nachten en vreemde herinneringen die niet lijken te kloppen. Maar in het huis van haar zus voelt alles anders. Sleutels verdwijnen. Een telefoon duikt onverwacht op. En waarom heeft niemand Marcel sinds zijn vertrek nog gesproken? Terwijl Shay langzaam de grip op de werkelijkheid verliest, groeit het gevoel dat iemand iets verborgen houdt. Want wat als iemand al die tijd veel dichterbij was dan ze dacht? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Diantha Heimgartner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De laatste bus]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464644937/de-laatste-bus-ronald-van-assen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464644937/de-laatste-bus-ronald-van-assen"/>
-        <updated>2026-12-19T12:53:33.943Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464644937?aid=kb-online-bibliotheek&sid=24&dts=1797614299116&sig=8d4a464b4a2bc73bf5fefcea34ede0a11ce36297ad6fc57e36012e8f86a6f9fb&width=320" alt="Omslag van 'De laatste bus'" title="Omslag van 'De laatste bus'">
-<p>DE LAATSTE BUS voert je over wegen van liefde, gemis, verdriet en vreugde op weg naar een onbekende bestemming. Wie stapt in? Bagage gevuld met herinneringen, geheimen, schuld, spijt en toekomstdromen torsen de passagiers met zich mee. Wat laten ze achter als ze uitstappen? Een reis langs herkenbare en verrassende haltes in het leven. Stops die hen vervreemdt, verbindt en soms kan de route onderweg wijzigen. AUTEURS Gerhard Pijnenburg, Oeke van Boekel, Annemieke Taffijn, Rogier van Vuure, Pieter de Jong, Helma Spin, Miriam Lucia, Wendy Koot, Chamira Hellingman, Michael Vonk, Petra van Sinderen, Marie-louise Hellemons, Ingrid Buijs & Ariane van Nol, Frans van der Eem, Inge Hulsker, Sanne Goossens, Beck Palmas, Anke Verbraak, Laura Weterings Met een bonusverhaal van Ronald van Assen en Wendy Koot </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Ronald van Assen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Naar Beiroet]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083614601/naar-beiroet-gerrit-brand</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083614601/naar-beiroet-gerrit-brand"/>
-        <updated>2026-12-19T12:53:34.528Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083614601?aid=kb-online-bibliotheek&sid=24&dts=1797611950369&sig=076f2aae76b22d5fcc77e2d6ad555e76d39e16cd53e359b68278c8f6ed698a2c&width=320" alt="Omslag van 'Naar Beiroet'" title="Omslag van 'Naar Beiroet'">
-<p>In Naar Beiroet vertelt Gerrit Brand het verhaal van Edgar Laseur, een vijftiger en galeriehouder in Groningen wiens leven een beetje stilstaat. Zijn huwelijk met de plastisch chirurg Mirjam is tot een routine verworden. Zijn kinderen zijn het huis uit, en zijn galerie lijdt onder tanende belangstelling. Edgar leeft comfortabel, maar zonder richting of passie. Een lunch met zijn oude vriend Arthur van den Berg, voormalig ambassadeur in het Midden-Oosten, verandert alles. Arthur wijst hem op de bloeiende kunstscene in de Arabische wereld, met Beiroet als artistiek knooppunt. Edgar, op zoek naar vernieuwing, besluit af te reizen naar Libanon. Aanvankelijk is zijn motivatie zakelijk: hij hoopt spraakmakende kunstenaars te vinden om zijn galerie nieuw leven in te blazen. Maar zijn reis blijkt al snel ook een existentiële zoektocht. In Beiroet maakt Edgar kennis met Fatima, een jonge, scherpzinnige Libanese fotografe. Ze werkt voor persbureaus als AFP, maar haar betrokkenheid reikt verder dan alleen het vastleggen van beelden. Fatima confronteert Edgar met zijn westerse vanzelfsprekendheden en introduceert hem in een wereld waarin kunst onlosmakelijk verbonden is met politiek, trauma en overleven. In tegenstelling tot de vaak ironische, afstandelijke kunst in Nederland, is de kunst in Beiroet rauw, geladen en geëngageerd. De band tussen Edgar en Fatima is intens: zintuiglijk, intellectueel en emotioneel beladen. Tegelijk is ze precair, want Fatima's opvattingen over kolonialisme, macht en de rol van kunst botsen regelmatig met Edgars behoefte aan verbinding en esthetiek. Wanneer op 7 oktober 2023 Hamas Israël aanvalt en een nietsontziende oorlog in Gaza volgt, kantelt hun verhouding. Edgar, nog in Beiroet, wordt geconfronteerd met de rauwe politieke realiteit: straatprotesten, beelden van verwoesting, dood en verderf, gesprekken vol woede en wanhoop. Fatima's betrokkenheid bij de Palestijnse zaak en haar kritiek op westerse hypocrisie worden steeds nadrukkelijker voelbaar. In zijn hotelkamer leest Edgar Das gelobte Land van Erich Maria Remarque - over mensen op de vlucht voor nazi-Duitsland naar New York - en ervaart hoe verleden en heden in elkaar grijpen. De parallellen met het lot van de Palestijnen raken hem diep. Hij begint te twijfelen aan zijn rol als buitenstaander en kunsthandelaar: wat betekent het om schoonheid te verhandelen terwijl de wereld brandt? Zijn morele onzekerheid groeit, net als zijn verlangen om iets 'juists' te doen, al weet hij niet precies wat dat is. Uiteindelijk besluit Edgar het werk van de Libanese kunstenares Nour Aridi naar Nederland te halen. Haar werk is verstild, gelaagd, en verankerd in de tragiek én vitaliteit van het Midden-Oosten. Zijn keuze is meer dan zakelijk - het is een poging tot betrokkenheid, tot een betekenisvolle culturele brug tussen werelden. Naar Beiroet is een roman over kunst, verlangen, schuld en moreel ontwaken. Gerrit Brand verweeft het persoonlijke verhaal van Edgar met grotere thema's als globalisering, culturele toe-eigening, het Israëlisch-Palestijnse conflict en de fragiele rol van kunst in tijden van oorlog. Hij laat zien hoe makkelijk het is om weg te kijken - en hoe pijnlijk, maar noodzakelijk, het soms is om dat niet langer te doen. Met psychologische diepgang, actualiteit en een scherp oog voor esthetiek toont Brand hoe kunst niet alleen spiegel is van de tijd, maar ook strijdmiddel en moreel kompas. Naar Beiroet is een urgente en gelaagde roman over wat het betekent om mens te zijn in een verscheurde wereld. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Gerrit Brand</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De dierenhemel]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456297/de-dierenhemel-david-james-poissant</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493456297/de-dierenhemel-david-james-poissant"/>
-        <updated>2026-12-19T12:53:35.103Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493456297?aid=kb-online-bibliotheek&sid=24&dts=1797613732826&sig=aa4c8c2b81ce0aa0701c672015f0633bbf69a5f732862895b794581b83e48a30&width=320" alt="Omslag van 'De dierenhemel'" title="Omslag van 'De dierenhemel'">
-<p>Van twee vrienden die een alligator proberen te redden tot een meisje dat haar vriend helpt om zijn grootste angst onder ogen te komen. Van een vrouw die ons leert hoe je je man kan helpen sterven tot een man die afscheid neemt van zijn hond. Van een intens schone nachtelijke ontmoeting met een wolf tot een een roadtrip tegen de klok om een stervende zoon een laatste keer te zien. In de verhalen van David James Poissant worden de personages op de proef gesteld door de soms meedogenloze kracht van liefde. Recht uit het leven gegrepen, worden ze achtervolgd door hun eigen fouten en moeten ze op kritieke momenten kiezen tussen springen of wegkijken. Oprechte verhalen, met een complexe, donkere rand en geschreven vol mededogen: De dierenhemel is een scherpe, levendige en verslavende verhalenbundel vol humor, tragiek en vol mededogen geportreteerde menselijkheid. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>David James Poissant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Abdi Nageeye atleet zonder grenzen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789492798473/abdi-nageeye-atleet-zonder-grenzen-andr%C3%A9-van-kats</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789492798473/abdi-nageeye-atleet-zonder-grenzen-andr%C3%A9-van-kats"/>
-        <updated>2026-12-15T03:01:20.755Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789492798473?aid=kb-online-bibliotheek&sid=24&dts=1797271451403&sig=47a4a100bef0dad4864189f804dcae3b83bf9cef7df8f085f236a2925eee0179&width=320" alt="Omslag van 'Abdi Nageeye atleet zonder grenzen'" title="Omslag van 'Abdi Nageeye atleet zonder grenzen'">
-<p>Over het leven en de sportieve carrière van de atleet Abdi Nageeye (1989, Somalië).</p>]]></content>
-        <author>
-            <name>André van Kats</name>
-        </author>
-        <author>
-            <name>Abdi Nageeye</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De hart / hoofd connectie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272484/de-hart---hoofd-connectie-janneke-wittekoek</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272484/de-hart---hoofd-connectie-janneke-wittekoek"/>
-        <updated>2026-12-19T12:53:35.614Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272484?aid=kb-online-bibliotheek&sid=24&dts=1797620971099&sig=a59e00ba27fa57c942a3a2cb7edabba104445d6360437f2f985c7349cecac7b0&width=320" alt="Omslag van 'De hart / hoofd connectie'" title="Omslag van 'De hart / hoofd connectie'">
-<p>Iedereen weet dat een gezond leven in een fijne leefomgeving een sleutelrol in gezond ouder worden speelt. Maar door onze hectische 24-uurs economie wordt het steeds lastiger om hierin zelf de juiste balans te vinden. Een leven met te weinig slaap, te weinig groen, te weinig ontspanning, oorlogen en pandemieën raakt letterlijk ons hart. Toch is hier, ondanks dat die stress aan veel hartproblemen bijdraagt, nog weinig aandacht voor in de spreekkamer van de huisarts. Vooral het vrouwenhart is gevoelig voor de nadelen van zo'n te hectisch leven. In De hart-hoofd connectie lees je daarom wat - naast het belang van gezond eten en bewegen - de effecten van stress en emoties op je hartgezondheid zijn. Met uiteraard veel handige tips die je op weg helpen naar een leven in balans en een gezonder hart. In De hart/hoofd connectie laat cardioloog dr. Janneke Wittekoek zien dat hartschade het gevolg is van een disbalans tussen je hart en je hoofd en legt ze uit hoe emotionele stress bij vrouwen voor hartproblemen kan zorgen. Dr. Janneke Wittekoek voltooide haar specialisatie tot cardioloog in 2008 en begon vervolgens een carrière als ondernemer in de zorg. In 2013 opende Janneke de HeartLife Klinieken in Utrecht, een expertisecentrum voor hart en gezondheid, met daarbij speciale aandacht voor vrouwen. DR. JANNEKE WITTEKOEK: 'Vroeger dachten we dat menselijke emoties uit ons brein voortkwamen, maar inmiddels weten we dat je hart een cruciale rol speelt in stressreacties als hartkloppingen of pijn op de borst. Chronische overbelasting van je zenuwstelsel speelt een belangrijke rol in de connectie tussen je hart en je hoofd. Ik wil vrouwen hier meer inzicht in geven om zo voor een relaxter leven met meer balans te zorgen.' </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Janneke Wittekoek</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ADHD]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272644/adhd-laura-batstra</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272644/adhd-laura-batstra"/>
-        <updated>2026-12-15T03:01:21.337Z</updated>
-        <summary type="html"><![CDATA[Macht en misverstanden]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272644?aid=kb-online-bibliotheek&sid=24&dts=1797267613057&sig=90177e6b2cebbcfd41fa40e3628962f5c4c21a92ae375cd98c87f7789b5b3262&width=320" alt="Omslag van 'ADHD'" title="Omslag van 'ADHD'">
-<p>Uitleg over wat ADHD wel en niet is en een pleidooi om ADHD niet als ziekte te beschouwen.</p>]]></content>
-        <author>
-            <name>Laura Batstra</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Als een vlieg in een spinnenweb]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272637/als-een-vlieg-in-een-spinnenweb-mark-smit</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272637/als-een-vlieg-in-een-spinnenweb-mark-smit"/>
-        <updated>2026-12-15T03:01:21.043Z</updated>
-        <summary type="html"><![CDATA[anders omgaan met dementie]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272637?aid=kb-online-bibliotheek&sid=24&dts=1797264383425&sig=5855200e2e55059bc35b7be7f1d0031625d5e3645ae1d47c525c1f8b508fbd3c&width=320" alt="Omslag van 'Als een vlieg in een spinnenweb'" title="Omslag van 'Als een vlieg in een spinnenweb'">
-<p>Persoonlijke verhalen over het belang van het centraal stellen van de mens, niet de ziekte, in de zorg voor mensen met dementie.</p>]]></content>
-        <author>
-            <name>Mark Smit</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Autonoom]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272958/autonoom-daan-ruiter</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493272958/autonoom-daan-ruiter"/>
-        <updated>2026-12-17T13:55:22.139Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493272958?aid=kb-online-bibliotheek&sid=24&dts=1797500925607&sig=0138baddd41fe27438c6eea770101d7d32fe52e513a986b06069d77e618b468b&width=320" alt="Omslag van 'Autonoom'" title="Omslag van 'Autonoom'">
-<p>In een wereld waarin de illusie van maakbaarheid hoogtij viert, doet gedragscoach Daan Ruiter het anders. Hij heeft weinig op met zaken als manifesteren en affirmeren. Deze populaire mindsetstroming maakt mensen tot eenheidsworsten die elkaar blindelings volgen en steeds meer op elkaar lijken, terwijl er juist behoefte is aan unieke en krachtige persoonlijkheden die emotioneel en geestelijk onafhankelijk het verschil kunnen maken. Autonoom helpt je bij het ontwikkelen van je eigen persoonlijkheid. Daan moedigt je aan om jezelf mentaal en emotioneel te verkennen. Wie ben jij echt, los van de ander? In dit boek ga je naar de wortels van je gedrag. Je wordt je bewust van welke patronen uit je familiesysteem en sociale systemen je onbewust hebt overgenomen en je ontdekt welke impact oud zeer uit je jeugd heeft op je huidige leven. Dit boek bevat theoretische inzichten en praktijkvoorbeelden uit Daans werk met topsporters en artiesten die op de grootste podia optreden. Het biedt inzichten en concrete tools om een krachtige persoonlijkheid te ontwikkelen, die in de eerste plaats loyaal is aan zichzelf en van daaruit in staat is tot verrijkende verbindingen met anderen. Ben je het zat vast te zitten in belemmerende denk- en gedragspatronen, maskers te dragen om te overleven en volgzaam te leven naar de verwachtingen van anderen? Dan vormt Autonoom het ideale vertrekpunt naar een leven vanuit emotionele en geestelijke onafhankelijkheid. Daan Ruiter is gedragscoach, gespecialiseerd in systemisch werken, familieopstellingen, lichaams- en ademwerk. Hij begeleidt mensen in de topsport, entertainmentwereld en media. Met dit boek wil hij de mentale en emotionele gezondheid van huidige en volgende generaties versterken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Daan Ruiter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Player]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789020564532/the-player-jennifer-l--armentrout</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789020564532/the-player-jennifer-l--armentrout"/>
-        <updated>2026-12-19T12:53:36.180Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789020564532?aid=kb-online-bibliotheek&sid=24&dts=1797615464752&sig=bcb54c2791e70c1e2097c393f4e526d7d11da0ce84deb44651f3ee7605281ede&width=320" alt="Omslag van 'The Player'" title="Omslag van 'The Player'">
-<p>Chad Gamble is an all-star pitcher and one of the best players on—and off—the field. And now, he wants Bridget. But she is the kind of woman who wants to settle down… and that's the last thing Chad needs. When the paparazzi catch them in a compromising position, Chad's manager issues an ultimatum: clean up his act or kiss his multi-million dollar contract goodbye. To save his career, his meddling publicist says he'll have to convince everyone Bridget isn't just his flavor of the week, but his serious girlfriend. With a month to go on their arranged pretense, it's going to take every ounce of willpower they have not to fall into bed together...or in love. 'The Player' is the second book in the Gamble Brothers series by bestselling author Jennifer L. Armentrout. Read also in the series: 'The Best Man' and 'The Bodyguard'. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Jennifer L. Armentrout</name>
         </author>
     </entry>
 </feed>
