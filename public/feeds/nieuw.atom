@@ -2,22 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-24T14:33:38.242Z</updated>
+    <updated>2026-12-25T14:27:33.955Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
-    <entry>
-        <title type="html"><![CDATA[Bijenfamilie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717364/bijenfamilie-anja-mugerli</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717364/bijenfamilie-anja-mugerli"/>
-        <updated>2026-12-24T14:33:27.564Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083717364?aid=kb-online-bibliotheek&sid=24&dts=1798094529019&sig=568d5ff20e5699c20f0af27ec48bae81d5d4006452c3491a162e8aff34c776ec&width=320" alt="Omslag van 'Bijenfamilie'" title="Omslag van 'Bijenfamilie'">
-<p>In Bijenfamilie verweeft de bekroonde Sloveense auteur Anja Mugerli eeuwenoude tradities en vergeten mythen met het leven nu. In zeven verhalen volgt ze mensen op kantelpunten in hun leven. Mensen die hun plaats zoeken binnen een hechte gemeenschap, liefhebben, verliezen en geheimen met zich meedragen. Een vrouw die aan de vooravond van haar huwelijk begint te twijfelen aan de man met wie ze haar toekomst dacht te delen, een meisje dat ontdekt dat liefde en jaloezie angstvallig dicht bij elkaar kunnen liggen. En een jongen die in een wereld van oorlog en vervolging zijn toevlucht zoekt bij de bijen.</p><p>Voor de lezer die graag een onbekende Europese schrijver ontdekt en houdt van verhalen waarin het vertrouwde langzaam iets raadselachtigs krijgt.</p><p>Anja Mugerli is winnaar van de Europese Literatuurprijs (EUPL). Volgens de jury is ze een van de meest verfijnde stemmen van de hedendaagse Sloveense literatuur. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Anja Mugerli</name>
-        </author>
-    </entry>
     <entry>
         <title type="html"><![CDATA[Verjaardag]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717371/verjaardag-jana-egle</id>
@@ -39,6 +28,17 @@
 <p>Wanneer een jonge vrouw dood wordt aangetroffen, lijkt het in eerste instantie een gruwelijk incident zonder duidelijk motief. Maar rechercheur Sarah van de Riet vertrouwt het niet. Zeker niet wanneer blijkt dat de vrouw vlak voor haar dood een mysterieuze sms ontving. Samen met haar nieuwe collega Paul Smit duikt ze in de zaak. De samenwerking verloopt stroef: Paul is gesloten, onvoorspelbaar en lijkt voortdurend te vechten tegen zijn eigen verleden. Toch ontdekt Sarah al snel dat hij meer ziet dan hij laat merken. Wanneer er nieuwe slachtoffers vallen, groeit het besef dat de moorden geen willekeurige geweldsuitbarstingen zijn. Iemand speelt een ziek spel - en de regels zijn dodelijk. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Joyce Fliermans</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bijenfamilie]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717364/bijenfamilie-anja-mugerli</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717364/bijenfamilie-anja-mugerli"/>
+        <updated>2026-12-24T14:33:27.564Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083717364?aid=kb-online-bibliotheek&sid=24&dts=1798094529019&sig=568d5ff20e5699c20f0af27ec48bae81d5d4006452c3491a162e8aff34c776ec&width=320" alt="Omslag van 'Bijenfamilie'" title="Omslag van 'Bijenfamilie'">
+<p>In Bijenfamilie verweeft de bekroonde Sloveense auteur Anja Mugerli eeuwenoude tradities en vergeten mythen met het leven nu. In zeven verhalen volgt ze mensen op kantelpunten in hun leven. Mensen die hun plaats zoeken binnen een hechte gemeenschap, liefhebben, verliezen en geheimen met zich meedragen. Een vrouw die aan de vooravond van haar huwelijk begint te twijfelen aan de man met wie ze haar toekomst dacht te delen, een meisje dat ontdekt dat liefde en jaloezie angstvallig dicht bij elkaar kunnen liggen. En een jongen die in een wereld van oorlog en vervolging zijn toevlucht zoekt bij de bijen.</p><p>Voor de lezer die graag een onbekende Europese schrijver ontdekt en houdt van verhalen waarin het vertrouwde langzaam iets raadselachtigs krijgt.</p><p>Anja Mugerli is winnaar van de Europese Literatuurprijs (EUPL). Volgens de jury is ze een van de meest verfijnde stemmen van de hedendaagse Sloveense literatuur. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Anja Mugerli</name>
         </author>
     </entry>
     <entry>
@@ -76,6 +76,17 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[De Overname]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872460/de-overname-ren%C3%A9-van-rooij</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872460/de-overname-ren%C3%A9-van-rooij"/>
+        <updated>2026-12-24T14:33:31.182Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872460?aid=kb-online-bibliotheek&sid=24&dts=1798087457304&sig=d1f892bc4d8e5363f714f14b081452016d10d0085c07f16f208997ed85add6cc&width=320" alt="Omslag van 'De Overname'" title="Omslag van 'De Overname'">
+<p>De Overname is het laatste deel van de 'Aandeweg Trilogie'. Het boek kan gelezen worden als thriller, liefdesroman of managementboek. De lezer volgt de omzwervingen van een CEO van een Nederlandse multinational over de aardbol, terwijl zijn bedrijf dreigt te worden overgenomen door een Amerikaanse aasgier. De lezer wordt meegenomen in de wereld van het grote geld, in de rechtszaal en in de slaapkamers van de hoofdpersonen waar jaloezie splijt en liefde bindt. Komen er barsten in het teflon pantser van de man die door schandalen wordt achtervolgd? De drie delen van de trilogie - De Benoeming, De Handshake en De Overname - zijn uniek in de Nederlandse literatuur, waar inkijkjes in romanvorm achter de schermen van het internationale bedrijfsleven zeldzaam zijn. René van Rooij is schrijver en jurist. Van zijn hand verschenen bij Uitgeverij Aspekt De Benoeming, De Handshake, en een biografie van Ad Scheepbouwer. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>René van Rooij</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[De Boardroom Trilogie]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872477/de-boardroom-trilogie-ren%C3%A9-van-rooij</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872477/de-boardroom-trilogie-ren%C3%A9-van-rooij"/>
@@ -83,17 +94,6 @@
         <summary type="html"><![CDATA[Een intrigerende roman over de wereld van cold cash, old boys en follow the money]]></summary>
         <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872477?aid=kb-online-bibliotheek&sid=24&dts=1798065830775&sig=73d1be5e16536eb16f6bad4c6625324db9357a0105f2ef783800fc85ad749dd6&width=320" alt="Omslag van 'De Boardroom Trilogie'" title="Omslag van 'De Boardroom Trilogie'">
 <p>Cold cash, old boys en follow the money: ze vormen de rode draad van een verhaal over ambitie, hoogmoed, achterdocht en seks in de bestuurskamer van een Nederlandse multinational die een hapklare brok wordt voor een Amerikaanse piranha. En dan blijken commissarissen en directeuren gewone mensen van vlees en bloed te zijn ... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>René van Rooij</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De Overname]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872460/de-overname-ren%C3%A9-van-rooij</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872460/de-overname-ren%C3%A9-van-rooij"/>
-        <updated>2026-12-24T14:33:31.182Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872460?aid=kb-online-bibliotheek&sid=24&dts=1798087457304&sig=d1f892bc4d8e5363f714f14b081452016d10d0085c07f16f208997ed85add6cc&width=320" alt="Omslag van 'De Overname'" title="Omslag van 'De Overname'">
-<p>De Overname is het laatste deel van de 'Aandeweg Trilogie'. Het boek kan gelezen worden als thriller, liefdesroman of managementboek. De lezer volgt de omzwervingen van een CEO van een Nederlandse multinational over de aardbol, terwijl zijn bedrijf dreigt te worden overgenomen door een Amerikaanse aasgier. De lezer wordt meegenomen in de wereld van het grote geld, in de rechtszaal en in de slaapkamers van de hoofdpersonen waar jaloezie splijt en liefde bindt. Komen er barsten in het teflon pantser van de man die door schandalen wordt achtervolgd? De drie delen van de trilogie - De Benoeming, De Handshake en De Overname - zijn uniek in de Nederlandse literatuur, waar inkijkjes in romanvorm achter de schermen van het internationale bedrijfsleven zeldzaam zijn. René van Rooij is schrijver en jurist. Van zijn hand verschenen bij Uitgeverij Aspekt De Benoeming, De Handshake, en een biografie van Ad Scheepbouwer. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>René van Rooij</name>
         </author>
@@ -122,6 +122,17 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Speelbal van spionnen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872828/speelbal-van-spionnen-marianne-vogel</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872828/speelbal-van-spionnen-marianne-vogel"/>
+        <updated>2026-12-24T14:33:34.320Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872828?aid=kb-online-bibliotheek&sid=24&dts=1798096880000&sig=d1d5ac154eceb77835c0fdfb6644dcf1c11533c0352fc0878d3d88cbdf4e8e1f&width=320" alt="Omslag van 'Speelbal van spionnen'" title="Omslag van 'Speelbal van spionnen'">
+<p>In oktober 2024 verschijnt bij uitgeverij Aspekt de Berlijnse thriller 'Speelbal van spionnen' van Marianne Vogel. Vogel staat bekend om de uitbundige vaart en spanning van haar literaire thrillers, die ze weet te verbinden met een wervelende mix van feiten en ﬁctie. Na 'Brecht gaat voor recht' ('een dijk van een verhaal' - Hebban) komt ze met het zesde en een-na-laatste deel van haar Berlijnserie. 'Speelbal van spionnen' draait om de Koude Oorlog, waarbij verleden en heden in een vernuftige plot zijn samengesmeed. In de hachelijke Luchtbrugtijd van 1948-1949 ontdekt geheim agent Alexandra Bauer een lek in de West-Duitse inlichtingendienst. Daardoor verhindert ze een sabotageactie van de Russen en ze redt West-Berlijn. Later sterft Alexandra. Door een ongeluk? In het Nederland van nu vindt Irene Oosting op een zolder Alexandra's dagboek en ze vraagt zich af: is Alexandra familie van haar? Wie is zij zelf eigenlijk? En leidt ze wel het leven dat ze wil? Irene overwint haar angst en vertrekt op een hete zomerdag naar Berlijn om antwoorden te zoeken. Daar raakt ze vermist. De Amsterdamse particulier onderzoekers Soﬁe Bank en Frits Arends moeten Irene opsporen, maar zij worden meegesleurd in een maalstroom van gebeurtenissen. Want de compromisloze Alexandra heeft voordat ze overleed een explosieve onthulling gearrangeerd. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Marianne Vogel</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[In de schaduwen van de toekomst]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872996/in-de-schaduwen-van-de-toekomst-dorian-d-oliveira</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872996/in-de-schaduwen-van-de-toekomst-dorian-d-oliveira"/>
@@ -134,28 +145,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nederland in 2050]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872866/nederland-in-2050-henny-schram</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872866/nederland-in-2050-henny-schram"/>
-        <updated>2026-12-24T14:33:33.707Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872866?aid=kb-online-bibliotheek&sid=24&dts=1798103335095&sig=f2c92f55932d66925f9c3a0051bbb516792d497d953a6b31fbf58a46baf0bc5c&width=320" alt="Omslag van 'Nederland in 2050'" title="Omslag van 'Nederland in 2050'">
-<p>De komende 25 jaar zouden wel eens bepalend kunnen zijn voor ons voortbestaan en de huidige biodiversiteit. In een makkelijk leesbare stijl neemt de auteur je mee op reis door het klimaat door de eeuwen heen, de uitdagingen van de leefbaarheid in Nederland, de energietransitie, onze natuur & voedselvoorziening, de razendsnelle technologieontwikkeling en AI & robotica. Prangende vragen, zoals hoe we onze economie zouden moeten inrichten, zodat naast winst ook algemeen belang wordt gediend en hoe we de politiek weer terug bij de burger brengen, komen ruimschoots aan de orde. In plaats van mensen beter maken staan we op de drempel om betere mensen te maken. Homo Sapiens 2.0 kunnen we nu nog zelf richting geven, waarbij, naast nieuwe technologie, onze eigen houding en gedrag naar een hoger niveau moeten worden getild.</p><p>Het boek is op realistische wijze optimistisch, beschouwend en aan het eind zeer praktisch ingesteld met 5 kernwaarden en een manifest voor de komende decennia om enerzijds klimaatverandering te kunnen beteugelen en anderzijds Nederland weer veerkrachtig, betrokken en leefbaar te krijgen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Henny Schram</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Speelbal van spionnen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872828/speelbal-van-spionnen-marianne-vogel</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872828/speelbal-van-spionnen-marianne-vogel"/>
-        <updated>2026-12-24T14:33:34.320Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872828?aid=kb-online-bibliotheek&sid=24&dts=1798096880000&sig=d1d5ac154eceb77835c0fdfb6644dcf1c11533c0352fc0878d3d88cbdf4e8e1f&width=320" alt="Omslag van 'Speelbal van spionnen'" title="Omslag van 'Speelbal van spionnen'">
-<p>In oktober 2024 verschijnt bij uitgeverij Aspekt de Berlijnse thriller 'Speelbal van spionnen' van Marianne Vogel. Vogel staat bekend om de uitbundige vaart en spanning van haar literaire thrillers, die ze weet te verbinden met een wervelende mix van feiten en ﬁctie. Na 'Brecht gaat voor recht' ('een dijk van een verhaal' - Hebban) komt ze met het zesde en een-na-laatste deel van haar Berlijnserie. 'Speelbal van spionnen' draait om de Koude Oorlog, waarbij verleden en heden in een vernuftige plot zijn samengesmeed. In de hachelijke Luchtbrugtijd van 1948-1949 ontdekt geheim agent Alexandra Bauer een lek in de West-Duitse inlichtingendienst. Daardoor verhindert ze een sabotageactie van de Russen en ze redt West-Berlijn. Later sterft Alexandra. Door een ongeluk? In het Nederland van nu vindt Irene Oosting op een zolder Alexandra's dagboek en ze vraagt zich af: is Alexandra familie van haar? Wie is zij zelf eigenlijk? En leidt ze wel het leven dat ze wil? Irene overwint haar angst en vertrekt op een hete zomerdag naar Berlijn om antwoorden te zoeken. Daar raakt ze vermist. De Amsterdamse particulier onderzoekers Soﬁe Bank en Frits Arends moeten Irene opsporen, maar zij worden meegesleurd in een maalstroom van gebeurtenissen. Want de compromisloze Alexandra heeft voordat ze overleed een explosieve onthulling gearrangeerd. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Marianne Vogel</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[De vervalser]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464873085/de-vervalser-eug%C3%A9nie-brands</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464873085/de-vervalser-eug%C3%A9nie-brands"/>
@@ -164,6 +153,17 @@
 <p>Als een gevierd kunstenaar zelfmoord pleegt, blijft zijn vrouw Cleo ontroostbaar achter. Dit proces wordt nog verergerd doordat er plotseling vervalsingen van zijn werk op de markt komen. Samen met haar galeriehouder doet ze aangifte op het politiebureau in Maastricht. Helaas wordt de zaak niet erg serieus genomen en keren ze onverrichter zake weer terug bij de galerie. Als er na drie maanden nog niets is gebeurd, gaat Cleo zelf op pad om de vervalser op te sporen. Dit heeft echter grote gevolgen en hiermee riskeert zij haar leven. Wat voor haar als een missie begon, eindigt in een groot drama. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Eugénie Brands</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nederland in 2050]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872866/nederland-in-2050-henny-schram</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464872866/nederland-in-2050-henny-schram"/>
+        <updated>2026-12-24T14:33:33.707Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464872866?aid=kb-online-bibliotheek&sid=24&dts=1798103335095&sig=f2c92f55932d66925f9c3a0051bbb516792d497d953a6b31fbf58a46baf0bc5c&width=320" alt="Omslag van 'Nederland in 2050'" title="Omslag van 'Nederland in 2050'">
+<p>De komende 25 jaar zouden wel eens bepalend kunnen zijn voor ons voortbestaan en de huidige biodiversiteit. In een makkelijk leesbare stijl neemt de auteur je mee op reis door het klimaat door de eeuwen heen, de uitdagingen van de leefbaarheid in Nederland, de energietransitie, onze natuur & voedselvoorziening, de razendsnelle technologieontwikkeling en AI & robotica. Prangende vragen, zoals hoe we onze economie zouden moeten inrichten, zodat naast winst ook algemeen belang wordt gediend en hoe we de politiek weer terug bij de burger brengen, komen ruimschoots aan de orde. In plaats van mensen beter maken staan we op de drempel om betere mensen te maken. Homo Sapiens 2.0 kunnen we nu nog zelf richting geven, waarbij, naast nieuwe technologie, onze eigen houding en gedrag naar een hoger niveau moeten worden getild.</p><p>Het boek is op realistische wijze optimistisch, beschouwend en aan het eind zeer praktisch ingesteld met 5 kernwaarden en een manifest voor de komende decennia om enerzijds klimaatverandering te kunnen beteugelen en anderzijds Nederland weer veerkrachtig, betrokken en leefbaar te krijgen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Henny Schram</name>
         </author>
     </entry>
     <entry>
@@ -281,53 +281,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De private equity code]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551244/de-private-equity-code-matty-martens</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551244/de-private-equity-code-matty-martens"/>
-        <updated>2026-12-22T14:44:05.082Z</updated>
-        <summary type="html"><![CDATA[De ongeschreven regels van een gesloten investeringswereld]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493551244?aid=kb-online-bibliotheek&sid=24&dts=1797938931345&sig=8088e5e9338d5a184cd02eaceae312ace597607db599e41e7937b0fdeea04a22&width=320" alt="Omslag van 'De private equity code'" title="Omslag van 'De private equity code'">
-<p>Private equity is een ecosysteem waarin toegang even belangrijk is als kapitaal. Reputatie, netwerk en vertrouwen bepalen vaak meer dan spreadsheets. Wie ermee werkt, leert dat de echte spelregels vooral leven in ervaring, selectie en relaties. In 'De Private Equity Code' gidst Matty Martens de lezer door de praktijk achter de formele structuren. Het boek legt uit hoe fondsen worden opgebouwd, hoe beheerders worden gekozen, waar risico's werkelijk ontstaan en waarom sommige investeerders consequent betere toegang én resultaten behalen. Matty schetst de evolutie van de fondsenindustrie, bespreekt verschillende fondstypes, verduidelijkt de rol van fondsbeheerders en ontleedt de dynamiek tussen kapitaal en controle. Deze gids is bedoeld voor beleggers die private equity benaderen met realisme, discipline en een langetermijnblik. Met aandacht voor de vragen die er echt toe doen: welke signalen wijzen op kwaliteit, welke afspraken maken het verschil, en welke valkuilen worden vaak pas zichtbaar wanneer de ruimte om bij te sturen klein is. Wie begrijpt dat instappen alleen niet volstaat, vindt in dit boek een helder kader om toegang, structuur en selectie scherp te stellen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Matty Martens</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De beste families]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493522107/de-beste-families-kathleen-vereecken</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493522107/de-beste-families-kathleen-vereecken"/>
-        <updated>2026-12-22T14:44:05.821Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493522107?aid=kb-online-bibliotheek&sid=24&dts=1797938781164&sig=9960ad0894ba2000422435015982b07dd10a189f3c1a13fc9dd78ff8c8ef498a&width=320" alt="Omslag van 'De beste families'" title="Omslag van 'De beste families'">
-<p>Iedere familie koestert haar verhalen. Over moedige voorouders, ondernemende pioniers of markante figuren die de tand des tijds lijken te trotseren. Ze geven kleur aan onze herkomst, maar hoe betrouwbaar zijn ze? Schrijfster Kathleen Vereecken meent het begin van een historische roman in handen te hebben, met een voormoeder als inspirerende spilfiguur. Tot dat zorgvuldig opgebouwde verleden scheurt: een cruciale schakel in haar stamboom blijkt niet te kloppen. Verwondering slaat om in achterdocht. Wat is feit, wat is doorvertelde fictie? En waarom blijven zulke verhalen bestaan? Vanuit die barst in haar eigen familieverhaal verkent ze de wereld van de genealogie, waar mythe en werkelijkheid in elkaar haken, waar hardnekkige vertellingen generaties lang standhouden en tegelijk het zicht op een complexer verleden vertroebelen. In De beste families schrijft Vereecken niet het boek dat ze voor ogen had, maar het boek dat geschreven móést worden: een indringende reflectie over hoe familieverhalen ontstaan, worden doorgegeven en ons zelfbeeld vormen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Kathleen Vereecken</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hoe het lichaam blijft onthouden wat je zelf vergeten bent]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493547933/hoe-het-lichaam-blijft-onthouden-wat-je-zelf-vergeten-bent-tom-de-prest</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493547933/hoe-het-lichaam-blijft-onthouden-wat-je-zelf-vergeten-bent-tom-de-prest"/>
-        <updated>2026-12-22T14:44:05.643Z</updated>
-        <summary type="html"><![CDATA[Nieuwe inzichten over trauma, geheugen en herstel]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493547933?aid=kb-online-bibliotheek&sid=24&dts=1797939553121&sig=9fd961adb74922747a026d9e47baaebcad63d4202815e3586c84276c3570ce2e&width=320" alt="Omslag van 'Hoe het lichaam blijft onthouden wat je zelf vergeten bent'" title="Omslag van 'Hoe het lichaam blijft onthouden wat je zelf vergeten bent'">
-<p>Na het overweldigende succes van 'Hoe het lichaam onthoudt wat je zelf vergeten bent' - meer dan 30.000 lezers vonden hun weg naar dit boek - zet Tom De Prest een volgende, diepgaandere stap. Waar het eerste boek inzicht gaf in hoe het lichaam onverwerkte ervaringen opslaat, gaat deze opvolger verder. Dit boek zoomt niet alleen in op wat het lichaam onthoudt, maar vooral op hoe je ermee kan werken. Hoe herken je signalen die je jarenlang negeerde? Hoe manifesteren trauma's zich uit de kindertijd? Waarom blijven bepaalde patronen zich herhalen? En hoe kan je spanning, trauma en vastgezette emoties niet alleen begrijpen, maar ook stap voor stap ontladen. Met nieuwe casussen, verdiepend wetenschappelijk inzicht en concrete handvatten om zelf aan de slag te gaan, verbindt de auteur hoofd en lichaam op een nog praktischere en toegankelijkere manier. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Tom De Prest</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reformer]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551312/reformer-els-lobbedey</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551312/reformer-els-lobbedey"/>
-        <updated>2026-12-22T14:44:05.466Z</updated>
-        <summary type="html"><![CDATA[Pilates in Control. Haalbare oefeningen voor jouw routine thuis of in de studio]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493551312?aid=kb-online-bibliotheek&sid=24&dts=1797938933510&sig=80a87183390c2cfabd644aeeeb633bba5bca0f4d3e2e6edbea44c61f05036a46&width=320" alt="Omslag van 'Reformer'" title="Omslag van 'Reformer'">
-<p>Joseph 'Joe' Pilates was zijn tijd ver vooruit. Hij ontwikkelde Contrology: een methode die je lichaam sterker maakt en je hoofd rustiger. En met één toestel maakte hij het helemaal af: de Reformer. Een glijdend platform met veren dat je ondersteunt en "pusht", waardoor je veel sneller het effect op je lichaam voelt én ziet. Op de Reformer wordt Pilates extra dynamisch. Je traint met én tegen weerstand. Je bouwt kracht op, werkt aan stabiliteit en coördinatie, en leert gecontroleerd bewegen. Els Lobbedey, klassiek opgeleide 2nd generation Teacher en pionier van Pilates in België, vertaalt in dit boek de klassieke Reformer-routine naar een heldere, gestructureerde praktijkgids. Elke oefening wordt stap voor stap opgebouwd, met duidelijke foto's, aandachtspunten, aanpassingen per niveau en bruggen naar je dagelijkse leven. Voor iedereen die de kracht van de Reformer écht wil begrijpen en ervaren, thuis of in de studio. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Els Lobbedey</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Bewijs dat je een mens bent]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493522121/bewijs-dat-je-een-mens-bent-rino-feys</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493522121/bewijs-dat-je-een-mens-bent-rino-feys"/>
@@ -348,6 +301,53 @@
 <p>Ondernemers laten vaak geld liggen. Weet jij precies waar? In dit boek ontdek je hoe je je managementvennootschap inzet om meer netto over te houden, slimmer pensioen op te bouwen en, ja, zelfs je accountant blij te maken. Je ontdekt welke mogelijkheden er bestaan en welke gevolgen je keuzes hebben - niet alleen fiscaal, maar ook strategisch en persoonlijk. Het resultaat: een doordachte structuur die meegroeit met jouw leven en ambities. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Jan Hermans</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De private equity code]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551244/de-private-equity-code-matty-martens</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551244/de-private-equity-code-matty-martens"/>
+        <updated>2026-12-22T14:44:05.082Z</updated>
+        <summary type="html"><![CDATA[De ongeschreven regels van een gesloten investeringswereld]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493551244?aid=kb-online-bibliotheek&sid=24&dts=1797938931345&sig=8088e5e9338d5a184cd02eaceae312ace597607db599e41e7937b0fdeea04a22&width=320" alt="Omslag van 'De private equity code'" title="Omslag van 'De private equity code'">
+<p>Private equity is een ecosysteem waarin toegang even belangrijk is als kapitaal. Reputatie, netwerk en vertrouwen bepalen vaak meer dan spreadsheets. Wie ermee werkt, leert dat de echte spelregels vooral leven in ervaring, selectie en relaties. In 'De Private Equity Code' gidst Matty Martens de lezer door de praktijk achter de formele structuren. Het boek legt uit hoe fondsen worden opgebouwd, hoe beheerders worden gekozen, waar risico's werkelijk ontstaan en waarom sommige investeerders consequent betere toegang én resultaten behalen. Matty schetst de evolutie van de fondsenindustrie, bespreekt verschillende fondstypes, verduidelijkt de rol van fondsbeheerders en ontleedt de dynamiek tussen kapitaal en controle. Deze gids is bedoeld voor beleggers die private equity benaderen met realisme, discipline en een langetermijnblik. Met aandacht voor de vragen die er echt toe doen: welke signalen wijzen op kwaliteit, welke afspraken maken het verschil, en welke valkuilen worden vaak pas zichtbaar wanneer de ruimte om bij te sturen klein is. Wie begrijpt dat instappen alleen niet volstaat, vindt in dit boek een helder kader om toegang, structuur en selectie scherp te stellen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Matty Martens</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Boezemvrienden]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551305/boezemvrienden-evy-van-de-veire</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551305/boezemvrienden-evy-van-de-veire"/>
+        <updated>2026-12-22T14:44:05.274Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493551305?aid=kb-online-bibliotheek&sid=24&dts=1797938931823&sig=3db8ffe7a682eca4fb34a06253c26bc48fb2b11790b558db0d74d9d17e9a94a8&width=320" alt="Omslag van 'Boezemvrienden'" title="Omslag van 'Boezemvrienden'">
+<p>Wat gebeurt er met een leven wanneer één diagnose alles op zijn kop zet? In Boezemvrienden vertelt Evy met ontwapenende eerlijkheid over haar parcours met borstkanker: van de eerste signalen tot de behandelingen, het herstel en de herontdekking van zichzelf. Tussen de persoonlijke verhalen door deelt ze praktische tips, eerlijke inzichten en kleine lichtpuntjes die het verschil maken. Hoe kies je een pruik? Wat helpt tegen misselijkheid of vermoeidheid? Hoe vul je lange chemo-uren? En vooral: hoe blijf je jezelf, ook als alles verandert? Boezemvrienden is tegelijk getuigenis en gids - een boek dat informeert, troost en aanmoedigt. Een warme handleiding voor wie zelf of van dichtbij met kanker te maken krijgt, en een krachtig pleidooi om je borsten regelmatig te checken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Evy Van De Veire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reformer]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551312/reformer-els-lobbedey</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493551312/reformer-els-lobbedey"/>
+        <updated>2026-12-22T14:44:05.466Z</updated>
+        <summary type="html"><![CDATA[Pilates in Control. Haalbare oefeningen voor jouw routine thuis of in de studio]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493551312?aid=kb-online-bibliotheek&sid=24&dts=1797938933510&sig=80a87183390c2cfabd644aeeeb633bba5bca0f4d3e2e6edbea44c61f05036a46&width=320" alt="Omslag van 'Reformer'" title="Omslag van 'Reformer'">
+<p>Joseph 'Joe' Pilates was zijn tijd ver vooruit. Hij ontwikkelde Contrology: een methode die je lichaam sterker maakt en je hoofd rustiger. En met één toestel maakte hij het helemaal af: de Reformer. Een glijdend platform met veren dat je ondersteunt en "pusht", waardoor je veel sneller het effect op je lichaam voelt én ziet. Op de Reformer wordt Pilates extra dynamisch. Je traint met én tegen weerstand. Je bouwt kracht op, werkt aan stabiliteit en coördinatie, en leert gecontroleerd bewegen. Els Lobbedey, klassiek opgeleide 2nd generation Teacher en pionier van Pilates in België, vertaalt in dit boek de klassieke Reformer-routine naar een heldere, gestructureerde praktijkgids. Elke oefening wordt stap voor stap opgebouwd, met duidelijke foto's, aandachtspunten, aanpassingen per niveau en bruggen naar je dagelijkse leven. Voor iedereen die de kracht van de Reformer écht wil begrijpen en ervaren, thuis of in de studio. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Els Lobbedey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hoe het lichaam blijft onthouden wat je zelf vergeten bent]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493547933/hoe-het-lichaam-blijft-onthouden-wat-je-zelf-vergeten-bent-tom-de-prest</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493547933/hoe-het-lichaam-blijft-onthouden-wat-je-zelf-vergeten-bent-tom-de-prest"/>
+        <updated>2026-12-22T14:44:05.643Z</updated>
+        <summary type="html"><![CDATA[Nieuwe inzichten over trauma, geheugen en herstel]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493547933?aid=kb-online-bibliotheek&sid=24&dts=1797939553121&sig=9fd961adb74922747a026d9e47baaebcad63d4202815e3586c84276c3570ce2e&width=320" alt="Omslag van 'Hoe het lichaam blijft onthouden wat je zelf vergeten bent'" title="Omslag van 'Hoe het lichaam blijft onthouden wat je zelf vergeten bent'">
+<p>Na het overweldigende succes van 'Hoe het lichaam onthoudt wat je zelf vergeten bent' - meer dan 30.000 lezers vonden hun weg naar dit boek - zet Tom De Prest een volgende, diepgaandere stap. Waar het eerste boek inzicht gaf in hoe het lichaam onverwerkte ervaringen opslaat, gaat deze opvolger verder. Dit boek zoomt niet alleen in op wat het lichaam onthoudt, maar vooral op hoe je ermee kan werken. Hoe herken je signalen die je jarenlang negeerde? Hoe manifesteren trauma's zich uit de kindertijd? Waarom blijven bepaalde patronen zich herhalen? En hoe kan je spanning, trauma en vastgezette emoties niet alleen begrijpen, maar ook stap voor stap ontladen. Met nieuwe casussen, verdiepend wetenschappelijk inzicht en concrete handvatten om zelf aan de slag te gaan, verbindt de auteur hoofd en lichaam op een nog praktischere en toegankelijkere manier. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Tom De Prest</name>
         </author>
     </entry>
 </feed>
