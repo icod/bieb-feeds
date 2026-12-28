@@ -2,343 +2,355 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-27T14:08:11.666Z</updated>
+    <updated>2026-12-28T17:25:43.451Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
     <entry>
-        <title type="html"><![CDATA[Haus in den Dünen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463099301/haus-in-den-d%C3%BCnen-linda-van-rijn</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463099301/haus-in-den-d%C3%BCnen-linda-van-rijn"/>
-        <updated>2026-12-26T13:54:39.746Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463099301?aid=kb-online-bibliotheek&sid=24&dts=1798293279157&sig=938b1553510a26d4a09f34ef4817a053b19bc911dfddc5d7a0a9379bc156a27c&width=320" alt="Omslag van 'Haus in den Dünen'" title="Omslag van 'Haus in den Dünen'">
-<p>Nach dem plötzlichen Tod ihrer Freundin Iris erbt Femke überraschend ihr Dünenhaus in Ouddorp an der Nordsee. Eigentlich hatte sie erwartet, dass das Ferienhaus - wie auch Iris' übrige Besitztümer - an ihre Familie gehen würde. Doch das Testament lässt keinen Zweifel daran, dass Femke das Haus erben soll.</p><p>Das Ferienhaus ist ein Ort voller Erinnerungen. Femke und Iris verbrachten hier viele glückliche Tage, doch es war auch der Ort, an dem Iris ums Leben kam. Von Trauer und Kummer überwältigt fährt Femke an die Nordsee. Sie beschließt, dort erst einmal aufzuräumen und sauber zu machen. Dabei stößt sie auf ein Notizbüchlein, in dem sie rätselhafte Eintragungen sowie ein Datum mit Uhrzeit findet, die ihr einen kalten Schauer über den Rücken jagen: Details zu dem Moment, der Iris' Schicksal besiegelte, zu dem Tag, bevor Iris tot aufgefunden wurde. Genau der Zeitpunkt, zu dem sie laut Polizei eines natürlichen Todes gestorben sein soll ...</p><p>Die niederländische Presse über Linda van Rijn: »Linda van Rijn hat mit Haus in den Dünen erneut eine fesselnde Geschichte geschrieben, die man in einem Atemzug zu Ende lesen muss.«</p><p>»Linda van Rijns Schreibstil ist flüssig und leicht zu lesen, so wie wir es inzwischen von ihr gewohnt sind. Dadurch ist man sofort in der Geschichte, und es ist fast unmöglich, Ferien auf Texel aus der Hand zu legen.«</p><p>»Mit Zoutelande ist Linda van Rijn eine spannende Geschichte mit faszinierenden Persönlichkeiten gelungen.« </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De tippingpoint]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525078/de-tippingpoint-malcolm-gladwell</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525078/de-tippingpoint-malcolm-gladwell"/>
+        <updated>2026-12-28T17:25:27.445Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525078?aid=kb-online-bibliotheek&sid=24&dts=1798450687108&sig=099902b0d2c4fbf1999a76abfb2e1bafe4a60e09b8fb33d9de7762b3d93993a9&width=320" alt="Omslag van 'De tippingpoint'" title="Omslag van 'De tippingpoint'">
+<p>De tippingpoint is het magische moment waarop een idee of sociaal gedrag een drempel overschrijdt, omslaat, zich als een lopend vuurtje verspreidt en een trend wordt. Zoals één ziek persoon een epidemie kan veroorzaken, zo kan een kleine maar doelgerichte duw een fashiontrend, de populariteit van een nieuw product of daling van criminaliteit aanzwengelen. In deze veelgeprezen klassieker, en voorloper op We moeten het weer hebben over de tippingpoint, bespreekt Malcolm Gladwell het fenomeen van de tippingpoint. Het boek heeft de manier veranderd waarop mensen over de hele wereld denken over het verkopen van producten en verspreiden van ideeën. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Linda van Rijn</name>
+            <name>Malcolm Gladwell</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Een jaar om nooit te vergeten]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789401625388/een-jaar-om-nooit-te-vergeten-karen-swan</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789401625388/een-jaar-om-nooit-te-vergeten-karen-swan"/>
-        <updated>2026-12-26T13:54:40.933Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789401625388?aid=kb-online-bibliotheek&sid=24&dts=1798197986235&sig=17e5d09d8ed82dc1f85cb9b1e1f6128484faaca4f2d2174b339e06304c459c1f&width=320" alt="Omslag van 'Een jaar om nooit te vergeten'" title="Omslag van 'Een jaar om nooit te vergeten'">
-<p>In Een jaar om nooit te vergeten van Karen Swan is Cassie veel te jong getrouwd met haar eerste serieuze vriendje. Tien jaar later laat hij haar bedrogen en gebroken achter. Met haar huwelijk in duigen, zonder carrière of eigen huis, zal ze opnieuw moeten uitvinden waar ze thuishoort. Ze besluit zichzelf een jaar om te ontdekken wie ze eigenlijk is.  Wat volgt is een jaar vol ontdekkingen. Cassie verlaat haar beschermde leven op het Schotse platteland en trekt een voor een in bij haar beste vriendinnen, elk in een wereldstad. Ze verruilt haar kaplaarzen en de fazantenjacht in voor de modewereld in New York, het artistieke en culinaire leven in Parijs, en uiteindelijk het Engelse stadsleven in Londen. In elke stad probeert ze uit of ze daar misschien het leven vindt dat ooit voor haar was weggelegd. Inclusief de man die misschien altijd al de ware was...  Een jaar om nooit te vergeten is een meeslepende roman over vriendschap, opnieuw beginnen en het lef om je eigen pad te kiezen. Tegen het decor van New York, Parijs en Londen ontvouwt zich een verhaal vol stijl, gevoel en romantiek. Voor fans van Lucinda Riley.  'In één woord: wauw!' - Libelle  'Maak je op voor een paar uur leesvermaak in een prachtige setting!' - Hebban.nl </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Zo rijk en allesverpletterend]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420922/zo-rijk-en-allesverpletterend-lodewijk-verduin</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420922/zo-rijk-en-allesverpletterend-lodewijk-verduin"/>
+        <updated>2026-12-28T17:25:27.982Z</updated>
+        <summary type="html"><![CDATA[Leven en werk van Nanne Tepper]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420922?aid=kb-online-bibliotheek&sid=24&dts=1798393177016&sig=d17fec3ea9ed2bfc65a8965894460308fffe8d80ef1902021f31bccf38899bf2&width=320" alt="Omslag van 'Zo rijk en allesverpletterend'" title="Omslag van 'Zo rijk en allesverpletterend'">
+<p>Bij leven werd Nanne Tepper al uitgeroepen tot cultschrijver en na zijn dood houdt zijn schrijverschap de gemoederen nog altijd bezig. Zijn roman De eeuwige jachtvelden werd bekroond met de Anton Wachterprijs en verscheen in Engelse vertaling. Hij schreef over popmuziek, voetbal en literatuur en schreef honderden brieven aan vakgenoten en vrienden. Deze biografie brengt de ontwikkeling van Teppers springlevende oeuvre in kaart en is een eerbetoon aan een uniek mens en schrijver. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Karen Swan</name>
+            <name>Lodewijk Verduin</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[In de geest van de nazi's]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026372063/in-de-geest-van-de-nazi-s-laurence-rees</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026372063/in-de-geest-van-de-nazi-s-laurence-rees"/>
-        <updated>2026-12-26T13:54:41.486Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026372063?aid=kb-online-bibliotheek&sid=24&dts=1798202577117&sig=5d02613107327232eabb1ef5dbf9803b211780fc4a8be209c5473621e735f6c4&width=320" alt="Omslag van 'In de geest van de nazi's'" title="Omslag van 'In de geest van de nazi's'">
-<p>Hoe konden de nazi’s hun misdaden begaan? Waarom tolereerden gewone burgers de uitroeiing van de Joden? In In de geest van de nazi’s combineert Laurence Rees indringende beschrijvingen van de geschiedenis met nieuwe inzichten uit de (gedrags)psychologie om enkele van de meest verbijsterende vraagstukken over de Tweede Wereldoorlog te ontleden.</p><p> Rees baseert zich op niet eerder gepubliceerde getuigenissen van voormalige nazi’s en gewone burgers. Hij volgt de opkomst en uiteindelijke ondergang van de nazi’s door de lens van ‘twaalf waarschuwingen’, waaronder het verspreiden van complottheorieën, ‘wij-zij’-denken, uitbuiten van racisme en gebruik van religie om legitimiteit te verschaffen aan het autoritaire staatsapparaat.</p><p>‘Rees wil zijn lezers expliciet waarschuwen dat alles een stuk fragieler is dan we geneigd zijn te denken.’ **** – Bas Heijne in NRC</p><p>‘Het is goed opgezet, is geen saaie opsomming van getallen, maar een informatief geheel, gesteund door goede analyses en voorbeelden van individuele levens.’ - Tzum </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Speedpillen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420908/speedpillen-jeroen-pen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420908/speedpillen-jeroen-pen"/>
+        <updated>2026-12-28T17:25:28.531Z</updated>
+        <summary type="html"><![CDATA[De schaduwzijde van ADHD-medicatie]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420908?aid=kb-online-bibliotheek&sid=24&dts=1798459336925&sig=2a510e1fbf07b62ed8e03a5faadbec803f80ed7f2fb9b72a1772c9c382d49305&width=320" alt="Omslag van 'Speedpillen'" title="Omslag van 'Speedpillen'">
+<p>Jeroen Pen was een druk jongetje. De kinderpsychiater noemde het vierletterwoord, en dus kreeg hij medicijnen mee naar huis. Vanaf de middelbare school al ontwikkelde hij een ernstige verslaving, zo erg dat hij later in zijn volwassen leven amper nog functioneerde. De groep adhd’ers en add’ers groeit in Nederland, en daarmee ook het aantal mensen dat legaal aan het amfetamines gaat. Maar bij de schaduwkanten van deze wondermiddelen staan we amper stil. Jeroen Pen gaat in op de niet bepaald onschuldige geschiedenis van adhd-medicijnen, de rol van big pharma die met uitgekiende strategieën de minder rooskleurige neveneffecten in de doofpot wist te stoppen, en hoe we zonder ons van enig kwaad bewust te zijn kinderen deze middelen laten slikken. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Laurence Rees</name>
+            <name>Jeroen Pen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Happy hour]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463099189/happy-hour-linda-van-rijn</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463099189/happy-hour-linda-van-rijn"/>
-        <updated>2026-12-26T13:54:40.373Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463099189?aid=kb-online-bibliotheek&sid=24&dts=1798192480360&sig=ffee44908c9b0602339f128cd7359f00ba0b4628d9512c95af35eb18ba51895f&width=320" alt="Omslag van 'Happy hour'" title="Omslag van 'Happy hour'">
-<p>In het prachtige wellnessresort Bodrum Dreams draait alles om ontspanning en genieten. Samen met haar collega's zorgt Sophia de Koning ervoor dat het haar gasten aan niets ontbreekt: van spabehandelingen tot meditaties en zelfs mentale ontspanning tijdens de zogenaamde happy hours. Er lijkt geen vuiltje aan de lucht als een nieuwe groep gasten arriveert, maar dan schrikt Sophia als ze ziet wie er in het resort is aangekomen. Samen met zijn vrouw en stiefdochter stapt Ruben, haar voormalige docent van de universiteit, het resort binnen en aan hem bewaart ze niet bepaald warme herinneringen. Herinneringen die met zijn aanwezigheid in alle hevigheid bij haar terugkomen, zeker omdat een onrustbarende e-mail op hetzelfde moment haar het vermoeden geeft dat zijn komst naar Turkije geen toeval is.</p><p>Sophia probeert haar werk zo goed mogelijk te doen en zich te concentreren op de andere gasten: het pasgetrouwde stel Job en Lotte, de alleenstaande moeder Cécile met haar tienerdochter Loïs, die elk hun eigen zorgen en uitdagingen hebben. Maar dan wordt de rust in het resort wreed verstoord omdat in een van de meditatieruimtes een gruwelijke vondst wordt gedaan… </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Brooklyn]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525085/brooklyn-bert-wagendorp</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525085/brooklyn-bert-wagendorp"/>
+        <updated>2026-12-28T17:25:29.121Z</updated>
+        <summary type="html"><![CDATA[De memoires van Abel Sikkink]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525085?aid=kb-online-bibliotheek&sid=24&dts=1798445797506&sig=6ec10d2944264f6c2bf05e2781165d2e7843d48a9c34b557bdf183df92f8859f&width=320" alt="Omslag van 'Brooklyn'" title="Omslag van 'Brooklyn'">
+<p>Het is 1872. Abel Sikkink keert met zijn gezin uit Parijs terug in New York. De roerige jaren van de Gilded Age zijn aangebroken – een tijdperk van obscene rijkdom. Als verslaggever van de New-YorkTribune reist Abel naar het Westen en ontdekt hij de rauwe realiteit achter de American Dream. Abel is erbij wanneer William ‘Buffalo Bill’ Cody het fundament legt voor zijn beroemde Wild West Show, waarvoor hij later ook het opperhoofd Sitting Bull zal engageren. Intussen lijkt Abel zijn broertje Antonie op het spoor te zijn, maar hij is niet de enige die hem zoekt. 'Brooklyn' schetst de lotgevallen van Abel Sikkink tegen de achtergrond van de geboorte van het moderne Amerika – een natie waar hebzucht, geweld en tomeloze ambitie de boventoon voeren. In dit vierde deel van 'De memoires van Abel Sikkink' beleeft de lezer de turbulente jaren zeventig en tachtig van de negentiende eeuw door de ogen van journalist Abel Sikkink, wiens leven opnieuw een tragische wending neemt. De pers schreef over de delen 'Phoenix', 'Kalle' en 'Paris' uit de reeks 'De memoires van Abel Sikkink': Bert Wagendorp is een begeesterd verteller. Zijn kennis is immens.’ –Trouw ‘Wagendorp schrijft filmisch, is een meeslepende verteller.’ – De Standaard ‘Bert Wagendorp, de man die misschien wel een nieuw genre in Nederland heeft geïntroduceerd, namelijk: de journalistieke roman.’ – Özcan Akyol, Eus’ Boekenclub ‘Ik werd gegrepen. Spannend. Heel erg interessant. Fascinerend.’ – Lidewijde Paris, Nieuwsweekend ‘Bert Wagendorp toont zich een enthousiaste en goed geïnformeerde verteller.’ – Het Parool ‘Op sprankelende wijze komt de stad door middel van woorden en af en toe wat afbeeldingen tot leven. Na het lezen van 'Paris' hebben we een sterk vermoeden dat er minstens nog een vierde deel zal volgen van De memoires van Abel Sikkink. Iets wat wij alleen maar kunnen toejuichen.’ – Mixed Grill </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Linda van Rijn</name>
+            <name>Bert Wagendorp</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Geen weesmeisje]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025889029/geen-weesmeisje-daisy-scholte</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025889029/geen-weesmeisje-daisy-scholte"/>
-        <updated>2026-12-26T13:54:43.123Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025889029?aid=kb-online-bibliotheek&sid=24&dts=1798196425378&sig=0c78aff4e1779effaf616c842cdc5270fdfccc11af2b359ecd1d8bfed8a34791&width=320" alt="Omslag van 'Geen weesmeisje'" title="Omslag van 'Geen weesmeisje'">
-<p>‘Welkom in The White House. Dit is de aankomende maanden jullie thuis,’ zegt Nadeen. Nina slaat haar arm om me heen en houdt haar telefoon omhoog. ‘Nu gaat het echt beginnen,’ zegt ze en ze maakt een selfie.  Lieke gaat na haar studie een paar maanden naar India om in een weeshuis te werken. Al snel krijgt ze twijfels: zijn de kinderen wel gebaat bij al die vrijwilligers die na enkele weken alweer vertrekken? Wie heeft er iets aan, de kinderen of haar eigen cv en Instagram-account? En kan zij de kinderen wel echt iets leren? Ze is zelf nog maar net van school. Wanneer een vrouw zich meldt bij de poort van het weeshuis, op zoek naar haar dochtertje, dringt zich een nog veel grotere vraag op: zijn deze kinderen wel echt wezen? Indringende, actuele roman over het verwrongen systeem dat schuilgaat achter vrijwilligerswerk en de soms desastreuze gevolgen van goede bedoelingen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Hoe verlies je een land]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525030/hoe-verlies-je-een-land-ece-temelkuran</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525030/hoe-verlies-je-een-land-ece-temelkuran"/>
+        <updated>2026-12-28T17:25:29.684Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525030?aid=kb-online-bibliotheek&sid=24&dts=1798416632317&sig=a5d5a853a633e4c1a583e80f4db049b5ad392243099995d489cc398850c8cbbc&width=320" alt="Omslag van 'Hoe verlies je een land'" title="Omslag van 'Hoe verlies je een land'">
+<p>Hoe verlies je een land van Ece Temelkuran, een van de invloedrijkste politiek commentatoren van Turkije, is een hartstochtelijke en urgente verdediging van onze democratie. In dit persoonlijke en politieke betoog ontleedt Temelkuran de wereldwijde opkomst van het populisme. Ze toont in Hoe verlies je een land aan dat de westerse landen al slaapwandelend bezig zijn hun eigen democratisch bestel te verlaten. De politieke situatie onder Erdogan in haar moederland Turkije is volgens Temelkuran onderdeel van een wereldwijd fenomeen en moet daarom gezien worden als een waarschuwing voor landen, die na Turkije en Hongarije politiek verlamd kunnen raken </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Daisy Scholte</name>
+            <name>Ece Temelkuran</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[After I Do]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026367519/after-i-do-taylor-jenkins-reid</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026367519/after-i-do-taylor-jenkins-reid"/>
-        <updated>2026-12-26T13:54:42.588Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026367519?aid=kb-online-bibliotheek&sid=24&dts=1798227597659&sig=b4b4ea1148e0bc0ccf22b41f64948ccadc1a78a9f66fe8ea93847ada0737be3d&width=320" alt="Omslag van 'After I Do'" title="Omslag van 'After I Do'">
-<p>Verliefd worden is gemakkelijk, maar verliefd blijven…?</p><p>Wanneer het huwelijk van Lauren en Ryan een dieptepunt bereikt, besluit het stel een jaar uit elkaar te gaan in de hoop hun liefde terug te vinden. Er is maar één regel: ze mogen dat hele jaar geen contact met elkaar opnemen.</p><p>Ondanks haar verdriet probeert Lauren van haar vrijheid te genieten, maar haar vrienden en familie hebben zo hun eigen ideeën over de betekenis van het huwelijk. Deze invloeden, evenals haar eigen uitdagingen in het leven zonder Ryan, veranderen Laurens blik op het huwelijk. Wat is romantiek zonder loyaliteit, en wat als liefde en lust niet langer met elkaar verbonden zijn? Waarvoor ben jij bereid te vechten?</p><p>After I Do is een liefdesverhaal over wat er gebeurt als de liefde verbleekt. Wat doe je om verliefd te blijven en wanneer moet je besluiten de liefde op te geven?</p><p>'Ontroerend, prachtig en hartverscheurend. Jenkins Reid schrijft met humor en echte emotie. Lees het, geniet ervan, deel het.' Sarah Jio, auteur van Bloemen voor mijn dochter.</p><p>'Ontroerend, hoopgevend en inspirerend. Een aanrader.' - Booklist</p><p>'Even hoopgevend als pijnlijk realistisch - een must read!'- Kirkus Reviews </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Nation of strangers]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420809/nation-of-strangers-ece-temelkuran</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420809/nation-of-strangers-ece-temelkuran"/>
+        <updated>2026-12-28T17:25:30.222Z</updated>
+        <summary type="html"><![CDATA[Bouwen aan een nieuw thuis in de 21e eeuw]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420809?aid=kb-online-bibliotheek&sid=24&dts=1798389615152&sig=fedcc2e0f0feccc22c4fe3efadf613e324f9eb8335ea1788f525ba7adf7b9244&width=320" alt="Omslag van 'Nation of strangers'" title="Omslag van 'Nation of strangers'">
+<p>Lieve vreemde, schrijft Temelkuran in dit boek. Haar brieven zijn voor eenieder die zich verslagen voelt onder het verpletterende gewicht van alle crises in de wereld. Overal groeit het aantal vluchtelingen en bannelingen – de thuislozen – om politieke of economische redenen. Tien jaar geleden verliet Ece Temelkuran noodgedwongen haar eigen thuis. Sindsdien waarschuwt ze allen die ervan overtuigd zijn dat het in hún land onmogelijk gebeuren kan: het fascisme rukt overal op. Precies en poëtisch, intens persoonlijk en getuigend van een scherpzinnig politiek bewustzijn: naarmate we allen meer en meer vervreemd raken, laat Temelkuran zien dat wat we thuis kunnen noemen zal afhangen van de verbintenissen die we aangaan met anderen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Taylor Jenkins Reid</name>
+            <name>Ece Temelkuran</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Negentien Negentien]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026369797/negentien-negentien-aline-sax</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026369797/negentien-negentien-aline-sax"/>
-        <updated>2026-12-26T13:54:42.045Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026369797?aid=kb-online-bibliotheek&sid=24&dts=1798192512275&sig=3b8347604f048a1b43d0e99c07be24a90eae31a48d4ab53f38b232ea31d18e04&width=320" alt="Omslag van 'Negentien Negentien'" title="Omslag van 'Negentien Negentien'">
-<p>Groot-Brittannië, 1919. Nadat hij is thuisgekomen van het front kan Henry Bennett niet meer aarden in het leven van voor de oorlog. Hij voelt zich onthecht van zijn omgeving, lijdt aan survivor’s guilt, hallucinaties en nachtmerries. Daarom besluit hij terug te keren naar de Belgische frontstreek. Maar Ieper is niet meer de plek die hij in 1917 achterliet. De Belgen willen hun stad weer opbouwen en de eerste toeristen bezoeken de streek terwijl de gesneuvelden worden herbegraven.</p><p>Negentien Negentien is een psychologische roman die begint waar de meeste oorlogsromans eindigen: op het moment dat soldaten geen soldaten meer zijn en geconfronteerd worden met de vraag hoe het nu verder moet.</p><p>‘’Sax bouwt het verhaal vakkundig op, om tegen het einde een mokerslag van jewelste uit te delen. Dit is geen plottwist om de plottwist, maar één die raakt aan de kern van Henry’s trauma.’’ - Trouw</p><p>‘’Het resultaat is spannend, gruwelijk en meeslepend.’’ - Trouw</p><p>‘Het nauwgezette en uitvoerige onderzoek, in combinatie met de ongeforceerde schrijfstijl, hebben een overtuigende oorlogsroman opgeleverd waarin, naast de oorlogsverschrikkingen, de thema’s vriendschap, gemis en herdenken knap worden uitgewerkt.’' - Historiek</p><p>‘’De stapel met oorlogsliteratuur mag dan al huizenhoog zijn, Negentien Negentien verdient best een plaats op die stapel. Naast een plaats op die stapel verdient het ook vooral veel lezers.’’ - TZUM</p><p>‘’In Negentien Negentien trekt Aline Sax (1984) je als lezer zó diep mee het slijk van de loopgraven in, dat je de modder en het bloed van de Slag bij Passendale uit je ogen moet wrijven. De angst, de ontreddering en het trauma van de frontsoldaat worden tastbaar.’’ - TZUM</p><p></p><p></p><p>  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Claus]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525351/claus-jutta-chorus</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525351/claus-jutta-chorus"/>
+        <updated>2026-12-28T17:25:30.758Z</updated>
+        <summary type="html"><![CDATA[Het verscheurde verleden van een prins]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525351?aid=kb-online-bibliotheek&sid=24&dts=1798407611574&sig=053f50a90b5b51efd737564e768ba41ee8ab467b049b138f5338be164dc762a0&width=320" alt="Omslag van 'Claus'" title="Omslag van 'Claus'">
+<p>‘Wie meer van onze koning wil begrijpen moet dit onbekende verhaal over zijn vader lezen.’ – Annejet van der Zijl Toen hij in de lente van 1965 hand in hand met prinses Beatrix werd betrapt, was Claus von Amsberg al achtendertig jaar oud. Een half mensenleven, en wat weten we ervan? In het Nederland van die tijd ging alle aandacht uit naar de vraag hoe hij zich als Duitser, als Wehrmachtsoldaat, in de Tweede Wereldoorlog had gedragen. Toen dat niet zo slecht bleek te zijn, verdampte de belangstelling voor zijn verleden. Ten onrechte. Want juist in die vroege jaren ligt de sleutel voor de Claus die we zouden leren kennen als prins-gemaal. Geboren in de Weimarrepubliek, opgegroeid in Tanzania en volwassen geworden in nazi-Duitsland. In die duizelingwekkende jaren was hij eenzaam, koppig, arm en ambitieus. Een zwerver zonder vaderland. Jutta Chorus en Bas Blokker deden twaalf jaar onderzoek in Tanzania, Duitsland en Italië. Ze kregen uitzonderlijke toegang tot het Koninklijk Huisarchief. Aan de hand van nooit eerder gepubliceerde brieven, dagboeken, gesprekken met familie, schoolgenoten en vrienden reconstrueren zij de jaren van Claus vóór Beatrix. 'Claus. Het verscheurde verleden van een prins' is het portret van een kind dat gebukt ging onder de macht van anderen, en van een jongeman die zich daarvan probeerde te bevrijden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Aline Sax</name>
+            <name>Jutta Chorus</name>
+        </author>
+        <author>
+            <name>Bas Blokker</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Profiel M]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026367588/profiel-m-helen-fields</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026367588/profiel-m-helen-fields"/>
-        <updated>2026-12-27T14:08:10.959Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026367588?aid=kb-online-bibliotheek&sid=24&dts=1798347833277&sig=de760ae6ed39a321f7b66d41f652214486cb0fceaf86bed20fc48131031edc60&width=320" alt="Omslag van 'Profiel M'" title="Omslag van 'Profiel M'">
-<p>Midnight werkt als analist en onderzoekt en beoordeelt geanonimiseerde psychologische profielen van mensen. Een prima baan, waarmee ze ook de zorg voor haar tweelingzus kan bekostigen. Op een dag stuit ze op een zogenaamd profiel M, waarbij M staat voor moordenaar. Ze weet dat op haar bureau het profiel ligt van iemand die gevaarlijker is dan iedereen die ze ooit in haar leven is tegengekomen. Midnight weet waar een profiel M toe in staat is, zelfs nog voordat hij zijn eerste misdrijf heeft gepleegd. Wanneer de media kort daarop melden dat er een vrouw vermoord is, is er niemand die Midnight gelooft. Zij is er namelijk van overtuigd dat hij weer zal toeslaan. En heftiger deze keer… 'Profiel M' is een los te lezen thriller in de wereld van Connie Woolwine. Lees meer over Connie Woolwine in de thrillers 'De schaduwman', 'De Kliniek', en 'De stalker'.</p><p>'Werkelijk uitzonderlijk... wendingen die ik niet zag aankomen, origineel plot, en briljante personages... gewoonweg meeslepend.' - John Marrs</p><p> 'Na het lezen van Profiel M check je twee keer of je je deur wel goed op slot hebt gedaan.' 5 sterren - Goodreads. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Thomas in het verpleeghuis]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525375/thomas-in-het-verpleeghuis-thomas-van-der-meer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525375/thomas-in-het-verpleeghuis-thomas-van-der-meer"/>
+        <updated>2026-12-28T17:25:31.316Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525375?aid=kb-online-bibliotheek&sid=24&dts=1798428490344&sig=00f84dd432930e4994c253cc9276690678d2887747690da9f26f07636c892579&width=320" alt="Omslag van 'Thomas in het verpleeghuis'" title="Omslag van 'Thomas in het verpleeghuis'">
+<p>Aan de ontbijttafel lepelt mevrouw Koops werktuiglijk haar griesmeelpap naar binnen. Dikke klodders belanden op de slab die ik haar heb omgedaan. Mevrouw Geeris zit aan de andere kant van de tafel naar haar te kijken. Meewarig schudt ze haar hoofd. ‘Ach, dat arme mensje,’ zegt ze, en dan kijkt ze mij aan. ‘Denk je dat ik ook alzheimer krijg?’ ‘Nee, mevrouw Geeris. Dan hadden we daar zo langzamerhand wel wat van moeten merken, denkt u ook niet?’ ‘Hoor je dat, Mien?’ roept mevrouw Geeris opgewekt naar mevrouw Bijker, die een tafel verderop aan haar ontbijt zit. ‘Ik krijg geen alzheimer. Ik ben daar te oud voor.’ Meneer de Jong (86) heeft zijn servet op zijn bord gelegd en smeert er jam op. Mevrouw Bijker (85) wil een rolstoel voor haar buurvrouw kopen. Mevrouw Hop (80) zingt: ‘Vader is een hypocriete lul’ en meneer Brinkman (75) wil niet uit bed. Thomas van der Meer probeert alle ouderen in het verpleeghuis goed te verzorgden, ondanks de hoge werkdruk. Een humoristisch, liefdevol en schrijnend boek over het leven in de zorg. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Helen Fields</name>
+            <name>Thomas van der Meer</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Atmosphere]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026370960/atmosphere-taylor-jenkins-reid</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026370960/atmosphere-taylor-jenkins-reid"/>
-        <updated>2026-12-27T14:08:11.664Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026370960?aid=kb-online-bibliotheek&sid=24&dts=1798283034562&sig=ebdba54c070d6a2a0973fec7872066315f04d3f6fc402e4fe29d3d79bab08cd7&width=320" alt="Omslag van 'Atmosphere'" title="Omslag van 'Atmosphere'">
-<p>Zolang ze zich kan herinneren is Joan Goodwin geobsedeerd door de sterren. Ze is tevreden met haar baan als professor astronomie, tot ze een advertentie ziet waarin vrouwelijke wetenschappers gevraagd worden voor het NASA Space Shutttle Program; een droom!In de zomer van 1980 begint ze haar training, samen met een groep medekandidaten. Terwijl er onverwachte vriendschappen ontstaan, ontdekt Joan een passie en liefde die ze nooit voor mogelijk had gehouden. Maar dan, tijdens missie STS-LR9, verandert alles in één klap. Met Atmosphere is Taylor Jenkins Reid op haar best en neemt ze de lezer weer mee naar een iconische tijd en plaats, in een adembenemende roman over de allesoverstijgende kracht van de liefde.  ‘Hartverscheurend en hartverwarmend; onweerstaanbaar!’ – bestsellerauteur Kristin Hannah</p><p>‘Ontroerend verhaal over dromen najagen, de moed om te leven en de kracht van liefde die verder reikt dan onze eigen grenzen - Zie Oud Zuid Z.O.Z</p><p>'Getipt als dé grote zomerhit van dit jaar' – SUNDAY TIMES</p><p>'Een rijk uitgewerkt, meeslepend verhaal' – OBSERVER</p><p>'Misschien wel onze favoriete TJR-roman tot nu toe' – COSMOPOLITAN</p><p>'Een adembenemend, stilweg verbluffend verhaal over vrouwelijke kracht, verlangen en onze plaats in het universum' – HEAT</p><p>'Niet weg te leggen' – GRAZIA</p><p>'Is er een populaire fictieschrijver die het gevoel van verliefd worden beter overbrengt dan Taylor Jenkins Reid?' – DAILY MAIL </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Rivier van bloed]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420731/rivier-van-bloed-michel-krielaars</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420731/rivier-van-bloed-michel-krielaars"/>
+        <updated>2026-12-28T17:25:31.967Z</updated>
+        <summary type="html"><![CDATA[Een cultuurgeschiedenis van de Wolga]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420731?aid=kb-online-bibliotheek&sid=24&dts=1798478731414&sig=9c02bc1a4099d81f950d7b4d85cb8aae713340a8c92ce175faa4dc34c92afc3e&width=320" alt="Omslag van 'Rivier van bloed'" title="Omslag van 'Rivier van bloed'">
+<p>Het lijkt steeds onmogelijker te worden om Rusland en zijn acties echt te begrijpen. Het hart van het land is de Wolga, 3500 kilometer lang, de bron van de ideeën en mythes die het land gevormd hebben tot wat het is: een imperiale macht die het uiteenvallen van zijn rijk in 1992 nog altijd niet accepteert. Om Rusland te ontrafelen reisde Michel Krielaars over en langs de Wolga op zoek naar juist die oorsprongsmythes. Zo spreken de vreselijke rooftochten van Ivan de Verschrikkelijke tot de verbeelding. Gehuld in zwarte pijen met hondenkoppen aan hun zadels gegespt trok zijn politieke politie te paard door het land, om plunderend en verkrachtend de adel in het gareel te houden. Het is geen toeval dat er parallellen zijn met Poetins schrikbewind. Aan de hand van talloze voorbeelden en verhalen van zijn inwoners laat Krielaars zien: de wortels van het Rusland van nu liggen in het verleden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Taylor Jenkins Reid</name>
+            <name>Michel Krielaars</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Verjaardag]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717371/verjaardag-jana-egle</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717371/verjaardag-jana-egle"/>
-        <updated>2026-12-24T14:33:28.171Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083717371?aid=kb-online-bibliotheek&sid=24&dts=1798094515544&sig=b389c7339b3549c94bc019fc1a2cda297941915556e63c2b1d79c63e31fa2312&width=320" alt="Omslag van 'Verjaardag'" title="Omslag van 'Verjaardag'">
-<p>Wat mensen elkaar aandoen. En wat ze voor elkaar overhebben.</p><p>Jana Egle trekt de gordijnen open van de ogenschijnlijk alledaagse levens van acht vrouwen. Tegen de achtergrond van het Letse landschap en een samenleving waarin het verleden nog doorklinkt, laat Egle zien hoe verrassend dicht het tragische en het komische bij elkaar liggen.</p><p>Een vrouw maakt met haar jeugdliefde een romantische wandeltocht langs de Letse kust en vraagt zich onderweg steeds vaker af waar ze eigenlijk aan begonnen is. Een bibliothecaresse wordt verliefd op een vrouw in een rolstoel, die niet op haar zorgzaamheid zit te wachten.</p><p>Met psychologische scherpte en onderkoelde humor schetst de Letse schrijfster Jana Egle intieme portretten van mensen die verlangen naar liefde en geborgenheid, maar zichzelf en elkaar daarbij geregeld in de weg zitten. Ze toont haar personages in al hun ongemakkelijke tegenstrijdigheden, zonder hen belachelijk te maken.</p><p>Een indringende literaire verhalenbundel over menselijke relaties, liefde en eenzaamheid, kwetsbaarheid, zorgzaamheid en de ingewikkelde verhouding tussen verlangen en werkelijkheid. Met haar scherpzinnige observaties en oog voor het absurde in het alledaagse biedt Jana Egle een verrassende kennismaking met de hedendaagse Letse literatuur. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Red]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525177/red-louise-kennedy</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525177/red-louise-kennedy"/>
+        <updated>2026-12-28T17:25:32.476Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525177?aid=kb-online-bibliotheek&sid=24&dts=1798441565413&sig=142e9ab3345042cc7ccaf9d753006f56216b9afffe86842be3483584c5a09b1d&width=320" alt="Omslag van 'Red'" title="Omslag van 'Red'">
+<p>1982: Róisín en Red ontmoeten elkaar als tieners in hun Ierse dorp. Red staat bekend als onruststoker, maar Róisín vindt hem slim en grappig. Wanneer Red een aanvaring met de wet heeft, krijgt hij de kans aan zijn familie te ontsnappen en opnieuw te beginnen in Engeland. 1984: Róisín studeert en woont thuis, terwijl Red in een leegstaande flat in Londen zit. Als Róisín onverwachts in Londen Kerstmis komt vieren bij haar vervreemde vader, wordt ze opnieuw opgeslokt in Reds onrust – met jarenlange gevolgen op hun levens. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Jana Egle</name>
+            <name>Louise Kennedy</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Wie is de volgende?]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271231/wie-is-de-volgende--joyce-fliermans</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465271231/wie-is-de-volgende--joyce-fliermans"/>
-        <updated>2026-12-24T14:33:28.745Z</updated>
-        <summary type="html"><![CDATA[Een dodelijk spel]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465271231?aid=kb-online-bibliotheek&sid=24&dts=1798058967389&sig=c6f31ae0903ab787a9ce8cf5d7641b7473c0608bff9a4b7a5bca56242e921f3f&width=320" alt="Omslag van 'Wie is de volgende?'" title="Omslag van 'Wie is de volgende?'">
-<p>Wanneer een jonge vrouw dood wordt aangetroffen, lijkt het in eerste instantie een gruwelijk incident zonder duidelijk motief. Maar rechercheur Sarah van de Riet vertrouwt het niet. Zeker niet wanneer blijkt dat de vrouw vlak voor haar dood een mysterieuze sms ontving. Samen met haar nieuwe collega Paul Smit duikt ze in de zaak. De samenwerking verloopt stroef: Paul is gesloten, onvoorspelbaar en lijkt voortdurend te vechten tegen zijn eigen verleden. Toch ontdekt Sarah al snel dat hij meer ziet dan hij laat merken. Wanneer er nieuwe slachtoffers vallen, groeit het besef dat de moorden geen willekeurige geweldsuitbarstingen zijn. Iemand speelt een ziek spel - en de regels zijn dodelijk. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Auschwitz is dood]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525313/auschwitz-is-dood-david-wertheim</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525313/auschwitz-is-dood-david-wertheim"/>
+        <updated>2026-12-28T17:25:33.055Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525313?aid=kb-online-bibliotheek&sid=24&dts=1798452848328&sig=25cc412d5c36e8cf55228be8142cf69c1b2213d37aa945abab0a7810fdcee41c&width=320" alt="Omslag van 'Auschwitz is dood'" title="Omslag van 'Auschwitz is dood'">
+<p>In de periode na de Tweede Wereldoorlog werd Auschwitz het symbool van het ultieme kwaad en het ijkpunt van ons morele kompas. Maar terwijl de wereld in hoog tempo polariseert, ligt de vanzelfsprekendheid van ‘Nooit meer Auschwitz’ onder vuur. Wertheim onderzoekt hoe we als samenleving op het punt zijn gekomen dat we richtingloos zwalken. Want als niet meer voor zich spreekt wat goed is en wat kwaad, hoe moeten we ons dan verhouden tot de wereld en elkaar? ‘Auschwitz is dood’ is een persoonlijk essay over het falen van herdenken en de geloofscrisis van onze liberaal-democratische waarden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Joyce Fliermans</name>
+            <name>David Wertheim</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bijenfamilie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717364/bijenfamilie-anja-mugerli</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083717364/bijenfamilie-anja-mugerli"/>
-        <updated>2026-12-24T14:33:27.564Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083717364?aid=kb-online-bibliotheek&sid=24&dts=1798094529019&sig=568d5ff20e5699c20f0af27ec48bae81d5d4006452c3491a162e8aff34c776ec&width=320" alt="Omslag van 'Bijenfamilie'" title="Omslag van 'Bijenfamilie'">
-<p>In Bijenfamilie verweeft de bekroonde Sloveense auteur Anja Mugerli eeuwenoude tradities en vergeten mythen met het leven nu. In zeven verhalen volgt ze mensen op kantelpunten in hun leven. Mensen die hun plaats zoeken binnen een hechte gemeenschap, liefhebben, verliezen en geheimen met zich meedragen. Een vrouw die aan de vooravond van haar huwelijk begint te twijfelen aan de man met wie ze haar toekomst dacht te delen, een meisje dat ontdekt dat liefde en jaloezie angstvallig dicht bij elkaar kunnen liggen. En een jongen die in een wereld van oorlog en vervolging zijn toevlucht zoekt bij de bijen.</p><p>Voor de lezer die graag een onbekende Europese schrijver ontdekt en houdt van verhalen waarin het vertrouwde langzaam iets raadselachtigs krijgt.</p><p>Anja Mugerli is winnaar van de Europese Literatuurprijs (EUPL). Volgens de jury is ze een van de meest verfijnde stemmen van de hedendaagse Sloveense literatuur. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Ik ben oud, dat komt door mijn leeftijd]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525344/ik-ben-oud--dat-komt-door-mijn-leeftijd-yvonne-kroonenberg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525344/ik-ben-oud--dat-komt-door-mijn-leeftijd-yvonne-kroonenberg"/>
+        <updated>2026-12-28T17:25:33.603Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525344?aid=kb-online-bibliotheek&sid=24&dts=1798445385466&sig=87cd52288433b95d8fbac2d5f4db835679552d85f918460c2db7def27c2246c1&width=320" alt="Omslag van 'Ik ben oud, dat komt door mijn leeftijd'" title="Omslag van 'Ik ben oud, dat komt door mijn leeftijd'">
+<p>Yvonne Kroonenberg is nog steeds oud en gelukkig – iets ouder zelfs inmiddels, en nog wat gelukkiger – in 'Ik ben oud, dat komt door mijn leeftijd' het vervolg op het succesvolle 'Leven voor gevorderden'. Hoe word je gracieus oud, en wat zijn de dingen die je vooral moet laten om dat doel te bereiken? In de haar kenmerkende gevatte en geestige stijl becommentarieert Kroonenberg het leven, de klimmende jaren, en biedt ze ruimhartig advies over hoe levensgeluk te vinden op élke leeftijd. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Anja Mugerli</name>
+            <name>Yvonne Kroonenberg</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De verborgen deur]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025889968/de-verborgen-deur-selma-noort</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025889968/de-verborgen-deur-selma-noort"/>
-        <updated>2026-12-26T13:54:49.471Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025889968?aid=kb-online-bibliotheek&sid=24&dts=1798199208892&sig=745b4fc63b7a473cdf0753014104ff8633cf7a5ccba2e8693b0041db868bc340&width=320" alt="Omslag van 'De verborgen deur'" title="Omslag van 'De verborgen deur'">
-<p>De verborgen deur, geschreven en geïllustreerd door de veelgeprezen Selma Noort, gaat over de elfjarige Augie. Hij is te jong om keizer te worden. Als zijn vader niet terugkeert van een verre reis grijpen de ridders van het rijk hun kans: ze sluiten Augie op in zijn torenkamer zodat ze zelf de baas kunnen spelen. Maar ze weten niets van de verborgen deur die Augies moeder lang geleden in het diepste geheim heeft laten maken… De deur die Augie toegang geeft tot onverwachte bondgenoten. Samen bedenken zij een plan dat nog veel ingenieuzer is dan het valse complot van de ridders.</p><p>Voor lezers vanaf 8 jaar. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Leer mij mijn vader kennen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420847/leer-mij-mijn-vader-kennen-jaap-goudsmit</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420847/leer-mij-mijn-vader-kennen-jaap-goudsmit"/>
+        <updated>2026-12-28T17:25:34.126Z</updated>
+        <summary type="html"><![CDATA[Over oorlogsverleden en familietrauma]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420847?aid=kb-online-bibliotheek&sid=24&dts=1798425393829&sig=965f670c7b8bba115c2ed026505876df8bda05d4a911c6ded8f73a4b24d37484&width=320" alt="Omslag van 'Leer mij mijn vader kennen'" title="Omslag van 'Leer mij mijn vader kennen'">
+<p>Jaap Goudsmit is het kind van twee getraumatiseerde ouders die in de Tweede Wereldoorlog in een paar jaar tijd beiden hun halve familie verloren. Nu stelt hij zich de vraag: was de impact van de Holocaust zo groot dat je er tot in de derde generatie niet aan kunt ontkomen? Goudsmit is wetenschapper en probeert dit vraagstuk dan ook wetenschappelijk te benaderen, in een poging te begrijpen wat zijn ouders en hun ouders is overkomen, en of het de keuzes die hij in zijn eigen leven maakte kan verklaren. Hij was altijd in de veronderstelling dat zijn vader niets om hem gaf. Tegen het einde van zijn vaders leven benadert Goudsmit hem, op zoek naar antwoorden over hun familiegeschiedenis. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Selma Noort</name>
+            <name>Jaap Goudsmit</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Glitch]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025890308/glitch-ruben-prins</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025890308/glitch-ruben-prins"/>
-        <updated>2026-12-26T13:54:50.567Z</updated>
-        <summary type="html"><![CDATA[Durf jij de waarheid te vertrouwen?]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025890308?aid=kb-online-bibliotheek&sid=24&dts=1798274494982&sig=1e2f103ed493378c5f0b6db757e0c8acebaaaa599f8d2515bdb59be94647f1ba&width=320" alt="Omslag van 'Glitch'" title="Omslag van 'Glitch'">
-<p>Glitch, van Ruben Prins, is een meeslepend verhaal waarin droom en werkelijkheid door elkaar lopen. In dit spannende boek wordt Daniël gekweld door verschrikkelijke nachtmerries die hem meevoeren naar een angstaanjagende wereld. Als hij wordt benaderd door een man die beweert dat hij Daniël hiervan af kan helpen, waagt Daniël de sprong. Maar droom en werkelijkheid gaan steeds meer door elkaar lopen. Wat is droom en wat is realiteit? Hoe ontsnap je uit een nachtmerrie?</p><p>Meesterlijk speelt Ruben Prins met de grens tussen slapen en waken, en de grens tussen droom en realiteit.  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Hersenonderzoeker bij toeval]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420885/hersenonderzoeker-bij-toeval-dick-swaab</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420885/hersenonderzoeker-bij-toeval-dick-swaab"/>
+        <updated>2026-12-28T17:25:34.638Z</updated>
+        <summary type="html"><![CDATA[Een neurobiografie]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420885?aid=kb-online-bibliotheek&sid=24&dts=1798386512148&sig=bed1c232c3bf810e72ce57e2b4b89c7a67826f5a659a6933576896ca5dee5f5f&width=320" alt="Omslag van 'Hersenonderzoeker bij toeval'" title="Omslag van 'Hersenonderzoeker bij toeval'">
+<p>Wereldwijd geldt Dick Swaab als autoriteit op het gebied van hersenonderzoek en zijn boeken werden in meer dan twintig talen vertaald. In dit boek tekent Dick Swaab, hoogleraar in zowel Nederland als China, zijn herinneringen op aan de stormachtige ontwikkelingen in beide landen. Herinneringen aan zijn ouders en zijn geboorte tijdens de bezetting in de Tweede Wereldoorlog, aan zijn onderzoek naar het verschil van hersenen van homo’s en hetero’s en aan zijn vele reizen naar China. Met deze neurobiografie laat hij niet alleen zien op welke schat aan onderzoeks- en levenservaring zijn eerdere boeken leunen, maar geeft hij ook antwoord op de vraag wie Dick eigenlijk zelf is. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Ruben Prins</name>
+            <name>Dick Swaab</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fake skating]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463496490/fake-skating-lynn-painter</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463496490/fake-skating-lynn-painter"/>
-        <updated>2026-12-26T13:54:55.554Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463496490?aid=kb-online-bibliotheek&sid=24&dts=1798217170002&sig=678a6178fa0a0a7435c0cc007b965c1c0f061a1b938f3107d4ae553f47cee5ba&width=320" alt="Omslag van 'Fake skating'" title="Omslag van 'Fake skating'">
-<p>De koningin van green flag couples heeft het weer voor elkaar: een gloednieuwe romance om bij weg te zwijmelen. Met klassieke tropes als forced proximity, miscommunicatie en natuurlijk fake dating.</p>]]></content>
+        <title type="html"><![CDATA[De dichter en de duivel]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525153/de-dichter-en-de-duivel-lieke-marsman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525153/de-dichter-en-de-duivel-lieke-marsman"/>
+        <updated>2026-12-28T17:25:35.156Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525153?aid=kb-online-bibliotheek&sid=24&dts=1798406532979&sig=f11dfe5c8bd52e0abd9b5454efe72724219cd82ba9a58c384be012c9175a09a0&width=320" alt="Omslag van 'De dichter en de duivel'" title="Omslag van 'De dichter en de duivel'">
+<p>Een dichter koopt een huis en komt tot de ontdekking dat haar berging toegang biedt tot een ondergrondse wereld waar mensen in ruil voor kleine stukjes ziel hun zonden afkopen. Terwijl ze steeds verder afdaalt, ontmoet ze influencers, politici, opiniemakers en columnisten. Gelukkig is er zo nu en dan een dichter die soelaas biedt, maar uiteindelijk mondt de reis uit in het onvermijdelijke: ze komt oog in oog met de duivel te staan. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Lynn Painter</name>
+            <name>Lieke Marsman</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Het monstertje uit mijn mystery box]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493476141/het-monstertje-uit-mijn-mystery-box-elem-bosman</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493476141/het-monstertje-uit-mijn-mystery-box-elem-bosman"/>
-        <updated>2026-12-26T13:54:48.363Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493476141?aid=kb-online-bibliotheek&sid=24&dts=1798293287785&sig=d776040b85c88c7902a5ff520d1a2183dabc8f50da0ba3b47a42ff36718ef4b7&width=320" alt="Omslag van 'Het monstertje uit mijn mystery box'" title="Omslag van 'Het monstertje uit mijn mystery box'">
-<p>In Het monstertje uit mijn mystery box van Elem Bosman ontdekt Maja dat een kleine verrassing kan leiden tot een groot avontuur. Maja is gek op mystery boxen, die doosjes waar schattige knuffels in zitten. Iedereen in haar klas spaart ze, en Maja droomt van de zeldzame secret edition. Wanneer ze eindelijk genoeg heeft gespaard om er eentje te kopen, kan ze haar ogen niet geloven: ze heeft de geheimzinnige knuffel waar iedereen het over heeft!Maar dan verdwijnt de knuffel plotseling. Samen met haar vriendinnen gaat Maja op onderzoek uit. Een spannend, eigentijds verhaal over vriendschap, geheimen en de magie van verzamelen.</p><p>Voor lezers vanaf 7 jaar, vol herkenning voor kinderen die dol zijn op knuffels, unboxing-video’s en de verzamelhype rond Labubu en Kimmon. Met kleurrijke full-colour illustraties van Leon Römer </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Control en delete]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525238/control-en-delete-garrie-van-pinxteren</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525238/control-en-delete-garrie-van-pinxteren"/>
+        <updated>2026-12-28T17:25:35.687Z</updated>
+        <summary type="html"><![CDATA[Herinneringen aan autoritair China]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525238?aid=kb-online-bibliotheek&sid=24&dts=1798466959923&sig=5253febbda29fe7c183760231588bc28a896d775efa8780c71f0d22fc333cf1d&width=320" alt="Omslag van 'Control en delete'" title="Omslag van 'Control en delete'">
+<p>EEN SCHERP EN PERSOONLIJK PORTRET VAN CHINA ALS NIEUWE AUTOCRATIE EN EEN ONMISBAAR BOEK VOOR WIE HET LAND VAN NU WIL BEGRIJPEN Van Pinxteren maakte als student de opening van China mee: in 1982 was het land net van de alleenheerser Mao verlost en ontstond er ruimte voor verrassend grote hervormingen, groei en dynamiek. Maar in 2025, als zij als correspondent China verlaat, is er opnieuw een alleenheerser aan de macht. Hij bepaalt wat mensen zich wel en niet mogen herinneren. Hoe dat uitwerkt op het dagelijks leven en wat de essentie is van deze nieuwe autocratie, onderzoekt Van Pinxteren nauwgezet in dit persoonlijke boek. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Elem Bosman</name>
+            <name>Garrie van Pinxteren</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tel de jaren, tel de dagen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026375781/tel-de-jaren--tel-de-dagen-noraly-beyer</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026375781/tel-de-jaren--tel-de-dagen-noraly-beyer"/>
-        <updated>2026-12-26T13:54:48.901Z</updated>
-        <summary type="html"><![CDATA[Over liefde, verlies, familie en ouder worden]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026375781?aid=kb-online-bibliotheek&sid=24&dts=1798194632244&sig=16dad7ec9611ea1b66d34f32a87cfe6fa6c25adbc4fc72494256a6f1caaabb85&width=320" alt="Omslag van 'Tel de jaren, tel de dagen'" title="Omslag van 'Tel de jaren, tel de dagen'">
-<p>Memoir van oud-nieuwslezeres Noraly Beyer over liefde, verlies, familie, racisme, Suriname, Curaçao en ouder worden. Noraly Beyer blikt terug op haar leven, dat in 1946 begon op Curaçao, met vijf broers in een fijn gezin. Alles veranderde toen haar vader onverwacht overleed en ze op haar elfde naar kostschool in Nederland werd gestuurd.  Haar moeder, onderwijzeres, hield haar voor: 'Je diploma is je man'. Noraly bezocht de Kweekschool (PABO) en verhuisde met man en kind naar Suriname, waar ze bij de televisie werkte.  Na de decembermoorden, in 1982, kwam ze terug naar Nederland, waar ze jarenlang het NOS Journaal presenteerde.  Op haar vierenzeventigste kreeg ze een relatie met Joost Prinsen, die op 3 november 2025 overleed. Ook hun liefde en het verdriet om zijn dood komen in dit memoir aan bod. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Joods zijn na de vernietiging van Gaza]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525436/joods-zijn-na-de-vernietiging-van-gaza-peter-beinart</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525436/joods-zijn-na-de-vernietiging-van-gaza-peter-beinart"/>
+        <updated>2026-12-28T17:25:36.193Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525436?aid=kb-online-bibliotheek&sid=24&dts=1798373837849&sig=5e2532ab3ca6aa65953bc963533a465cdb04b26550879cdb56e002a50e04b474&width=320" alt="Omslag van 'Joods zijn na de vernietiging van Gaza'" title="Omslag van 'Joods zijn na de vernietiging van Gaza'">
+<p>Volgens Peter Beinart is het dominante verhaal in de Joodse gemeenschap er een van slachtofferschap en vervolging. Het is een verhaal dat weinig ruimte biedt voor nuance in de complexe geschiedenis van Israël en Palestina. Na Gaza, waar de Joodse geschiedenis, teksten en taal gebruikt werden om een massaslachting te verantwoorden, moeten Joden een nieuw verhaal vinden. De verschrikkingen van deze oorlog zullen nog generaties lang nagalmen. Joden moeten een antwoord vinden op de vraag wat het nu betekent een Jood te zijn. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Noraly Beyer</name>
+            <name>Peter Beinart</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Rust]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789047211396/rust-noortje-brink</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789047211396/rust-noortje-brink"/>
-        <updated>2026-12-26T13:54:50.003Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789047211396?aid=kb-online-bibliotheek&sid=24&dts=1798292760603&sig=c6d0b652076c27214994a528f90d462514b5c917b1dd6ba49efc6b8acf1114fa&width=320" alt="Omslag van 'Rust'" title="Omslag van 'Rust'">
-<p>Eindelijk zomervakantie! Voor het zoveelste jaar op rij gaat Floor met haar gezin naar Alanya Resort, een all-inclusive-hotel aan de Turkse kust. Ideaal voor haar man en kinderen, die voorspelbaarheid en structuur nodig hebben.  De gezinsvakantie is het hoogtepunt van het jaar, maar tegelijkertijd is het best zwaar om met ieders wensen en behoeften rekening te houden. Wanneer ze een essentieel moment voor zichzelf neemt, is ze getuige van iets wat ze nooit had mogen zien. Dat komt haar duur te staan... 'Rust' is een spannende thriller voor de lezers van Suzanne Vermeer, Kiki van Dijk en Linda van Rijn. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[In alle verscheidenheid]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525191/in-alle-verscheidenheid-marli-huijer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525191/in-alle-verscheidenheid-marli-huijer"/>
+        <updated>2026-12-28T17:25:36.777Z</updated>
+        <summary type="html"><![CDATA[Remedie tegen vijanddenken]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525191?aid=kb-online-bibliotheek&sid=24&dts=1798410523957&sig=6daa6a7f1dc989a77746780b73f263be6fb725cf97322d33ff097e0c103469f5&width=320" alt="Omslag van 'In alle verscheidenheid'" title="Omslag van 'In alle verscheidenheid'">
+<p>Nadat een oude kleermaker haar vertelt over zijn belevenissen tijdens de Tweede Wereldoorlog, duikt Marli Huijer in de pijnlijke geschiedenis van de straat waar ze dertig jaar woonde. Er werden 136 Joodse bewoners uit gedeporteerd en vermoord. Dezelfde straat waardoor nu de bezoekers aan de moskee om de hoek lopen. De antidemocratische wind van dit moment zet opnieuw de positie van bevolkingsgroepen als moslims, vluchtelingen en ook weer Joden onder druk. Huijer onderzoekt de mechanismen waarmee we elkaar tot vijand maken. Welke muren worden opgetrokken? En hoe daar weerstand aan te bieden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Noortje Brink</name>
+            <name>Marli Huijer</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hard gras 170]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026373862/hard-gras-170-tijdschrift-hard-gras</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026373862/hard-gras-170-tijdschrift-hard-gras"/>
-        <updated>2026-12-26T13:54:44.921Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026373862?aid=kb-online-bibliotheek&sid=24&dts=1798196384388&sig=61b3a343c6a77179bc3960ec2ff63f2238383a3f0011b1f53b45a6d9afbeafb7&width=320" alt="Omslag van 'Hard gras 170'" title="Omslag van 'Hard gras 170'">
-<p>De beste schrijvers, dichters en kunstenaars laten in Hard gras zien dat voetbal zo veel meer is dan uitslagen, commercie, meningen en nabeschouwingen. Voetbal is cultuur! De mix van gearriveerde én aanstormende talenten maakt Hard gras zo uniek en relevant. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Middle management science]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525214/middle-management-science-nachoem-m--wijnberg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525214/middle-management-science-nachoem-m--wijnberg"/>
+        <updated>2026-12-28T17:25:37.449Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525214?aid=kb-online-bibliotheek&sid=24&dts=1798478736873&sig=6d8d049fa1798dda0d8f0f0b88efef2f6a0c2641e945838eea1a06a79fc350eb&width=320" alt="Omslag van 'Middle management science'" title="Omslag van 'Middle management science'">
+<p>Hoe bepalen de markten, managers en organisaties hoe we ons leven leiden, ons een houding proberen aan te meten, dronken worden, vergissingen maken? Dit is een boek over vrijheid (van de markt? Of onszelf?) en onvrijheden, prijzen en hoeveelheden, schulden en bankiers, en vooral hoe al die economische rollen ons mens-zijn in bepaalde richtingen duwen. Een nieuwe bundel van P.C. Hooft-prijswinnaar Nachoem M. Wijnberg, deze keer vertrekkend vanuit zijn eigen expertise als hoogleraar aan de faculteit Economie en Bedrijfskunde aan de UvA. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Tijdschrift Hard Gras</name>
+            <name>Nachoem M. Wijnberg</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Waar het licht verdwijnt]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463099271/waar-het-licht-verdwijnt-%C3%B8rjan-karlsson</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463099271/waar-het-licht-verdwijnt-%C3%B8rjan-karlsson"/>
-        <updated>2026-12-26T13:54:45.506Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463099271?aid=kb-online-bibliotheek&sid=24&dts=1798199206246&sig=d6d17f62270d959c406ff6031a8d15934f7d63020fb56e173b80b6ee30594d1e&width=320" alt="Omslag van 'Waar het licht verdwijnt'" title="Omslag van 'Waar het licht verdwijnt'">
-<p>Het is ongewoon warm in Bodø, en in die hitte wordt een gruwelijke vondst gedaan: een arm, afgezet bij de schouder, wordt gevonden in een groot afvalverwerkingsbedrijf net buiten het centrum. Op zoek naar de rest van het lichaam besluit inspecteur Jakob Weber het hele terrein uit te kammen. Tegelijkertijd wordt op een afgelegen boerderij bij het toeristisch plaatsje Gildekål, ten zuiden van Bodø, een lichaam gevonden. Het leunt tegen de schuur, halfnaakt, onder het bloed en onthoofd. Beide gebeurtenissen krijgen al snel veel landelijke media-aandacht en Jakob Weber heeft er zijn handen vol aan. Als de pers ook nog geheime informatie naar buiten brengt, is Weber tot het uiterste gedreven om niet alleen de twee zaken op te lossen, maar ook het lek in zijn team op te sporen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[We moeten het weer hebben over de tippingpoint]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420823/we-moeten-het-weer-hebben-over-de-tippingpoint-malcolm-gladwell</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420823/we-moeten-het-weer-hebben-over-de-tippingpoint-malcolm-gladwell"/>
+        <updated>2026-12-28T17:25:38.080Z</updated>
+        <summary type="html"><![CDATA[Overstrories, superspreaders en de opkomst van social engineering]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420823?aid=kb-online-bibliotheek&sid=24&dts=1798422251088&sig=073b749dba04a8526571fd8fd6ac736aefb1a01ed445449b86ff20541a9c3f5b&width=320" alt="Omslag van 'We moeten het weer hebben over de tippingpoint'" title="Omslag van 'We moeten het weer hebben over de tippingpoint'">
+<p>De tippingpoint is hét moment waarop een idee zo’n grote groep mensen bereikt dat er onvermijdelijk iets verandert. In zijn bestseller De tippingpoint beschreef Gladwell deze aanzet tot veranderingen voor het eerst. Nu bewijst hij dat tippingpoints actueler zijn dan ooit en dat we de manier waarop ideeën, epidemieën en trends zich verspreiden, hebben geleerd te manipuleren – met groot succes, of juist met rampzalige gevolgen. Gladwell onderzoekt zijn theorie opnieuw aan de hand van een groot aantal verhalen – over de misdaadcijfers in L.A., de opiatencrisis en de coronapandemie. Onder welke omstandigheden verspreidt een verhaal zich? En wat betekent dat in het kader van verantwoordelijkheid, macht en ethiek? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Ørjan Karlsson</name>
+            <name>Malcolm Gladwell</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Smaragdgroen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463496834/smaragdgroen-kerstin-gier</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463496834/smaragdgroen-kerstin-gier"/>
-        <updated>2026-12-26T13:54:46.117Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463496834?aid=kb-online-bibliotheek&sid=24&dts=1798222464838&sig=1a167e77f0be812bb24c71614fc62a9ebd6bfe62986e633773e1cf2a93b10344&width=320" alt="Omslag van 'Smaragdgroen'" title="Omslag van 'Smaragdgroen'">
-<p>In deze speciale editie van Smaragdgroen van Kerstin Gier heeft Gwendolyn het helemaal gehad. Met het stomme tijdreisgen waarmee ze is opgezadeld, met de geheimzinnigheid van de Wachters en met haar gebroken hart. Normaliter zou Gwen dit oplossen door te bellen met haar beste vriendin Leslie, romcoms te kijken en chocola te eten. Jammer genoeg heeft Gwendolyn haar energie voor heel andere dingen nodig, bijvoorbeeld om te overleven.  De draden die de graaf van Saint Germain in het verleden gesponnen heeft, vormen nu een gevaarlijk web. Om zijn geheim te onthullen, moeten Gwendolyn en Gideon (liefdesverdriet of niet) naar een uitbundig bal in de achttiende eeuw reizen en zich halsoverkop in een nieuw avontuur storten. Ondertussen doet Gwendolyn samen met Leslie en haar allang overleden opa ook nog haar eigen onderzoek om erachter te komen wat Gideon nu écht wil.  Smaragdgroen is het slot van de Edelsteen-trilogie. Deze speciale jubileumeditie is volledig herzien en bevat exclusief bonusmateriaal, zoals een exclusief voorwoord, hoofdstukken vanuit Gideons perspectief en bonusmateriaal over de kronieken van de Wachters. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Het kwetsbare brein]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525054/het-kwetsbare-brein-john-van-swieten</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525054/het-kwetsbare-brein-john-van-swieten"/>
+        <updated>2026-12-28T17:25:38.608Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525054?aid=kb-online-bibliotheek&sid=24&dts=1798449143901&sig=06a5cebd1bad6548a80cac1d64011c9ed37861b8de92321c8966a21540bb55b5&width=320" alt="Omslag van 'Het kwetsbare brein'" title="Omslag van 'Het kwetsbare brein'">
+<p>Denken, emoties en vrije wil zijn al sinds de oudheid onderwerpen die ons fascineren. Bij dementie brokkelen deze vermogens geleidelijk af. De impact van de ziekte op het leven van patiënten en hun families is enorm. Prof. dr. Van Swieten laat aan de hand van patientenverhalen zien welke gevolgen de ziekte heeft en welke nieuwe kennis de wetenschap de afgelopen jaren heeft opgeleverd. Hij laat de lezer kennismaken met specifieke vormen van dementie en hun oorzaken, maar ook hoe deze vormen het mens-zijn in al zijn aspecten kunnen aantasten. Ook levensvragen over euthanasie en het risico voor het nageslacht worden besproken. Het kwetsbare brein is hét standaardwerk over dementie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Kerstin Gier</name>
+            <name>John van Swieten</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Spot aan! - De spannendste avonturen in groep 5, 6, 7, 8]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025890377/spot-aan----de-spannendste-avonturen-in-groep-5--6--7--8-diverse-auteurs</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025890377/spot-aan----de-spannendste-avonturen-in-groep-5--6--7--8-diverse-auteurs"/>
-        <updated>2026-12-26T13:54:47.665Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025890377?aid=kb-online-bibliotheek&sid=24&dts=1798293287004&sig=6b68b4d47b772ae23eb13108c147d1ac69f0d3bc782d11ff26357b7bdbd2e61d&width=320" alt="Omslag van 'Spot aan! - De spannendste avonturen in groep 5, 6, 7, 8'" title="Omslag van 'Spot aan! - De spannendste avonturen in groep 5, 6, 7, 8'">
-<p>Stel je voor... Je organiseert een verrassingsfeest vol optredens voor je oma, die vroeger operazangeres was. Jij bent een weerwolf, en je broertje een vampier, en jullie doen mee aan een talentenjacht met gewone kinderen. Als je buitenspeelt met je beste vriend, vind je een gestolen schat uit het museum. Je hebt de hoofdrol in een toneelstuk, maar deze wordt afgepakt door de grootste pestkop van de school. Je wordt per ongeluk beroemd… Wat zou jij doen?</p><p>Paul van Loon, Maren Stoffels, Ilona de Lange, Annet Jacobs, Simone Arts, Elin Meijnen, Angelique van Dam, Myron van der Velden, Peter Nilsson en Souad Hatrouf schreven de spannendste en vrolijkste avonturen in de spotlights.</p><p>Met grappige illustraties van Micky Dirkzwager. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Ik zie wat ik geloof]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen"/>
+        <updated>2026-12-28T17:25:39.135Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420946?aid=kb-online-bibliotheek&sid=24&dts=1798448686687&sig=c396e05d6cab2af39d08d0688895a50587ef75a6e8d0e12a51035a5ebf943ab7&width=320" alt="Omslag van 'Ik zie wat ik geloof'" title="Omslag van 'Ik zie wat ik geloof'">
+<p>We leven in een tijd waarin de werkelijkheid niet langer is gebaseerd op een gedeelde ervaring, maar een product is dat per individu op maat wordt gemaakt. Wie controle heeft over het verhaal, heeft de macht om mensen een bepaalde richting in te sturen. In dit indringende essay laat Roxane van Iperen zien hoe Big Tech ons met minimale inspanningen gevangenhoudt en brengt in kaart wat mogelijke vluchtroutes zijn. Hoe kunnen we opnieuw een gezamenlijk fundament creëren, een gedeelde werkelijkheid? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Diverse auteurs</name>
+            <name>Roxane van Iperen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dolfjes dolle vollemaannacht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025891220/dolfjes-dolle-vollemaannacht-paul-van-loon</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025891220/dolfjes-dolle-vollemaannacht-paul-van-loon"/>
-        <updated>2026-12-26T13:54:46.871Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025891220?aid=kb-online-bibliotheek&sid=24&dts=1798293286241&sig=5fad62784b3252eb6132564f12de4c99ef556b4f96e9672be1ce3a759c1671bc&width=320" alt="Omslag van 'Dolfjes dolle vollemaannacht'" title="Omslag van 'Dolfjes dolle vollemaannacht'">
-<p>Ga op een spannend weerwolfavontuur met Dolfje Weerwolfje in Dolfjes dolle vollemaannacht, voor de jongste fans van meesterverteller Paul van Loon.</p><p>Midden in de nacht wordt Dolfje Weerwolfje wakker. Wrow, het is volle maan! Hij gaat naar buiten. Wie wil er met hem spelen? Pas op, Dolfje! De nacht is donker en geheimzinnig. En wie fluistert daar ‘Liwewovahela’ in het duister?  Dolfjes dolle vollemaannacht is een prentenboek over Dolfje Weerwolfje om voor te lezen vanaf vier jaar. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[NVRLND]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer"/>
+        <updated>2026-12-28T17:25:39.679Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525115?aid=kb-online-bibliotheek&sid=24&dts=1798420152168&sig=1f9e2ba6923a115b9542e4c01403eae31e130dec0dbf2c32167ecb07ed938d9e&width=320" alt="Omslag van 'NVRLND'" title="Omslag van 'NVRLND'">
+<p>Op aanraden van zijn therapeut laat een man zijn gezin achter en reist naar Californië, naar het landgoed van een overleden popster. Het is de fantasieplek waar hij als kind naartoe vluchtte, omdat alles daar beter leek. Maar de poort zit dicht. Zijn reis lijkt zinloos. Tot hij verdwaalt in het natuurgebied eromheen. Hij overnacht in een verlaten berghut en blijft. Door slaapgebrek, schuldgevoel en een onverwachte ontmoeting keren herinneringen terug die hij twintig jaar heeft weggedrukt: een belofte aan zijn grootvader, die met ‘Comment ça va’ een lichtvoetige wereldhit schreef, maar zweeg over zijn kampverleden. Op ingenieuze wijze vlecht Valentijn de Heer twee verhalenlijnen door elkaar. NVRLND is een roman over een man die probeert een oude fout te herstellen en daarbij het risico loopt opnieuw alles te verliezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Paul van Loon</name>
+            <name>Valentijn de Heer</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hackserij]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493474703/hackserij-judith-williams</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493474703/hackserij-judith-williams"/>
-        <updated>2026-12-26T13:54:43.767Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493474703?aid=kb-online-bibliotheek&sid=24&dts=1798283643686&sig=a1acc26beb51c24016a2bdd0bd09092035feec5ec07830e5d6d889ee293cb4ac&width=320" alt="Omslag van 'Hackserij'" title="Omslag van 'Hackserij'">
-<p>Hackserij, het magische avonturenboek van schrijfster Judith Williams, vertelt het verhaal van Ava. Ze baalt: van haar oma mag ze geen smartphone, tablet of computer. Maar via haar beste vriend Yuki krijgt ze toch een laptop. Zodra ze die aanzet, wordt ze de magische wereld Cyberspells ingezogen, vol rondvliegende cijfers, toverdrankjes en pratende dieren. Daar ontdekt ze dat ze een 'hacks' is: een heks met digitale krachten. Haar verdwenen ouders zitten gevangen in Cyberspells, opgesloten door de duistere Darkbyte. Met hulp van oma, Yuki en de eigenwijze kat Glitz leert Ava magie beheersen en probeert ze Darkbyte te stoppen. Een bloedstollend verhaal over de digitale wereld, de gevaren daarvan en de waarde van vriendschap.  </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Waarom jij geen huis kunt betalen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420533/waarom-jij-geen-huis-kunt-betalen-maaike-schoon</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420533/waarom-jij-geen-huis-kunt-betalen-maaike-schoon"/>
+        <updated>2026-12-28T17:25:40.259Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420533?aid=kb-online-bibliotheek&sid=24&dts=1798451028852&sig=b645e29bb17c4591ff03a4485f03f373623e7f1559048991f9cd0127c87c13fa&width=320" alt="Omslag van 'Waarom jij geen huis kunt betalen'" title="Omslag van 'Waarom jij geen huis kunt betalen'">
+<p>Hoe kan het dat sinds 1995 de huizenprijzen met tweehonderd procent zijn gestegen? Waarom is land een financieel product, terwijl lucht van iedereen is? Hoeveel is een koophuis nog waard als het land waar het op staat door klimaatverandering langzaam verdrinkt? Maaike Schoon gaat op zoek naar de wortels van de huidige wooncrisis. Een wooncrisis die veel minder met huizen te maken blijkt te hebben en veel meer met de grond waarop huizen staan. Van het water dat land wordt in de drooggepompte meren in Holland, via de landaktes in koloniaal New York tot de dakloze vrouwen en kinderen en steenrijke huizenbezitters van nu. Een boek over de waarde van een huis, maar ook over de bijzondere relatie tussen Nederlanders en hun land. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Judith Williams</name>
+            <name>Maaike Schoon</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Raspoetin en de ondergang van de Romanovs]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026372049/raspoetin-en-de-ondergang-van-de-romanovs-antony-beevor</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026372049/raspoetin-en-de-ondergang-van-de-romanovs-antony-beevor"/>
-        <updated>2026-12-26T13:54:44.365Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026372049?aid=kb-online-bibliotheek&sid=24&dts=1798237870085&sig=ff677f382fb3d307845837ea0fddeb292c0e652938d9babee32d188a78915baf&width=320" alt="Omslag van 'Raspoetin en de ondergang van de Romanovs'" title="Omslag van 'Raspoetin en de ondergang van de Romanovs'">
-<p>In Raspoetin en de ondergang van de Romanovs vertelt Antony Beevor het schokkende levensverhaal van de meest beruchte raadsman van het tsaristische hof. Op basis van nieuw ontdekt bronnenmateriaal toont hij dat Raspoetin niet enkel een mystiek icoon was maar ook een gewetenloze manipulator. Achter deze heilige ziener ging een man schuil die zijn macht misbruikte, vrouwen onder druk zette en het hof meesleurde in een draaikolk van corruptie en schandalen. Beevor laat zien hoe roddel, intrige en moreel verval de reputatie van Raspoetin én die van de tsaar verwoestten – en hoe juist dat de weg vrijmaakte voor de revolutie van 1917. Met de scherpte en vertelkunst waarmee hij wereldwijd bestsellerauteur werd, vertelt Beevor een meeslepend verhaal over macht, mythe en ondergang. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Verloren schaapjes]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420984/verloren-schaapjes-madeline-cash</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420984/verloren-schaapjes-madeline-cash"/>
+        <updated>2026-12-28T17:25:40.784Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420984?aid=kb-online-bibliotheek&sid=24&dts=1798445766915&sig=acc33d4e7db41279b1afb5c5f8f46fb83fc947b1f626377ed84c69d7bd24dc92&width=320" alt="Omslag van 'Verloren schaapjes'" title="Omslag van 'Verloren schaapjes'">
+<p>De zusjes Abigail, Louise en Harper zijn in het voetspoor van hun ouders, die volledig in beslag worden genomen door hun open huwelijk en obsessieve zelfontdekking, behoorlijk losgeslagen. Abigail, de oudste, legt het aan met een niet bijzonder spraakzame jongeman met de veelzeggende bijnaam War Crime Wes. Harper, de jongste, demonisch slim en onuitstaanbaar opmerkzaam, raakt in de ban van haar vaders spreadsheets en verbindt daar de conclusie aan dat er iets duisters gaande is bij zijn werkgever, de scheepsmagnaat Alabaster. Louise is op alle vlakken het middelste kind: gemiddeld. Tot ze intiem contact gaat onderhouden met een terrorist. Het dorp staat op stelten en op volstrekt ontregelde wijze nemen de zussen het heft in handen. Een oergeestig debuut dat je onweerstaanbaar meesleept in de dynamiek van een disfunctioneel gezin, dat zich ook maar probeert staande te houden in de wereld. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Antony Beevor</name>
+            <name>Madeline Cash</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hemellichamen aan de uiterste rand van de wereld]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371684/hemellichamen-aan-de-uiterste-rand-van-de-wereld-j%C3%B3n-kalman-stef%C3%A1nsson</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371684/hemellichamen-aan-de-uiterste-rand-van-de-wereld-j%C3%B3n-kalman-stef%C3%A1nsson"/>
-        <updated>2026-12-26T13:54:53.163Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026371684?aid=kb-online-bibliotheek&sid=24&dts=1798192407088&sig=57a1c2871b5bb611650b4b24f92e4274294d527beda2c306f7294cf9d9e96658&width=320" alt="Omslag van 'Hemellichamen aan de uiterste rand van de wereld'" title="Omslag van 'Hemellichamen aan de uiterste rand van de wereld'">
-<p>IJsland, 1615. Hoewel Brúnisandur aan de rand van de wereld ligt, waaien er internationale winden die een nieuwe wereldvisie, ideeën en boeken met zich meebrengen. Ook Engelse vissersschepen, Spaanse walvisvaarders en decreten van de koning in Kopenhagen bereiken het eiland. Pétur, die na studies in Kopenhagen en een verblijf in Engeland dominee is geworden in de parochie van Brúnisandur in de Westfjorden, schrijft een lange brief over zijn leven. Zijn huishoudster en steunpilaarin tijden van tegenspoed spoort hem hiertoe aan. Pétur probeert het ergste te voorkomen wanneer blijkt dat de vertegenwoordiger van de Deense kroon – Ari Magnússon – heeft besloten de Spaanse vissers te vermoorden die na een schipbreuk op IJsland zijn beland. Zijn brief met zijn levensverhaal schommelt tussen verleden en heden, het persoonlijke en het politieke, en zet enkele onvergetelijke personages in de schijnwerpers – een Engelse kapitein die verliefd op Ijsland is, de hond Sappho, de Spaanse vissers Pedro en Sebastián en de mysterieuze Helga.  4 sterren ‘Indringende en urgente roman.’ – Morgunbladid</p><p>‘Een ambitieuze en prachtige roman die zowel de lezer als de tijd naar de rand brengt – de rand van de wereld, de grens tussen geloof en wetenschap, de plek waar het lokale en het mondiale elkaar ontmoeten.’ – Kulturkapellet </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Samen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525269/samen-ece-temelkuran</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525269/samen-ece-temelkuran"/>
+        <updated>2026-12-28T17:25:41.297Z</updated>
+        <summary type="html"><![CDATA[Een manifest tegen een harteloze samenleving]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525269?aid=kb-online-bibliotheek&sid=24&dts=1798466920026&sig=8b6af67cb547d6ddb1d601108dc5618709d123c5d9c7a9f600b9ecfcfed7c6c5&width=320" alt="Omslag van 'Samen'" title="Omslag van 'Samen'">
+<p>Politiek denker, dichter en schrijver Ece Temelkuran biedt nieuwe mogelijkheden om een samenleving te creëren waarin we willen wonen. 'Samen' daagt ons uit om vertrouwen te hebben in de mensen met wie wij deze planeet delen, om ons af te wenden van onverschilligheid en in plaats daarvan een nieuwe, medemenselijke wereld op te bouwen. Een inspirerend manifest over verandering. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Jón Kalman Stefánsson</name>
+            <name>Ece Temelkuran</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mijn Mercedes is niet te koop]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371608/mijn-mercedes-is-niet-te-koop-jeroen-van-bergeijk</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789026371608/mijn-mercedes-is-niet-te-koop-jeroen-van-bergeijk"/>
-        <updated>2026-12-26T13:54:51.116Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789026371608?aid=kb-online-bibliotheek&sid=24&dts=1798192387777&sig=6d61978f0365a2ca4a4ba28825a5202af9fa21ef2f4b185fed9a85cfd83d562f&width=320" alt="Omslag van 'Mijn Mercedes is niet te koop'" title="Omslag van 'Mijn Mercedes is niet te koop'">
-<p>Als Jeroen van Bergeijk in Burkino Faso in een Mercedes-taxi stapt en een vergeelde sticker van voetbalclub PSV op het dashboardkastje ziet, wordt zijn fantasie geprikkeld. Niets aan de auto herinnert nog aan zijn land van herkomst: springveren steken door de stoelen en uit de knalpijp komt een walmende, intzwarte rook. Hoe is die auto daar terechtgekomen? Met die vraag in het achterhoofd reist van Bergeijk een jaar later met een oude Mercedes diesel van Amsterdam naar West-Afrika. Hij doorkruist Marokko, de woestijn van Mauritanië en belandt via Mali, Ghana, Togo en Benin uiteindelijk in Quagadougou. Hij krijgt autopech - uiteraard! - en maakt de nasleep van een staatsgreep mee in Togo. Onderweg gaat hij op zoek naar de handelaren en avonturiers die in oude auto's door de Sahara rijden om ze in Afrika met winst te verkopen.  'Mijn Mercedes is niet te koop' is ook de geschiedenis van een auto: een Mercedes 190D, bouwjaar 1988, 220.000 kilometer op de teller. Van Bergeijk koopt hem van een politeagent die hem tijdens zijn stationering in Kosovo van een guerrillastrijder kocht. Hij is even nieuwsgierig naar de koper van zijn Mercedes als naar de vorige eigenaren, naar het verhaal achter die 220.000 kilometer. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Met zakgeld naar Zanzibar]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412566/met-zakgeld-naar-zanzibar-peter-de-zwaan</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412566/met-zakgeld-naar-zanzibar-peter-de-zwaan"/>
+        <updated>2026-12-28T17:25:41.884Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412566?aid=kb-online-bibliotheek&sid=24&dts=1798378788581&sig=374a214b8e98b6e6bbef568761961664fc8cd1d13dbc60fef4c63f4037160744&width=320" alt="Omslag van 'Met zakgeld naar Zanzibar'" title="Omslag van 'Met zakgeld naar Zanzibar'">
+<p>Er is ingebroken in de woonboot van Bob Evers in Sausalito, Californië en er is een gat in de romp geslagen. Het is snel duidelijk dat de inbraak te maken heeft met een opdracht die Bob kreeg voor hij naar Nederland vertrok om Jan Prins en Arie Roos te helpen met hun bokken-avontuur. De opdracht kwam van TransAA, een transportbedrijf van een Tanzaniaanse zakenman die ook over containerschepen en kledingbedrijven beschikt. Bob en Arie gaan op stel en sprong naar de States om orde op zaken te stellen. Jan moet en zal (op de goedkoopste manier) naar Zanzibar. Hij krijgt een aanbod dat geen enkele jongen zou laten schieten. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Jeroen van Bergeijk</name>
+            <name>Peter de Zwaan</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De TikTok Dans]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493476202/de-tiktok-dans-annet-jacobs</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493476202/de-tiktok-dans-annet-jacobs"/>
-        <updated>2026-12-26T13:54:51.946Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493476202?aid=kb-online-bibliotheek&sid=24&dts=1798293291239&sig=e51c7db9140651ddcb858356531a7a91ef4c880248351087cffe006d6bbf36e0&width=320" alt="Omslag van 'De TikTok Dans'" title="Omslag van 'De TikTok Dans'">
-<p>In het nieuwste TikTok-avontuur van bestsellerauteur Annet Jacobs, De TikTok Dans, waan je je in een wereld van TikTok-dansjes en Kpop-vibes. Als de wereldberoemde zangeres Holly Star een TikTok danschallenge uitschrijft, haalt Yin Nova over om mee te doen. De prijs: meedansen op het podium, tijdens het concert van Holly Star. De meiden hebben meer dan genoeg inspiratie voor leuke TikTok dance moves. Er is maar één probleem… Nova mag niet op TikTok. Maar daar weet Yin wel iets op: ze maken een mysterieuze outfit, waardoor niemand Nova herkent. Maar wat als ze winnen…?     </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Stakkers en wolven]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420861/stakkers-en-wolven-lotfi-el-hamidi</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420861/stakkers-en-wolven-lotfi-el-hamidi"/>
+        <updated>2026-12-28T17:25:42.416Z</updated>
+        <summary type="html"><![CDATA[In de schaduw van Gaza]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420861?aid=kb-online-bibliotheek&sid=24&dts=1798450062859&sig=b56d8fdeb010a4168add935cddaa430eebc44c31205e0ac2baffd7b46ec4b42c&width=320" alt="Omslag van 'Stakkers en wolven'" title="Omslag van 'Stakkers en wolven'">
+<p>‘We hebben ze als stakkers verwend en krijgen ze als wolven terug,’ schreef Gerrit Komrij in 1989 over moslims in Nederland. Meer dan dertig jaar later hebben deze woorden weinig aan venijn ingeboet. De naschokken van 9/11 zijn nog niet voorbij of de nieuwe aardverschuiving dient zich aan. De aanval van Hamas op 7 oktober, de radicaal-rechtse verkiezingszege en de Maccabirellen in Amsterdam dwingen Nederlanders met een migratieachtergrond – alweer – stelling te nemen. El Hamidi reflecteert op de gebeurtenissen sinds 2023 en vraagt zich af in welke fase we als samenleving nu zijn beland. Met zijn scherpe historische blik trekt hij parallellen met het verleden en deelt zijn persoonlijke ervaringen en inzichten. Waar staan we met de guurrechtse wind die in Nederland waait? Wat stelt de westerse beschaving nog voor na de genocide in Gaza? En is een inclusieve herdenkingscultuur mogelijk? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Annet Jacobs</name>
+            <name>Lotfi El Hamidi</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hongertocht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789025889937/hongertocht-kim-bekkers</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789025889937/hongertocht-kim-bekkers"/>
-        <updated>2026-12-26T13:54:52.596Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789025889937?aid=kb-online-bibliotheek&sid=24&dts=1798196494412&sig=548e02dc1e12960f5bd8f5029a1ea5dcf21b871b99644f8b0af642b30803e3d6&width=320" alt="Omslag van 'Hongertocht'" title="Omslag van 'Hongertocht'">
-<p>Hongertocht, het aangrijpende debuut van auteur Kim Bekkers, speelt zich af in Rotterdam tijdens het jaar 1944. Tijdens de ijskoude oorlogswinter ziet Tonni geen andere oplossing: zij is de enige uit het gezin die nog op hongertocht kan gaan. Bij een controlepost met Duitse soldaten durft bijna niemand verder. Maar Tonnie móét verder, ze moet eten vinden voor haar familie. Helemaal alleen gaat ze op weg, in een ijskoude wereld waarin ze niemand kan vertrouwen.</p><p>Historische jeugdroman over de Hongerwinter van 1944, gebaseerd op herinneringen van de oma van de auteur. Voor lezers vanaf 10 jaar. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Masc:r]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420557/masc-r-dean-bowen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420557/masc-r-dean-bowen"/>
+        <updated>2026-12-28T17:25:42.920Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420557?aid=kb-online-bibliotheek&sid=24&dts=1798420292892&sig=3f1ab78a28f8c9d70b441e1fb0d3e3ce4c146e806f39fe095ba5170f07a0dded&width=320" alt="Omslag van 'Masc:r'" title="Omslag van 'Masc:r'">
+<p>masc:r vervlecht de stemmen van voorouders, vader, broeders, vrienden en de stemmen van de vrouwen om hen heen tot een meerstemmig koor in een poging grip te krijgen op de vraag wat het betekent om een man te zijn. Oude en nieuwe ritmes pulseren door het boek, dat talen, vragen, manifesten en gebaren uit de online en offline wereld laat spreken. Wat kan mannelijkheid zijn? Hoe pas je de stukjes in elkaar? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Kim Bekkers</name>
+            <name>Dean Bowen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Avonturen van miss Marlow]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789021687605/avonturen-van-miss-marlow-ewoud-sanders</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789021687605/avonturen-van-miss-marlow-ewoud-sanders"/>
-        <updated>2026-12-26T13:54:54.441Z</updated>
-        <summary type="html"><![CDATA[Eerste stappen van een kleinkind]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789021687605?aid=kb-online-bibliotheek&sid=24&dts=1798184563290&sig=1c9b0cf084b0fbc2ec9beba308523f3c6ce460c44c4e43f04d5d5f92cd332d17&width=320" alt="Omslag van 'Avonturen van miss Marlow'" title="Omslag van 'Avonturen van miss Marlow'">
-<p>In Avonturen van miss Marlow schrijft Ewoud Sanders korte verhaaltjes over zijn alledaagse oppasvonturen met zijn kleindochter Marlow. In de eerste 2,5 jaar van haar leven maakt Marlow veel mee: ze leert kruipen, lopen, zelfstandig eten, praten, ze krijgt een neefje en een zusje. En ze leert hoe je je moet gedragen als eigenwijze peuter. Haar kleine en grote levensstappen zijn een feest van herkenning voor jonge ouders en grootouders. Een leuk boek om cadeau te geven!</p><p>‘Echt een verrukkelijk boekje. Met veel liefde geschreven en heel herkenbaar. Vol prachtige observaties – onder meer over de taalontwikkeling van de kleine miss Marlow. U zult, net als ik, vertederd zijn.’ - Frits Spits</p><p>Wekelijks past Ewoud Sanders (1958) op zijn kleindochter Marlow. Hij geniet van al haar avonturen. Over deze alledaagse oppasavonturen schrijft hij in korte, rake teksten die grappig en ontroerend zijn. Eerder schreef hij Nooit meer uitslapen, over zijn eigen jonge gezin. Dit boek werd een bestseller, meer dan 27.500 exemplaren gingen er over de toonbank. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Voor Issa]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420694/voor-issa-massih-hutak</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420694/voor-issa-massih-hutak"/>
+        <updated>2026-12-28T17:25:43.449Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420694?aid=kb-online-bibliotheek&sid=24&dts=1798450496677&sig=2dbb7879ef8be6411e55615bd693383ef202a3731eb9e2e6a83cdc82b21b381e&width=320" alt="Omslag van 'Voor Issa'" title="Omslag van 'Voor Issa'">
+<p>Twaalf weken heeft hij om zich voor te bereiden op een bokswedstrijd, die hem fysiek en mentaal tot het uiterste zal drijven. In die twaalf weken vecht hij vooral met zichzelf en het verleden dat hem gevormd heeft. Van moederloos opgroeien in een huis vol mannen tot zijn relatie met zijn lichaam, eten, vrouwen, zijn komst naar Nederland. Pleintje in Amsterdam-Noord was het decor van zijn jeugd. Voetballen met de jongens, opgaan in hiphop, leren leven. Met vallen en opstaan. Eén ding weet hij zeker: straks, in de ring, gaat hij niet neer. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Ewoud Sanders</name>
+            <name>Massih Hutak</name>
         </author>
     </entry>
 </feed>
