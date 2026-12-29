@@ -2,32 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-28T17:25:43.451Z</updated>
+    <updated>2026-12-29T15:32:27.097Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
     <entry>
-        <title type="html"><![CDATA[De tippingpoint]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525078/de-tippingpoint-malcolm-gladwell</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525078/de-tippingpoint-malcolm-gladwell"/>
-        <updated>2026-12-28T17:25:27.445Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525078?aid=kb-online-bibliotheek&sid=24&dts=1798450687108&sig=099902b0d2c4fbf1999a76abfb2e1bafe4a60e09b8fb33d9de7762b3d93993a9&width=320" alt="Omslag van 'De tippingpoint'" title="Omslag van 'De tippingpoint'">
-<p>De tippingpoint is het magische moment waarop een idee of sociaal gedrag een drempel overschrijdt, omslaat, zich als een lopend vuurtje verspreidt en een trend wordt. Zoals één ziek persoon een epidemie kan veroorzaken, zo kan een kleine maar doelgerichte duw een fashiontrend, de populariteit van een nieuw product of daling van criminaliteit aanzwengelen. In deze veelgeprezen klassieker, en voorloper op We moeten het weer hebben over de tippingpoint, bespreekt Malcolm Gladwell het fenomeen van de tippingpoint. Het boek heeft de manier veranderd waarop mensen over de hele wereld denken over het verkopen van producten en verspreiden van ideeën. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[We moeten het weer hebben over de tippingpoint]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420823/we-moeten-het-weer-hebben-over-de-tippingpoint-malcolm-gladwell</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420823/we-moeten-het-weer-hebben-over-de-tippingpoint-malcolm-gladwell"/>
+        <updated>2026-12-28T17:25:38.080Z</updated>
+        <summary type="html"><![CDATA[Overstrories, superspreaders en de opkomst van social engineering]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420823?aid=kb-online-bibliotheek&sid=24&dts=1798422251088&sig=073b749dba04a8526571fd8fd6ac736aefb1a01ed445449b86ff20541a9c3f5b&width=320" alt="Omslag van 'We moeten het weer hebben over de tippingpoint'" title="Omslag van 'We moeten het weer hebben over de tippingpoint'">
+<p>De tippingpoint is hét moment waarop een idee zo’n grote groep mensen bereikt dat er onvermijdelijk iets verandert. In zijn bestseller De tippingpoint beschreef Gladwell deze aanzet tot veranderingen voor het eerst. Nu bewijst hij dat tippingpoints actueler zijn dan ooit en dat we de manier waarop ideeën, epidemieën en trends zich verspreiden, hebben geleerd te manipuleren – met groot succes, of juist met rampzalige gevolgen. Gladwell onderzoekt zijn theorie opnieuw aan de hand van een groot aantal verhalen – over de misdaadcijfers in L.A., de opiatencrisis en de coronapandemie. Onder welke omstandigheden verspreidt een verhaal zich? En wat betekent dat in het kader van verantwoordelijkheid, macht en ethiek? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Malcolm Gladwell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zo rijk en allesverpletterend]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420922/zo-rijk-en-allesverpletterend-lodewijk-verduin</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420922/zo-rijk-en-allesverpletterend-lodewijk-verduin"/>
-        <updated>2026-12-28T17:25:27.982Z</updated>
-        <summary type="html"><![CDATA[Leven en werk van Nanne Tepper]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420922?aid=kb-online-bibliotheek&sid=24&dts=1798393177016&sig=d17fec3ea9ed2bfc65a8965894460308fffe8d80ef1902021f31bccf38899bf2&width=320" alt="Omslag van 'Zo rijk en allesverpletterend'" title="Omslag van 'Zo rijk en allesverpletterend'">
-<p>Bij leven werd Nanne Tepper al uitgeroepen tot cultschrijver en na zijn dood houdt zijn schrijverschap de gemoederen nog altijd bezig. Zijn roman De eeuwige jachtvelden werd bekroond met de Anton Wachterprijs en verscheen in Engelse vertaling. Hij schreef over popmuziek, voetbal en literatuur en schreef honderden brieven aan vakgenoten en vrienden. Deze biografie brengt de ontwikkeling van Teppers springlevende oeuvre in kaart en is een eerbetoon aan een uniek mens en schrijver. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Lodewijk Verduin</name>
         </author>
     </entry>
     <entry>
@@ -55,6 +44,63 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Zo rijk en allesverpletterend]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420922/zo-rijk-en-allesverpletterend-lodewijk-verduin</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420922/zo-rijk-en-allesverpletterend-lodewijk-verduin"/>
+        <updated>2026-12-28T17:25:27.982Z</updated>
+        <summary type="html"><![CDATA[Leven en werk van Nanne Tepper]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420922?aid=kb-online-bibliotheek&sid=24&dts=1798393177016&sig=d17fec3ea9ed2bfc65a8965894460308fffe8d80ef1902021f31bccf38899bf2&width=320" alt="Omslag van 'Zo rijk en allesverpletterend'" title="Omslag van 'Zo rijk en allesverpletterend'">
+<p>Bij leven werd Nanne Tepper al uitgeroepen tot cultschrijver en na zijn dood houdt zijn schrijverschap de gemoederen nog altijd bezig. Zijn roman De eeuwige jachtvelden werd bekroond met de Anton Wachterprijs en verscheen in Engelse vertaling. Hij schreef over popmuziek, voetbal en literatuur en schreef honderden brieven aan vakgenoten en vrienden. Deze biografie brengt de ontwikkeling van Teppers springlevende oeuvre in kaart en is een eerbetoon aan een uniek mens en schrijver. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Lodewijk Verduin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De tippingpoint]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525078/de-tippingpoint-malcolm-gladwell</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525078/de-tippingpoint-malcolm-gladwell"/>
+        <updated>2026-12-28T17:25:27.445Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525078?aid=kb-online-bibliotheek&sid=24&dts=1798450687108&sig=099902b0d2c4fbf1999a76abfb2e1bafe4a60e09b8fb33d9de7762b3d93993a9&width=320" alt="Omslag van 'De tippingpoint'" title="Omslag van 'De tippingpoint'">
+<p>De tippingpoint is het magische moment waarop een idee of sociaal gedrag een drempel overschrijdt, omslaat, zich als een lopend vuurtje verspreidt en een trend wordt. Zoals één ziek persoon een epidemie kan veroorzaken, zo kan een kleine maar doelgerichte duw een fashiontrend, de populariteit van een nieuw product of daling van criminaliteit aanzwengelen. In deze veelgeprezen klassieker, en voorloper op We moeten het weer hebben over de tippingpoint, bespreekt Malcolm Gladwell het fenomeen van de tippingpoint. Het boek heeft de manier veranderd waarop mensen over de hele wereld denken over het verkopen van producten en verspreiden van ideeën. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Malcolm Gladwell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Leer mij mijn vader kennen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420847/leer-mij-mijn-vader-kennen-jaap-goudsmit</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420847/leer-mij-mijn-vader-kennen-jaap-goudsmit"/>
+        <updated>2026-12-28T17:25:34.126Z</updated>
+        <summary type="html"><![CDATA[Over oorlogsverleden en familietrauma]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420847?aid=kb-online-bibliotheek&sid=24&dts=1798425393829&sig=965f670c7b8bba115c2ed026505876df8bda05d4a911c6ded8f73a4b24d37484&width=320" alt="Omslag van 'Leer mij mijn vader kennen'" title="Omslag van 'Leer mij mijn vader kennen'">
+<p>Jaap Goudsmit is het kind van twee getraumatiseerde ouders die in de Tweede Wereldoorlog in een paar jaar tijd beiden hun halve familie verloren. Nu stelt hij zich de vraag: was de impact van de Holocaust zo groot dat je er tot in de derde generatie niet aan kunt ontkomen? Goudsmit is wetenschapper en probeert dit vraagstuk dan ook wetenschappelijk te benaderen, in een poging te begrijpen wat zijn ouders en hun ouders is overkomen, en of het de keuzes die hij in zijn eigen leven maakte kan verklaren. Hij was altijd in de veronderstelling dat zijn vader niets om hem gaf. Tegen het einde van zijn vaders leven benadert Goudsmit hem, op zoek naar antwoorden over hun familiegeschiedenis. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Jaap Goudsmit</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ik zie wat ik geloof]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen"/>
+        <updated>2026-12-28T17:25:39.135Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420946?aid=kb-online-bibliotheek&sid=24&dts=1798448686687&sig=c396e05d6cab2af39d08d0688895a50587ef75a6e8d0e12a51035a5ebf943ab7&width=320" alt="Omslag van 'Ik zie wat ik geloof'" title="Omslag van 'Ik zie wat ik geloof'">
+<p>We leven in een tijd waarin de werkelijkheid niet langer is gebaseerd op een gedeelde ervaring, maar een product is dat per individu op maat wordt gemaakt. Wie controle heeft over het verhaal, heeft de macht om mensen een bepaalde richting in te sturen. In dit indringende essay laat Roxane van Iperen zien hoe Big Tech ons met minimale inspanningen gevangenhoudt en brengt in kaart wat mogelijke vluchtroutes zijn. Hoe kunnen we opnieuw een gezamenlijk fundament creëren, een gedeelde werkelijkheid? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Roxane van Iperen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Joods zijn na de vernietiging van Gaza]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525436/joods-zijn-na-de-vernietiging-van-gaza-peter-beinart</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525436/joods-zijn-na-de-vernietiging-van-gaza-peter-beinart"/>
+        <updated>2026-12-28T17:25:36.193Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525436?aid=kb-online-bibliotheek&sid=24&dts=1798373837849&sig=5e2532ab3ca6aa65953bc963533a465cdb04b26550879cdb56e002a50e04b474&width=320" alt="Omslag van 'Joods zijn na de vernietiging van Gaza'" title="Omslag van 'Joods zijn na de vernietiging van Gaza'">
+<p>Volgens Peter Beinart is het dominante verhaal in de Joodse gemeenschap er een van slachtofferschap en vervolging. Het is een verhaal dat weinig ruimte biedt voor nuance in de complexe geschiedenis van Israël en Palestina. Na Gaza, waar de Joodse geschiedenis, teksten en taal gebruikt werden om een massaslachting te verantwoorden, moeten Joden een nieuw verhaal vinden. De verschrikkingen van deze oorlog zullen nog generaties lang nagalmen. Joden moeten een antwoord vinden op de vraag wat het nu betekent een Jood te zijn. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Peter Beinart</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Hoe verlies je een land]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525030/hoe-verlies-je-een-land-ece-temelkuran</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525030/hoe-verlies-je-een-land-ece-temelkuran"/>
@@ -63,6 +109,63 @@
 <p>Hoe verlies je een land van Ece Temelkuran, een van de invloedrijkste politiek commentatoren van Turkije, is een hartstochtelijke en urgente verdediging van onze democratie. In dit persoonlijke en politieke betoog ontleedt Temelkuran de wereldwijde opkomst van het populisme. Ze toont in Hoe verlies je een land aan dat de westerse landen al slaapwandelend bezig zijn hun eigen democratisch bestel te verlaten. De politieke situatie onder Erdogan in haar moederland Turkije is volgens Temelkuran onderdeel van een wereldwijd fenomeen en moet daarom gezien worden als een waarschuwing voor landen, die na Turkije en Hongarije politiek verlamd kunnen raken </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Ece Temelkuran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Waarom jij geen huis kunt betalen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420533/waarom-jij-geen-huis-kunt-betalen-maaike-schoon</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420533/waarom-jij-geen-huis-kunt-betalen-maaike-schoon"/>
+        <updated>2026-12-28T17:25:40.259Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420533?aid=kb-online-bibliotheek&sid=24&dts=1798451028852&sig=b645e29bb17c4591ff03a4485f03f373623e7f1559048991f9cd0127c87c13fa&width=320" alt="Omslag van 'Waarom jij geen huis kunt betalen'" title="Omslag van 'Waarom jij geen huis kunt betalen'">
+<p>Hoe kan het dat sinds 1995 de huizenprijzen met tweehonderd procent zijn gestegen? Waarom is land een financieel product, terwijl lucht van iedereen is? Hoeveel is een koophuis nog waard als het land waar het op staat door klimaatverandering langzaam verdrinkt? Maaike Schoon gaat op zoek naar de wortels van de huidige wooncrisis. Een wooncrisis die veel minder met huizen te maken blijkt te hebben en veel meer met de grond waarop huizen staan. Van het water dat land wordt in de drooggepompte meren in Holland, via de landaktes in koloniaal New York tot de dakloze vrouwen en kinderen en steenrijke huizenbezitters van nu. Een boek over de waarde van een huis, maar ook over de bijzondere relatie tussen Nederlanders en hun land. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Maaike Schoon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Verloren schaapjes]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420984/verloren-schaapjes-madeline-cash</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420984/verloren-schaapjes-madeline-cash"/>
+        <updated>2026-12-28T17:25:40.784Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420984?aid=kb-online-bibliotheek&sid=24&dts=1798445766915&sig=acc33d4e7db41279b1afb5c5f8f46fb83fc947b1f626377ed84c69d7bd24dc92&width=320" alt="Omslag van 'Verloren schaapjes'" title="Omslag van 'Verloren schaapjes'">
+<p>De zusjes Abigail, Louise en Harper zijn in het voetspoor van hun ouders, die volledig in beslag worden genomen door hun open huwelijk en obsessieve zelfontdekking, behoorlijk losgeslagen. Abigail, de oudste, legt het aan met een niet bijzonder spraakzame jongeman met de veelzeggende bijnaam War Crime Wes. Harper, de jongste, demonisch slim en onuitstaanbaar opmerkzaam, raakt in de ban van haar vaders spreadsheets en verbindt daar de conclusie aan dat er iets duisters gaande is bij zijn werkgever, de scheepsmagnaat Alabaster. Louise is op alle vlakken het middelste kind: gemiddeld. Tot ze intiem contact gaat onderhouden met een terrorist. Het dorp staat op stelten en op volstrekt ontregelde wijze nemen de zussen het heft in handen. Een oergeestig debuut dat je onweerstaanbaar meesleept in de dynamiek van een disfunctioneel gezin, dat zich ook maar probeert staande te houden in de wereld. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Madeline Cash</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Het kwetsbare brein]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525054/het-kwetsbare-brein-john-van-swieten</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525054/het-kwetsbare-brein-john-van-swieten"/>
+        <updated>2026-12-28T17:25:38.608Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525054?aid=kb-online-bibliotheek&sid=24&dts=1798449143901&sig=06a5cebd1bad6548a80cac1d64011c9ed37861b8de92321c8966a21540bb55b5&width=320" alt="Omslag van 'Het kwetsbare brein'" title="Omslag van 'Het kwetsbare brein'">
+<p>Denken, emoties en vrije wil zijn al sinds de oudheid onderwerpen die ons fascineren. Bij dementie brokkelen deze vermogens geleidelijk af. De impact van de ziekte op het leven van patiënten en hun families is enorm. Prof. dr. Van Swieten laat aan de hand van patientenverhalen zien welke gevolgen de ziekte heeft en welke nieuwe kennis de wetenschap de afgelopen jaren heeft opgeleverd. Hij laat de lezer kennismaken met specifieke vormen van dementie en hun oorzaken, maar ook hoe deze vormen het mens-zijn in al zijn aspecten kunnen aantasten. Ook levensvragen over euthanasie en het risico voor het nageslacht worden besproken. Het kwetsbare brein is hét standaardwerk over dementie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>John van Swieten</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Samen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525269/samen-ece-temelkuran</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525269/samen-ece-temelkuran"/>
+        <updated>2026-12-28T17:25:41.297Z</updated>
+        <summary type="html"><![CDATA[Een manifest tegen een harteloze samenleving]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525269?aid=kb-online-bibliotheek&sid=24&dts=1798466920026&sig=8b6af67cb547d6ddb1d601108dc5618709d123c5d9c7a9f600b9ecfcfed7c6c5&width=320" alt="Omslag van 'Samen'" title="Omslag van 'Samen'">
+<p>Politiek denker, dichter en schrijver Ece Temelkuran biedt nieuwe mogelijkheden om een samenleving te creëren waarin we willen wonen. 'Samen' daagt ons uit om vertrouwen te hebben in de mensen met wie wij deze planeet delen, om ons af te wenden van onverschilligheid en in plaats daarvan een nieuwe, medemenselijke wereld op te bouwen. Een inspirerend manifest over verandering. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Ece Temelkuran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Control en delete]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525238/control-en-delete-garrie-van-pinxteren</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525238/control-en-delete-garrie-van-pinxteren"/>
+        <updated>2026-12-28T17:25:35.687Z</updated>
+        <summary type="html"><![CDATA[Herinneringen aan autoritair China]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525238?aid=kb-online-bibliotheek&sid=24&dts=1798466959923&sig=5253febbda29fe7c183760231588bc28a896d775efa8780c71f0d22fc333cf1d&width=320" alt="Omslag van 'Control en delete'" title="Omslag van 'Control en delete'">
+<p>EEN SCHERP EN PERSOONLIJK PORTRET VAN CHINA ALS NIEUWE AUTOCRATIE EN EEN ONMISBAAR BOEK VOOR WIE HET LAND VAN NU WIL BEGRIJPEN Van Pinxteren maakte als student de opening van China mee: in 1982 was het land net van de alleenheerser Mao verlost en ontstond er ruimte voor verrassend grote hervormingen, groei en dynamiek. Maar in 2025, als zij als correspondent China verlaat, is er opnieuw een alleenheerser aan de macht. Hij bepaalt wat mensen zich wel en niet mogen herinneren. Hoe dat uitwerkt op het dagelijks leven en wat de essentie is van deze nieuwe autocratie, onderzoekt Van Pinxteren nauwgezet in dit persoonlijke boek. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Garrie van Pinxteren</name>
         </author>
     </entry>
     <entry>
@@ -75,6 +178,17 @@
 <p>Lieve vreemde, schrijft Temelkuran in dit boek. Haar brieven zijn voor eenieder die zich verslagen voelt onder het verpletterende gewicht van alle crises in de wereld. Overal groeit het aantal vluchtelingen en bannelingen – de thuislozen – om politieke of economische redenen. Tien jaar geleden verliet Ece Temelkuran noodgedwongen haar eigen thuis. Sindsdien waarschuwt ze allen die ervan overtuigd zijn dat het in hún land onmogelijk gebeuren kan: het fascisme rukt overal op. Precies en poëtisch, intens persoonlijk en getuigend van een scherpzinnig politiek bewustzijn: naarmate we allen meer en meer vervreemd raken, laat Temelkuran zien dat wat we thuis kunnen noemen zal afhangen van de verbintenissen die we aangaan met anderen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Ece Temelkuran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ik ben oud, dat komt door mijn leeftijd]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525344/ik-ben-oud--dat-komt-door-mijn-leeftijd-yvonne-kroonenberg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525344/ik-ben-oud--dat-komt-door-mijn-leeftijd-yvonne-kroonenberg"/>
+        <updated>2026-12-28T17:25:33.603Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525344?aid=kb-online-bibliotheek&sid=24&dts=1798445385466&sig=87cd52288433b95d8fbac2d5f4db835679552d85f918460c2db7def27c2246c1&width=320" alt="Omslag van 'Ik ben oud, dat komt door mijn leeftijd'" title="Omslag van 'Ik ben oud, dat komt door mijn leeftijd'">
+<p>Yvonne Kroonenberg is nog steeds oud en gelukkig – iets ouder zelfs inmiddels, en nog wat gelukkiger – in 'Ik ben oud, dat komt door mijn leeftijd' het vervolg op het succesvolle 'Leven voor gevorderden'. Hoe word je gracieus oud, en wat zijn de dingen die je vooral moet laten om dat doel te bereiken? In de haar kenmerkende gevatte en geestige stijl becommentarieert Kroonenberg het leven, de klimmende jaren, en biedt ze ruimhartig advies over hoe levensgeluk te vinden op élke leeftijd. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Yvonne Kroonenberg</name>
         </author>
     </entry>
     <entry>
@@ -104,6 +218,51 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Met zakgeld naar Zanzibar]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412566/met-zakgeld-naar-zanzibar-peter-de-zwaan</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412566/met-zakgeld-naar-zanzibar-peter-de-zwaan"/>
+        <updated>2026-12-28T17:25:41.884Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412566?aid=kb-online-bibliotheek&sid=24&dts=1798378788581&sig=374a214b8e98b6e6bbef568761961664fc8cd1d13dbc60fef4c63f4037160744&width=320" alt="Omslag van 'Met zakgeld naar Zanzibar'" title="Omslag van 'Met zakgeld naar Zanzibar'">
+<p>Er is ingebroken in de woonboot van Bob Evers in Sausalito, Californië en er is een gat in de romp geslagen. Het is snel duidelijk dat de inbraak te maken heeft met een opdracht die Bob kreeg voor hij naar Nederland vertrok om Jan Prins en Arie Roos te helpen met hun bokken-avontuur. De opdracht kwam van TransAA, een transportbedrijf van een Tanzaniaanse zakenman die ook over containerschepen en kledingbedrijven beschikt. Bob en Arie gaan op stel en sprong naar de States om orde op zaken te stellen. Jan moet en zal (op de goedkoopste manier) naar Zanzibar. Hij krijgt een aanbod dat geen enkele jongen zou laten schieten. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Peter de Zwaan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hersenonderzoeker bij toeval]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420885/hersenonderzoeker-bij-toeval-dick-swaab</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420885/hersenonderzoeker-bij-toeval-dick-swaab"/>
+        <updated>2026-12-28T17:25:34.638Z</updated>
+        <summary type="html"><![CDATA[Een neurobiografie]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420885?aid=kb-online-bibliotheek&sid=24&dts=1798386512148&sig=bed1c232c3bf810e72ce57e2b4b89c7a67826f5a659a6933576896ca5dee5f5f&width=320" alt="Omslag van 'Hersenonderzoeker bij toeval'" title="Omslag van 'Hersenonderzoeker bij toeval'">
+<p>Wereldwijd geldt Dick Swaab als autoriteit op het gebied van hersenonderzoek en zijn boeken werden in meer dan twintig talen vertaald. In dit boek tekent Dick Swaab, hoogleraar in zowel Nederland als China, zijn herinneringen op aan de stormachtige ontwikkelingen in beide landen. Herinneringen aan zijn ouders en zijn geboorte tijdens de bezetting in de Tweede Wereldoorlog, aan zijn onderzoek naar het verschil van hersenen van homo’s en hetero’s en aan zijn vele reizen naar China. Met deze neurobiografie laat hij niet alleen zien op welke schat aan onderzoeks- en levenservaring zijn eerdere boeken leunen, maar geeft hij ook antwoord op de vraag wie Dick eigenlijk zelf is. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Dick Swaab</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Middle management science]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525214/middle-management-science-nachoem-m--wijnberg</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525214/middle-management-science-nachoem-m--wijnberg"/>
+        <updated>2026-12-28T17:25:37.449Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525214?aid=kb-online-bibliotheek&sid=24&dts=1798478736873&sig=6d8d049fa1798dda0d8f0f0b88efef2f6a0c2641e945838eea1a06a79fc350eb&width=320" alt="Omslag van 'Middle management science'" title="Omslag van 'Middle management science'">
+<p>Hoe bepalen de markten, managers en organisaties hoe we ons leven leiden, ons een houding proberen aan te meten, dronken worden, vergissingen maken? Dit is een boek over vrijheid (van de markt? Of onszelf?) en onvrijheden, prijzen en hoeveelheden, schulden en bankiers, en vooral hoe al die economische rollen ons mens-zijn in bepaalde richtingen duwen. Een nieuwe bundel van P.C. Hooft-prijswinnaar Nachoem M. Wijnberg, deze keer vertrekkend vanuit zijn eigen expertise als hoogleraar aan de faculteit Economie en Bedrijfskunde aan de UvA. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Nachoem M. Wijnberg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NVRLND]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer"/>
+        <updated>2026-12-28T17:25:39.679Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525115?aid=kb-online-bibliotheek&sid=24&dts=1798420152168&sig=1f9e2ba6923a115b9542e4c01403eae31e130dec0dbf2c32167ecb07ed938d9e&width=320" alt="Omslag van 'NVRLND'" title="Omslag van 'NVRLND'">
+<p>Op aanraden van zijn therapeut laat een man zijn gezin achter en reist naar Californië, naar het landgoed van een overleden popster. Het is de fantasieplek waar hij als kind naartoe vluchtte, omdat alles daar beter leek. Maar de poort zit dicht. Zijn reis lijkt zinloos. Tot hij verdwaalt in het natuurgebied eromheen. Hij overnacht in een verlaten berghut en blijft. Door slaapgebrek, schuldgevoel en een onverwachte ontmoeting keren herinneringen terug die hij twintig jaar heeft weggedrukt: een belofte aan zijn grootvader, die met ‘Comment ça va’ een lichtvoetige wereldhit schreef, maar zweeg over zijn kampverleden. Op ingenieuze wijze vlecht Valentijn de Heer twee verhalenlijnen door elkaar. NVRLND is een roman over een man die probeert een oude fout te herstellen en daarbij het risico loopt opnieuw alles te verliezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Valentijn de Heer</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Rivier van bloed]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420731/rivier-van-bloed-michel-krielaars</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420731/rivier-van-bloed-michel-krielaars"/>
@@ -127,49 +286,15 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Auschwitz is dood]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525313/auschwitz-is-dood-david-wertheim</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525313/auschwitz-is-dood-david-wertheim"/>
-        <updated>2026-12-28T17:25:33.055Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525313?aid=kb-online-bibliotheek&sid=24&dts=1798452848328&sig=25cc412d5c36e8cf55228be8142cf69c1b2213d37aa945abab0a7810fdcee41c&width=320" alt="Omslag van 'Auschwitz is dood'" title="Omslag van 'Auschwitz is dood'">
-<p>In de periode na de Tweede Wereldoorlog werd Auschwitz het symbool van het ultieme kwaad en het ijkpunt van ons morele kompas. Maar terwijl de wereld in hoog tempo polariseert, ligt de vanzelfsprekendheid van ‘Nooit meer Auschwitz’ onder vuur. Wertheim onderzoekt hoe we als samenleving op het punt zijn gekomen dat we richtingloos zwalken. Want als niet meer voor zich spreekt wat goed is en wat kwaad, hoe moeten we ons dan verhouden tot de wereld en elkaar? ‘Auschwitz is dood’ is een persoonlijk essay over het falen van herdenken en de geloofscrisis van onze liberaal-democratische waarden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[In alle verscheidenheid]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525191/in-alle-verscheidenheid-marli-huijer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525191/in-alle-verscheidenheid-marli-huijer"/>
+        <updated>2026-12-28T17:25:36.777Z</updated>
+        <summary type="html"><![CDATA[Remedie tegen vijanddenken]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525191?aid=kb-online-bibliotheek&sid=24&dts=1798410523957&sig=6daa6a7f1dc989a77746780b73f263be6fb725cf97322d33ff097e0c103469f5&width=320" alt="Omslag van 'In alle verscheidenheid'" title="Omslag van 'In alle verscheidenheid'">
+<p>Nadat een oude kleermaker haar vertelt over zijn belevenissen tijdens de Tweede Wereldoorlog, duikt Marli Huijer in de pijnlijke geschiedenis van de straat waar ze dertig jaar woonde. Er werden 136 Joodse bewoners uit gedeporteerd en vermoord. Dezelfde straat waardoor nu de bezoekers aan de moskee om de hoek lopen. De antidemocratische wind van dit moment zet opnieuw de positie van bevolkingsgroepen als moslims, vluchtelingen en ook weer Joden onder druk. Huijer onderzoekt de mechanismen waarmee we elkaar tot vijand maken. Welke muren worden opgetrokken? En hoe daar weerstand aan te bieden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>David Wertheim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ik ben oud, dat komt door mijn leeftijd]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525344/ik-ben-oud--dat-komt-door-mijn-leeftijd-yvonne-kroonenberg</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525344/ik-ben-oud--dat-komt-door-mijn-leeftijd-yvonne-kroonenberg"/>
-        <updated>2026-12-28T17:25:33.603Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525344?aid=kb-online-bibliotheek&sid=24&dts=1798445385466&sig=87cd52288433b95d8fbac2d5f4db835679552d85f918460c2db7def27c2246c1&width=320" alt="Omslag van 'Ik ben oud, dat komt door mijn leeftijd'" title="Omslag van 'Ik ben oud, dat komt door mijn leeftijd'">
-<p>Yvonne Kroonenberg is nog steeds oud en gelukkig – iets ouder zelfs inmiddels, en nog wat gelukkiger – in 'Ik ben oud, dat komt door mijn leeftijd' het vervolg op het succesvolle 'Leven voor gevorderden'. Hoe word je gracieus oud, en wat zijn de dingen die je vooral moet laten om dat doel te bereiken? In de haar kenmerkende gevatte en geestige stijl becommentarieert Kroonenberg het leven, de klimmende jaren, en biedt ze ruimhartig advies over hoe levensgeluk te vinden op élke leeftijd. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Yvonne Kroonenberg</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Leer mij mijn vader kennen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420847/leer-mij-mijn-vader-kennen-jaap-goudsmit</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420847/leer-mij-mijn-vader-kennen-jaap-goudsmit"/>
-        <updated>2026-12-28T17:25:34.126Z</updated>
-        <summary type="html"><![CDATA[Over oorlogsverleden en familietrauma]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420847?aid=kb-online-bibliotheek&sid=24&dts=1798425393829&sig=965f670c7b8bba115c2ed026505876df8bda05d4a911c6ded8f73a4b24d37484&width=320" alt="Omslag van 'Leer mij mijn vader kennen'" title="Omslag van 'Leer mij mijn vader kennen'">
-<p>Jaap Goudsmit is het kind van twee getraumatiseerde ouders die in de Tweede Wereldoorlog in een paar jaar tijd beiden hun halve familie verloren. Nu stelt hij zich de vraag: was de impact van de Holocaust zo groot dat je er tot in de derde generatie niet aan kunt ontkomen? Goudsmit is wetenschapper en probeert dit vraagstuk dan ook wetenschappelijk te benaderen, in een poging te begrijpen wat zijn ouders en hun ouders is overkomen, en of het de keuzes die hij in zijn eigen leven maakte kan verklaren. Hij was altijd in de veronderstelling dat zijn vader niets om hem gaf. Tegen het einde van zijn vaders leven benadert Goudsmit hem, op zoek naar antwoorden over hun familiegeschiedenis. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Jaap Goudsmit</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hersenonderzoeker bij toeval]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420885/hersenonderzoeker-bij-toeval-dick-swaab</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420885/hersenonderzoeker-bij-toeval-dick-swaab"/>
-        <updated>2026-12-28T17:25:34.638Z</updated>
-        <summary type="html"><![CDATA[Een neurobiografie]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420885?aid=kb-online-bibliotheek&sid=24&dts=1798386512148&sig=bed1c232c3bf810e72ce57e2b4b89c7a67826f5a659a6933576896ca5dee5f5f&width=320" alt="Omslag van 'Hersenonderzoeker bij toeval'" title="Omslag van 'Hersenonderzoeker bij toeval'">
-<p>Wereldwijd geldt Dick Swaab als autoriteit op het gebied van hersenonderzoek en zijn boeken werden in meer dan twintig talen vertaald. In dit boek tekent Dick Swaab, hoogleraar in zowel Nederland als China, zijn herinneringen op aan de stormachtige ontwikkelingen in beide landen. Herinneringen aan zijn ouders en zijn geboorte tijdens de bezetting in de Tweede Wereldoorlog, aan zijn onderzoek naar het verschil van hersenen van homo’s en hetero’s en aan zijn vele reizen naar China. Met deze neurobiografie laat hij niet alleen zien op welke schat aan onderzoeks- en levenservaring zijn eerdere boeken leunen, maar geeft hij ook antwoord op de vraag wie Dick eigenlijk zelf is. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Dick Swaab</name>
+            <name>Marli Huijer</name>
         </author>
     </entry>
     <entry>
@@ -184,142 +309,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Control en delete]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525238/control-en-delete-garrie-van-pinxteren</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525238/control-en-delete-garrie-van-pinxteren"/>
-        <updated>2026-12-28T17:25:35.687Z</updated>
-        <summary type="html"><![CDATA[Herinneringen aan autoritair China]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525238?aid=kb-online-bibliotheek&sid=24&dts=1798466959923&sig=5253febbda29fe7c183760231588bc28a896d775efa8780c71f0d22fc333cf1d&width=320" alt="Omslag van 'Control en delete'" title="Omslag van 'Control en delete'">
-<p>EEN SCHERP EN PERSOONLIJK PORTRET VAN CHINA ALS NIEUWE AUTOCRATIE EN EEN ONMISBAAR BOEK VOOR WIE HET LAND VAN NU WIL BEGRIJPEN Van Pinxteren maakte als student de opening van China mee: in 1982 was het land net van de alleenheerser Mao verlost en ontstond er ruimte voor verrassend grote hervormingen, groei en dynamiek. Maar in 2025, als zij als correspondent China verlaat, is er opnieuw een alleenheerser aan de macht. Hij bepaalt wat mensen zich wel en niet mogen herinneren. Hoe dat uitwerkt op het dagelijks leven en wat de essentie is van deze nieuwe autocratie, onderzoekt Van Pinxteren nauwgezet in dit persoonlijke boek. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Garrie van Pinxteren</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Joods zijn na de vernietiging van Gaza]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525436/joods-zijn-na-de-vernietiging-van-gaza-peter-beinart</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525436/joods-zijn-na-de-vernietiging-van-gaza-peter-beinart"/>
-        <updated>2026-12-28T17:25:36.193Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525436?aid=kb-online-bibliotheek&sid=24&dts=1798373837849&sig=5e2532ab3ca6aa65953bc963533a465cdb04b26550879cdb56e002a50e04b474&width=320" alt="Omslag van 'Joods zijn na de vernietiging van Gaza'" title="Omslag van 'Joods zijn na de vernietiging van Gaza'">
-<p>Volgens Peter Beinart is het dominante verhaal in de Joodse gemeenschap er een van slachtofferschap en vervolging. Het is een verhaal dat weinig ruimte biedt voor nuance in de complexe geschiedenis van Israël en Palestina. Na Gaza, waar de Joodse geschiedenis, teksten en taal gebruikt werden om een massaslachting te verantwoorden, moeten Joden een nieuw verhaal vinden. De verschrikkingen van deze oorlog zullen nog generaties lang nagalmen. Joden moeten een antwoord vinden op de vraag wat het nu betekent een Jood te zijn. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Peter Beinart</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In alle verscheidenheid]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525191/in-alle-verscheidenheid-marli-huijer</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525191/in-alle-verscheidenheid-marli-huijer"/>
-        <updated>2026-12-28T17:25:36.777Z</updated>
-        <summary type="html"><![CDATA[Remedie tegen vijanddenken]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525191?aid=kb-online-bibliotheek&sid=24&dts=1798410523957&sig=6daa6a7f1dc989a77746780b73f263be6fb725cf97322d33ff097e0c103469f5&width=320" alt="Omslag van 'In alle verscheidenheid'" title="Omslag van 'In alle verscheidenheid'">
-<p>Nadat een oude kleermaker haar vertelt over zijn belevenissen tijdens de Tweede Wereldoorlog, duikt Marli Huijer in de pijnlijke geschiedenis van de straat waar ze dertig jaar woonde. Er werden 136 Joodse bewoners uit gedeporteerd en vermoord. Dezelfde straat waardoor nu de bezoekers aan de moskee om de hoek lopen. De antidemocratische wind van dit moment zet opnieuw de positie van bevolkingsgroepen als moslims, vluchtelingen en ook weer Joden onder druk. Huijer onderzoekt de mechanismen waarmee we elkaar tot vijand maken. Welke muren worden opgetrokken? En hoe daar weerstand aan te bieden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Marli Huijer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Middle management science]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525214/middle-management-science-nachoem-m--wijnberg</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525214/middle-management-science-nachoem-m--wijnberg"/>
-        <updated>2026-12-28T17:25:37.449Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525214?aid=kb-online-bibliotheek&sid=24&dts=1798478736873&sig=6d8d049fa1798dda0d8f0f0b88efef2f6a0c2641e945838eea1a06a79fc350eb&width=320" alt="Omslag van 'Middle management science'" title="Omslag van 'Middle management science'">
-<p>Hoe bepalen de markten, managers en organisaties hoe we ons leven leiden, ons een houding proberen aan te meten, dronken worden, vergissingen maken? Dit is een boek over vrijheid (van de markt? Of onszelf?) en onvrijheden, prijzen en hoeveelheden, schulden en bankiers, en vooral hoe al die economische rollen ons mens-zijn in bepaalde richtingen duwen. Een nieuwe bundel van P.C. Hooft-prijswinnaar Nachoem M. Wijnberg, deze keer vertrekkend vanuit zijn eigen expertise als hoogleraar aan de faculteit Economie en Bedrijfskunde aan de UvA. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Nachoem M. Wijnberg</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We moeten het weer hebben over de tippingpoint]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420823/we-moeten-het-weer-hebben-over-de-tippingpoint-malcolm-gladwell</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420823/we-moeten-het-weer-hebben-over-de-tippingpoint-malcolm-gladwell"/>
-        <updated>2026-12-28T17:25:38.080Z</updated>
-        <summary type="html"><![CDATA[Overstrories, superspreaders en de opkomst van social engineering]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420823?aid=kb-online-bibliotheek&sid=24&dts=1798422251088&sig=073b749dba04a8526571fd8fd6ac736aefb1a01ed445449b86ff20541a9c3f5b&width=320" alt="Omslag van 'We moeten het weer hebben over de tippingpoint'" title="Omslag van 'We moeten het weer hebben over de tippingpoint'">
-<p>De tippingpoint is hét moment waarop een idee zo’n grote groep mensen bereikt dat er onvermijdelijk iets verandert. In zijn bestseller De tippingpoint beschreef Gladwell deze aanzet tot veranderingen voor het eerst. Nu bewijst hij dat tippingpoints actueler zijn dan ooit en dat we de manier waarop ideeën, epidemieën en trends zich verspreiden, hebben geleerd te manipuleren – met groot succes, of juist met rampzalige gevolgen. Gladwell onderzoekt zijn theorie opnieuw aan de hand van een groot aantal verhalen – over de misdaadcijfers in L.A., de opiatencrisis en de coronapandemie. Onder welke omstandigheden verspreidt een verhaal zich? En wat betekent dat in het kader van verantwoordelijkheid, macht en ethiek? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Malcolm Gladwell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Het kwetsbare brein]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525054/het-kwetsbare-brein-john-van-swieten</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525054/het-kwetsbare-brein-john-van-swieten"/>
-        <updated>2026-12-28T17:25:38.608Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525054?aid=kb-online-bibliotheek&sid=24&dts=1798449143901&sig=06a5cebd1bad6548a80cac1d64011c9ed37861b8de92321c8966a21540bb55b5&width=320" alt="Omslag van 'Het kwetsbare brein'" title="Omslag van 'Het kwetsbare brein'">
-<p>Denken, emoties en vrije wil zijn al sinds de oudheid onderwerpen die ons fascineren. Bij dementie brokkelen deze vermogens geleidelijk af. De impact van de ziekte op het leven van patiënten en hun families is enorm. Prof. dr. Van Swieten laat aan de hand van patientenverhalen zien welke gevolgen de ziekte heeft en welke nieuwe kennis de wetenschap de afgelopen jaren heeft opgeleverd. Hij laat de lezer kennismaken met specifieke vormen van dementie en hun oorzaken, maar ook hoe deze vormen het mens-zijn in al zijn aspecten kunnen aantasten. Ook levensvragen over euthanasie en het risico voor het nageslacht worden besproken. Het kwetsbare brein is hét standaardwerk over dementie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>John van Swieten</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ik zie wat ik geloof]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen"/>
-        <updated>2026-12-28T17:25:39.135Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420946?aid=kb-online-bibliotheek&sid=24&dts=1798448686687&sig=c396e05d6cab2af39d08d0688895a50587ef75a6e8d0e12a51035a5ebf943ab7&width=320" alt="Omslag van 'Ik zie wat ik geloof'" title="Omslag van 'Ik zie wat ik geloof'">
-<p>We leven in een tijd waarin de werkelijkheid niet langer is gebaseerd op een gedeelde ervaring, maar een product is dat per individu op maat wordt gemaakt. Wie controle heeft over het verhaal, heeft de macht om mensen een bepaalde richting in te sturen. In dit indringende essay laat Roxane van Iperen zien hoe Big Tech ons met minimale inspanningen gevangenhoudt en brengt in kaart wat mogelijke vluchtroutes zijn. Hoe kunnen we opnieuw een gezamenlijk fundament creëren, een gedeelde werkelijkheid? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Roxane van Iperen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NVRLND]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer"/>
-        <updated>2026-12-28T17:25:39.679Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525115?aid=kb-online-bibliotheek&sid=24&dts=1798420152168&sig=1f9e2ba6923a115b9542e4c01403eae31e130dec0dbf2c32167ecb07ed938d9e&width=320" alt="Omslag van 'NVRLND'" title="Omslag van 'NVRLND'">
-<p>Op aanraden van zijn therapeut laat een man zijn gezin achter en reist naar Californië, naar het landgoed van een overleden popster. Het is de fantasieplek waar hij als kind naartoe vluchtte, omdat alles daar beter leek. Maar de poort zit dicht. Zijn reis lijkt zinloos. Tot hij verdwaalt in het natuurgebied eromheen. Hij overnacht in een verlaten berghut en blijft. Door slaapgebrek, schuldgevoel en een onverwachte ontmoeting keren herinneringen terug die hij twintig jaar heeft weggedrukt: een belofte aan zijn grootvader, die met ‘Comment ça va’ een lichtvoetige wereldhit schreef, maar zweeg over zijn kampverleden. Op ingenieuze wijze vlecht Valentijn de Heer twee verhalenlijnen door elkaar. NVRLND is een roman over een man die probeert een oude fout te herstellen en daarbij het risico loopt opnieuw alles te verliezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Valentijn de Heer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Waarom jij geen huis kunt betalen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420533/waarom-jij-geen-huis-kunt-betalen-maaike-schoon</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420533/waarom-jij-geen-huis-kunt-betalen-maaike-schoon"/>
-        <updated>2026-12-28T17:25:40.259Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420533?aid=kb-online-bibliotheek&sid=24&dts=1798451028852&sig=b645e29bb17c4591ff03a4485f03f373623e7f1559048991f9cd0127c87c13fa&width=320" alt="Omslag van 'Waarom jij geen huis kunt betalen'" title="Omslag van 'Waarom jij geen huis kunt betalen'">
-<p>Hoe kan het dat sinds 1995 de huizenprijzen met tweehonderd procent zijn gestegen? Waarom is land een financieel product, terwijl lucht van iedereen is? Hoeveel is een koophuis nog waard als het land waar het op staat door klimaatverandering langzaam verdrinkt? Maaike Schoon gaat op zoek naar de wortels van de huidige wooncrisis. Een wooncrisis die veel minder met huizen te maken blijkt te hebben en veel meer met de grond waarop huizen staan. Van het water dat land wordt in de drooggepompte meren in Holland, via de landaktes in koloniaal New York tot de dakloze vrouwen en kinderen en steenrijke huizenbezitters van nu. Een boek over de waarde van een huis, maar ook over de bijzondere relatie tussen Nederlanders en hun land. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Maaike Schoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Verloren schaapjes]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420984/verloren-schaapjes-madeline-cash</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420984/verloren-schaapjes-madeline-cash"/>
-        <updated>2026-12-28T17:25:40.784Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420984?aid=kb-online-bibliotheek&sid=24&dts=1798445766915&sig=acc33d4e7db41279b1afb5c5f8f46fb83fc947b1f626377ed84c69d7bd24dc92&width=320" alt="Omslag van 'Verloren schaapjes'" title="Omslag van 'Verloren schaapjes'">
-<p>De zusjes Abigail, Louise en Harper zijn in het voetspoor van hun ouders, die volledig in beslag worden genomen door hun open huwelijk en obsessieve zelfontdekking, behoorlijk losgeslagen. Abigail, de oudste, legt het aan met een niet bijzonder spraakzame jongeman met de veelzeggende bijnaam War Crime Wes. Harper, de jongste, demonisch slim en onuitstaanbaar opmerkzaam, raakt in de ban van haar vaders spreadsheets en verbindt daar de conclusie aan dat er iets duisters gaande is bij zijn werkgever, de scheepsmagnaat Alabaster. Louise is op alle vlakken het middelste kind: gemiddeld. Tot ze intiem contact gaat onderhouden met een terrorist. Het dorp staat op stelten en op volstrekt ontregelde wijze nemen de zussen het heft in handen. Een oergeestig debuut dat je onweerstaanbaar meesleept in de dynamiek van een disfunctioneel gezin, dat zich ook maar probeert staande te houden in de wereld. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Madeline Cash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Samen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525269/samen-ece-temelkuran</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525269/samen-ece-temelkuran"/>
-        <updated>2026-12-28T17:25:41.297Z</updated>
-        <summary type="html"><![CDATA[Een manifest tegen een harteloze samenleving]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525269?aid=kb-online-bibliotheek&sid=24&dts=1798466920026&sig=8b6af67cb547d6ddb1d601108dc5618709d123c5d9c7a9f600b9ecfcfed7c6c5&width=320" alt="Omslag van 'Samen'" title="Omslag van 'Samen'">
-<p>Politiek denker, dichter en schrijver Ece Temelkuran biedt nieuwe mogelijkheden om een samenleving te creëren waarin we willen wonen. 'Samen' daagt ons uit om vertrouwen te hebben in de mensen met wie wij deze planeet delen, om ons af te wenden van onverschilligheid en in plaats daarvan een nieuwe, medemenselijke wereld op te bouwen. Een inspirerend manifest over verandering. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Ece Temelkuran</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Met zakgeld naar Zanzibar]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412566/met-zakgeld-naar-zanzibar-peter-de-zwaan</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789465412566/met-zakgeld-naar-zanzibar-peter-de-zwaan"/>
-        <updated>2026-12-28T17:25:41.884Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789465412566?aid=kb-online-bibliotheek&sid=24&dts=1798378788581&sig=374a214b8e98b6e6bbef568761961664fc8cd1d13dbc60fef4c63f4037160744&width=320" alt="Omslag van 'Met zakgeld naar Zanzibar'" title="Omslag van 'Met zakgeld naar Zanzibar'">
-<p>Er is ingebroken in de woonboot van Bob Evers in Sausalito, Californië en er is een gat in de romp geslagen. Het is snel duidelijk dat de inbraak te maken heeft met een opdracht die Bob kreeg voor hij naar Nederland vertrok om Jan Prins en Arie Roos te helpen met hun bokken-avontuur. De opdracht kwam van TransAA, een transportbedrijf van een Tanzaniaanse zakenman die ook over containerschepen en kledingbedrijven beschikt. Bob en Arie gaan op stel en sprong naar de States om orde op zaken te stellen. Jan moet en zal (op de goedkoopste manier) naar Zanzibar. Hij krijgt een aanbod dat geen enkele jongen zou laten schieten. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Peter de Zwaan</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Stakkers en wolven]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420861/stakkers-en-wolven-lotfi-el-hamidi</id>
         <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420861/stakkers-en-wolven-lotfi-el-hamidi"/>
@@ -329,6 +318,17 @@
 <p>‘We hebben ze als stakkers verwend en krijgen ze als wolven terug,’ schreef Gerrit Komrij in 1989 over moslims in Nederland. Meer dan dertig jaar later hebben deze woorden weinig aan venijn ingeboet. De naschokken van 9/11 zijn nog niet voorbij of de nieuwe aardverschuiving dient zich aan. De aanval van Hamas op 7 oktober, de radicaal-rechtse verkiezingszege en de Maccabirellen in Amsterdam dwingen Nederlanders met een migratieachtergrond – alweer – stelling te nemen. El Hamidi reflecteert op de gebeurtenissen sinds 2023 en vraagt zich af in welke fase we als samenleving nu zijn beland. Met zijn scherpe historische blik trekt hij parallellen met het verleden en deelt zijn persoonlijke ervaringen en inzichten. Waar staan we met de guurrechtse wind die in Nederland waait? Wat stelt de westerse beschaving nog voor na de genocide in Gaza? En is een inclusieve herdenkingscultuur mogelijk? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Lotfi El Hamidi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Auschwitz is dood]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525313/auschwitz-is-dood-david-wertheim</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525313/auschwitz-is-dood-david-wertheim"/>
+        <updated>2026-12-28T17:25:33.055Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525313?aid=kb-online-bibliotheek&sid=24&dts=1798452848328&sig=25cc412d5c36e8cf55228be8142cf69c1b2213d37aa945abab0a7810fdcee41c&width=320" alt="Omslag van 'Auschwitz is dood'" title="Omslag van 'Auschwitz is dood'">
+<p>In de periode na de Tweede Wereldoorlog werd Auschwitz het symbool van het ultieme kwaad en het ijkpunt van ons morele kompas. Maar terwijl de wereld in hoog tempo polariseert, ligt de vanzelfsprekendheid van ‘Nooit meer Auschwitz’ onder vuur. Wertheim onderzoekt hoe we als samenleving op het punt zijn gekomen dat we richtingloos zwalken. Want als niet meer voor zich spreekt wat goed is en wat kwaad, hoe moeten we ons dan verhouden tot de wereld en elkaar? ‘Auschwitz is dood’ is een persoonlijk essay over het falen van herdenken en de geloofscrisis van onze liberaal-democratische waarden. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>David Wertheim</name>
         </author>
     </entry>
     <entry>
