@@ -2,11 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2026-12-30T14:49:28.507Z</updated>
+    <updated>2026-12-31T15:00:09.371Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
+    <entry>
+        <title type="html"><![CDATA[De Parachutesprong]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083736921/de-parachutesprong-herman-ad%C3%A8r</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083736921/de-parachutesprong-herman-ad%C3%A8r"/>
+        <updated>2026-12-31T15:00:08.721Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083736921?aid=kb-online-bibliotheek&sid=24&dts=1798714190553&sig=ad130f4d1b40d77056750e1a6dac98209f303d0daec271793c1552283033ae83&width=320" alt="Omslag van 'De Parachutesprong'" title="Omslag van 'De Parachutesprong'">
+<p>Vijfde verhalenbundel van Herman Adèr. Het boek bevat 25 verhalen. Daarvan speelt een aantal in het academische milieu. Enkele verhalen hebben een sprookjesachtig karakter. Ook zijn er aan aantal rond het thema `Schrijven'. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Herman Adèr</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bobbes]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789083736914/bobbes-robert-boer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789083736914/bobbes-robert-boer"/>
+        <updated>2026-12-31T15:00:09.370Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789083736914?aid=kb-online-bibliotheek&sid=24&dts=1798649222702&sig=10c36290640b6524e8254de6ffdd3b4b9d3ffe6bdc1e15928bda4abed3d02a8c&width=320" alt="Omslag van 'Bobbes'" title="Omslag van 'Bobbes'">
+<p>Najaar 1971. Het Groene Hart van Holland. In Moordrecht woont de jonge adolescent Bob Verhoef, bijgenaamd Bobbes, die dagelijks over de dijk naar Gouda fietst om de MAVO te volgen. In het dorp wordt Bob geregeld uitgedaagd door een jongen uit de straat om te voetballen. "Stoere Bobbes!!" roept hij dan balorig. Ook op school valt hij op als een wat eenzame, markante jongen met vrouwelijke trekken. Eén van Bobs docenten is Hans van Veen, een man van rond de dertig, die geregeld op slippers loopt en zo rustig rondsloft voor het bord tijdens zijn lessen. Bob raakt geobsedeerd door het wijde open schoeisel en fantaseert en droomt over deze onbereikbare man. Tijdens een voetbalwedstrijd tussen leraren en leerlingen wil Bob de slippers van de leraar stelen als een soort van substituut, maar die dag draagt hij ze niet, dus pikt Bob maar zijn veterschoenen. Bob onderhoudt heimelijk een contact met deze schoenen, maar hij wil meer. Dus hij schrijft een anonieme brief met een merkwaardige agressieve ondertoon, om een afspraak met de leraar te maken. Nog voor deze afspraak wordt Bob middels een handschriftcontrole ontmaskerd door de school en de ontmoeting loopt zonder enig contact op niets uit. Hij wordt bij de directeur geroepen en een confrontatie met zijn moeder, de leraar, zijn beide ouders en een maatschappelijk werkster volgen. Ondertussen houdt Bob nog steeds contact met de schoenen, zowel in zijn ouderlijk huis als langs de oever van de IJssel. Zijn leugen dat "de Ambonezen de schoenen hebben gestolen" blijft in stand! Ze blijven onvindbaar. Niet lang daarna werpt hij beide schoenen in de IJssel en ziet ze in de golfjes verdwijnen. Bob beseft dat hij een turbulent hoofdstuk in zijn leven moet afsluiten. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <author>
+            <name>Robert Boer</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Hoe verlies je een land]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525030/hoe-verlies-je-een-land-ece-temelkuran</id>
@@ -329,28 +351,6 @@
 <p>Denken, emoties en vrije wil zijn al sinds de oudheid onderwerpen die ons fascineren. Bij dementie brokkelen deze vermogens geleidelijk af. De impact van de ziekte op het leven van patiënten en hun families is enorm. Prof. dr. Van Swieten laat aan de hand van patientenverhalen zien welke gevolgen de ziekte heeft en welke nieuwe kennis de wetenschap de afgelopen jaren heeft opgeleverd. Hij laat de lezer kennismaken met specifieke vormen van dementie en hun oorzaken, maar ook hoe deze vormen het mens-zijn in al zijn aspecten kunnen aantasten. Ook levensvragen over euthanasie en het risico voor het nageslacht worden besproken. Het kwetsbare brein is hét standaardwerk over dementie. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>John van Swieten</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ik zie wat ik geloof]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493420946/ik-zie-wat-ik-geloof-roxane-van-iperen"/>
-        <updated>2026-12-28T17:25:39.135Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493420946?aid=kb-online-bibliotheek&sid=24&dts=1798448686687&sig=c396e05d6cab2af39d08d0688895a50587ef75a6e8d0e12a51035a5ebf943ab7&width=320" alt="Omslag van 'Ik zie wat ik geloof'" title="Omslag van 'Ik zie wat ik geloof'">
-<p>We leven in een tijd waarin de werkelijkheid niet langer is gebaseerd op een gedeelde ervaring, maar een product is dat per individu op maat wordt gemaakt. Wie controle heeft over het verhaal, heeft de macht om mensen een bepaalde richting in te sturen. In dit indringende essay laat Roxane van Iperen zien hoe Big Tech ons met minimale inspanningen gevangenhoudt en brengt in kaart wat mogelijke vluchtroutes zijn. Hoe kunnen we opnieuw een gezamenlijk fundament creëren, een gedeelde werkelijkheid? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Roxane van Iperen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NVRLND]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789493525115/nvrlnd-valentijn-de-heer"/>
-        <updated>2026-12-28T17:25:39.679Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789493525115?aid=kb-online-bibliotheek&sid=24&dts=1798420152168&sig=1f9e2ba6923a115b9542e4c01403eae31e130dec0dbf2c32167ecb07ed938d9e&width=320" alt="Omslag van 'NVRLND'" title="Omslag van 'NVRLND'">
-<p>Op aanraden van zijn therapeut laat een man zijn gezin achter en reist naar Californië, naar het landgoed van een overleden popster. Het is de fantasieplek waar hij als kind naartoe vluchtte, omdat alles daar beter leek. Maar de poort zit dicht. Zijn reis lijkt zinloos. Tot hij verdwaalt in het natuurgebied eromheen. Hij overnacht in een verlaten berghut en blijft. Door slaapgebrek, schuldgevoel en een onverwachte ontmoeting keren herinneringen terug die hij twintig jaar heeft weggedrukt: een belofte aan zijn grootvader, die met ‘Comment ça va’ een lichtvoetige wereldhit schreef, maar zweeg over zijn kampverleden. Op ingenieuze wijze vlecht Valentijn de Heer twee verhalenlijnen door elkaar. NVRLND is een roman over een man die probeert een oude fout te herstellen en daarbij het risico loopt opnieuw alles te verliezen. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Valentijn de Heer</name>
         </author>
     </entry>
 </feed>
