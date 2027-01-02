@@ -2,11 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html</id>
     <title>Alle nieuwe e-books</title>
-    <updated>2027-01-01T15:30:39.858Z</updated>
+    <updated>2027-01-02T14:12:18.087Z</updated>
     <generator>https://github.com/icod/bieb-feeds</generator>
     <link rel="alternate" href="https://www.onlinebibliotheek.nl/e-books/nieuw-in-de-collectie.html"/>
     <link rel="self" href="https://bieb-feeds.statichost.eu/feeds/nieuw.atom"/>
     <rights>Koninklijke Bibliotheek</rights>
+    <entry>
+        <title type="html"><![CDATA[Griene simmer]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089542472/griene-simmer-bart-kingma</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089542472/griene-simmer-bart-kingma"/>
+        <updated>2027-01-02T14:11:54.599Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089542472?aid=kb-online-bibliotheek&sid=24&dts=1798873118715&sig=dd7732fd8e81444abf73133adbf95902a3ddb817267d6d1125a103567e276bf9&width=320" alt="Omslag van 'Griene simmer'" title="Omslag van 'Griene simmer'">
+<p>In een afgelegen streek aan de Friese Waddenkust krijgt een driehoeksverhouding een dramatische afloop.</p>]]></content>
+        <author>
+            <name>Bart Kingma</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Je dois faire pipi]]></title>
         <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327928/je-dois-faire-pipi-fiona-rempt</id>
@@ -16,6 +27,17 @@
 <p>A peine monté sur le vélo Bram dit: `Je dois faire pipi. `Tu peux te retenir encore un petit moment? lui demande Papa `Je dois aller chercher du pain. `Presque plus, j'ai tellement besoin, dit Bram. Pas si facile de trouver des toilettes, à ce quil paraît. Alors que Bram a tellement besoin! </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
             <name>Fiona Rempt</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De Canterbury Ferhalen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089542700/de-canterbury-ferhalen-geoffrey-chaucer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089542700/de-canterbury-ferhalen-geoffrey-chaucer"/>
+        <updated>2027-01-02T14:11:55.460Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089542700?aid=kb-online-bibliotheek&sid=24&dts=1798082836062&sig=aa0e84e047d19c4845b2043b956bfaed2d0da772311807fdd27d62ede0489b64&width=320" alt="Omslag van 'De Canterbury Ferhalen'" title="Omslag van 'De Canterbury Ferhalen'">
+<p>Berijmde vertaling van het verhalende dichtwerk van de Engelse dichter (1345-1400) over de levensverhalen die pelgrims elkaar vertellen.</p>]]></content>
+        <author>
+            <name>Geoffrey Chaucer</name>
         </author>
     </entry>
     <entry>
@@ -30,323 +52,293 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Liselotte va avoir une petite soeur]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327485/liselotte-va-avoir-une-petite-soeur-marianne-busser</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327485/liselotte-va-avoir-une-petite-soeur-marianne-busser"/>
-        <updated>2027-01-01T15:30:20.935Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000327485?aid=kb-online-bibliotheek&sid=24&dts=1798817420078&sig=0897322ed4b2ea494e717db04181f16c2db763601d7b5580d872f0f36f2b4599&width=320" alt="Omslag van 'Liselotte va avoir une petite soeur'" title="Omslag van 'Liselotte va avoir une petite soeur'">
-<p>Liselotte est petite et sais-tu où elle habite? tu ne devineras jamais cest dans un palais La reine a un ventre arrondi. Un petit bébé est en train dy pousser. Tout le monde se réjouit à la naissance de la petite Rose, sauf le roi. Il est très contrarié, il aimerait bien pouvoir jouer avec le nouveau bébé. Mais est-ce possible? Cest la question... </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De sûnde fan Haitze Holwerda]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543844/de-s%C3%BBnde-fan-haitze-holwerda-ulbe-van-houten</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543844/de-s%C3%BBnde-fan-haitze-holwerda-ulbe-van-houten"/>
+        <updated>2027-01-02T14:11:56.355Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543844?aid=kb-online-bibliotheek&sid=24&dts=1798886918117&sig=aad47317ca7d631e46cce0e3a351b9a1999770b178522926b92ecd8b4277cb23&width=320" alt="Omslag van 'De sûnde fan Haitze Holwerda'" title="Omslag van 'De sûnde fan Haitze Holwerda'">
+<p>Een rechtlijnige protestantse boer krijgt rond 1935 onenigheid met zijn tijdelijke arbeiders over hun loon.</p>]]></content>
         <author>
-            <name>Marianne Busser</name>
-        </author>
-        <author>
-            <name>Ron Schröder</name>
+            <name>Ulbe van Houten</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kriege ich ein Kusschen, bitte?]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327546/kriege-ich-ein-kusschen--bitte--marianne-busser</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327546/kriege-ich-ein-kusschen--bitte--marianne-busser"/>
-        <updated>2027-01-01T15:30:21.702Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000327546?aid=kb-online-bibliotheek&sid=24&dts=1798817421057&sig=d5a3dac791337cd5d11358df399663d396d8cbaaf9345e9cdbd970b41cd159b5&width=320" alt="Omslag van 'Kriege ich ein Kusschen, bitte?'" title="Omslag van 'Kriege ich ein Kusschen, bitte?'">
-<p>In der Morgendämmerung beschließen die Tiere, sich auf den Heimweg zu begeben. Sie wandern durch den Wald und über die Heide, denn ihr fabelhaftes Fest ist zu Ende. Nach dem Kostümfest kann Maus nicht einschlafen. Wer von den maskierten Tieren hat ihr bloß bei der Party solch ein herrliches Küsschen gegeben? Als Igel am nächsten Tag vorbeikommt um zu fragen, ob Maus seine Jacke reparieren könnte, hat Maus keine Zeit. Sie will bei allen Tieren vorbeigehen, um die Küsschen zu testen. So muss sie den maskierten Küsser doch ganz sicher erkennen! Aufgeregt macht Maus sich auf den Weg. Doch dann küsst Kröte zu kalt, und Eichhörnchen zu feucht Als Maus hundert Küsse später enttäuscht nach Hause kommt, erwartet sie eine große Überraschung! </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[In brulloft yn 'e Walden]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543905/in-brulloft-yn--e-walden-tjibbe-gearts-van-der-meulen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543905/in-brulloft-yn--e-walden-tjibbe-gearts-van-der-meulen"/>
+        <updated>2027-01-02T14:11:57.227Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543905?aid=kb-online-bibliotheek&sid=24&dts=1798059025829&sig=04cfcff4a027d640992372820b5965f931acf9be2f4be5dcdde7a419930bf4c7&width=320" alt="Omslag van 'In brulloft yn 'e Walden'" title="Omslag van 'In brulloft yn 'e Walden'">
+<p>Keuze uit het werk van de 19e-eeuwse Friese volksschrijver.</p>]]></content>
         <author>
-            <name>Marianne Busser</name>
-        </author>
-        <author>
-            <name>Ron Schröder</name>
+            <name>Tjibbe Gearts van der Meulen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Liselotte lernt schwimmen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327577/liselotte-lernt-schwimmen-marianne-busser</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327577/liselotte-lernt-schwimmen-marianne-busser"/>
-        <updated>2027-01-01T15:30:22.438Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000327577?aid=kb-online-bibliotheek&sid=24&dts=1798817421829&sig=58bd2c3a177d48b792b73be6c8e3859e369b64aab6e25b04d24d8d962d7d5397&width=320" alt="Omslag van 'Liselotte lernt schwimmen'" title="Omslag van 'Liselotte lernt schwimmen'">
-<p>Liselotte ist der Name einer kleinen, hübschen Dame sie bewohnt ein Schloss echt wahr! mit ihren Eltern: ein Königspaar Liselotte und der König fahren Bötchen. Plötzlich fällt der König ins Wasser. 'Dummkopf!' ruft die Königin erschrocken, denn der König kann nicht schwimmen. Darum müssen Liselotte und der König sofort schwimmen lernen. Wird es ihnen gelingen? Ein witziges Vorlesbuch über schwimmen lernen! </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Marianne Busser</name>
-        </author>
-        <author>
-            <name>Ron Schröder</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Als Freund will ich]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000328215/als-freund-will-ich-jacques-vriens</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000328215/als-freund-will-ich-jacques-vriens"/>
-        <updated>2027-01-01T15:30:23.128Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000328215?aid=kb-online-bibliotheek&sid=24&dts=1798817422554&sig=62ede5c089cef8282a727e48b47feb01deac0a6a43544ccd7eb4b398cf5b79f8&width=320" alt="Omslag van 'Als Freund will ich'" title="Omslag van 'Als Freund will ich'">
-<p>ein Krokodil, mit dem ich U-Boot spielen kann einen Reiher, mit dem ich um die Wette auf einem Bein stehen kann einen Löwen, mit dem ich in der Wildnis herumstreunen kann ein Känguru, mit dem ich weitspringen kann ein Nilpferd, mit dem ich um die Wette gähnen kann ein Wen möchtest du als Freund? </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Jacques Vriens</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Holland, mit unseren Augen]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789490848576/holland--mit-unseren-augen-peter-de-ruiter</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789490848576/holland--mit-unseren-augen-peter-de-ruiter"/>
-        <updated>2027-01-01T15:30:23.776Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789490848576?aid=kb-online-bibliotheek&sid=24&dts=1798700908744&sig=2b38de6a1e065065745e890d89bdb06044eee33bc1772d6eed2fcd577976675e&width=320" alt="Omslag van 'Holland, mit unseren Augen'" title="Omslag van 'Holland, mit unseren Augen'">
-<p>"Holland, mit unseren Augen Dieses bemerkenswerte Fotobuch über Holland ist ein Werk der Liebe von 140 niederländischen Fotografen zu ihrem Land: Sie alle machten sich in ihrer Freizeit auf, um die Städte und Landschaften ihrer Heimat in ihrem besten Licht einzufangen. So präsentieren wir Ihnen hier einen bunten und vielfältigen Reigen von 165 Bilder aus unserem Land, das für seinen Käse, seine Tulpen und Windmühlen bekannt ist. Doch darüber hinaus gibt es natürlich viel mehr zu entdecken: die Wälder, das Meer, die Tiere, die Jahreszeiten, die Architektur und die Menschen selbst. Dazu zeugen viele einmalige Gebäude von der interessanten Geschichte eines Landes, das zu jeder Jahreszeit einen Besuch lohnt - worauf wir Ihnen ausgesprochen Lust machen wollen! Alle Fotos können auf iPad und anderen Tablet-PCs bildschirmfüllend betrachtet werden. Abgesehen von diesem e-Book rein in deutscher Sprache ist das Werk auch als dreisprachiger Bildband unter dem Titel 'Holland mit unseren Augen' erschienen (Deutsch, Englisch und Niederländisch). Herausgeber von sowohl Buch als auch e-Book ist Peter de Ruiter, von dem in Deutschland bereits folgende Werke erschienen sind: Digital fotografieren - einfach und verständlich Digital fotografieren im Handumdrehen The Art of Bodypainting (zusätzlich zum Buch auch als Bonus-e-Book) www.hollandphotobook.com"</p>]]></content>
-        <author>
-            <name>Peter de Ruiter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[El mejor papa del mundo]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327782/el-mejor-papa-del-mundo-arend-van-dam</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327782/el-mejor-papa-del-mundo-arend-van-dam"/>
-        <updated>2027-01-01T15:30:24.430Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000327782?aid=kb-online-bibliotheek&sid=24&dts=1798199383080&sig=3d478c215a07f79d2dc571c6d8657c97e48eb62588a01d5e317ab26470e76df3&width=320" alt="Omslag van 'El mejor papa del mundo'" title="Omslag van 'El mejor papa del mundo'">
-<p>Hoy promete ser un día emocionante para Osito, ya que papá se lo lleva por primera vez a atrapar peces. De camino al río, Osito quiere enseñarle todo lo que sabe hacer. Sabe buscar comida, escalar y trepar. Incluso se atreve a gruñirle muy fuerte a un puma enfadado. Al llegar al río, Osito ve a un pez que salta en el agua delante de él. Ni corto ni perezoso, se tira y En El mejor papá del mundo, papá oso enseña a su hijo todo lo que debe saber para ser tan grande y fuerte como él. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Arend van Dam</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Der liebste papa und ich]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327775/der-liebste-papa-und-ich-arend-van-dam</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789000327775/der-liebste-papa-und-ich-arend-van-dam"/>
-        <updated>2027-01-01T15:30:25.152Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789000327775?aid=kb-online-bibliotheek&sid=24&dts=1798817424550&sig=224eb847f3d562a692329565a8b207241472f03102722b3d6550f82c7c82551b&width=320" alt="Omslag van 'Der liebste papa und ich'" title="Omslag van 'Der liebste papa und ich'">
-<p>Es verspricht ein aufregender Tag zu werden: Papa und Kleiner Bär wollen zum ersten Mal gemeinsam Fische fangen. Kleiner Bär will Papa Bär auf dem Weg zum Fluss zeigen, was er schon alles kann. Er kann Futter suchen. Er kann klettern. Und er kann einen bösen Puma ganz laut anbrummen. Bei ihrer Ankunft am Fluss springt direkt vor ihrer Nase ein großer Fisch aus dem Wasser. Kleiner Bär streckt seine Tatzen aus und In Der liebste Papa und ich bringt Papa Bär seinem Sohn alles bei, was er wissen muss, um genauso groß und stark zu werden wie er selbst. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
-        <author>
-            <name>Arend van Dam</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[De tiidmasine]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545725/de-tiidmasine-h-g--wells</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545725/de-tiidmasine-h-g--wells"/>
-        <updated>2027-01-01T15:30:25.800Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089545725?aid=kb-online-bibliotheek&sid=24&dts=1798224939834&sig=b95cc2f50b03af24495127141852284faafec3672b8a086230a0349a71d78967&width=320" alt="Omslag van 'De tiidmasine'" title="Omslag van 'De tiidmasine'">
-<p>Een tijdreiziger komt duizenden jaren verder in de tijd terecht bij een opvallend primitief, vredelievend volk.</p>]]></content>
-        <author>
-            <name>H.G. Wells</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Brieven oan us mem]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545527/brieven-oan-us-mem-akky-van-der-veer</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545527/brieven-oan-us-mem-akky-van-der-veer"/>
-        <updated>2027-01-01T15:30:26.461Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089545527?aid=kb-online-bibliotheek&sid=24&dts=1798736202064&sig=c1c0a865199865a2c8ed078c918db93eba04e9998bdc0b4cf065bd6c4291622c&width=320" alt="Omslag van 'Brieven oan us mem'" title="Omslag van 'Brieven oan us mem'">
-<p>Verslag door de Friese schrijfster (1943-</p><p> ) in 72 brieven aan haar overleden moeder van een zoektocht op het gebied van zingeving en spiritualiteit.</p>]]></content>
+        <title type="html"><![CDATA[Swart op wyt]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544087/swart-op-wyt-akky-van-der-veer</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544087/swart-op-wyt-akky-van-der-veer"/>
+        <updated>2027-01-02T14:11:58.088Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544087?aid=kb-online-bibliotheek&sid=24&dts=1798899117351&sig=7a913a71cb711afc4ae62cf795268656f44198f7371876abc5cfa353543053d6&width=320" alt="Omslag van 'Swart op wyt'" title="Omslag van 'Swart op wyt'">
+<p>Femke (16, ik-figuur) schrijft in haar dagboek hoe het haar is gelukt iets over haar verdwenen vader te weten te komen. Vanaf ca. 14 jaar.</p>]]></content>
         <author>
             <name>Akky van der Veer</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De griene ierde]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545367/de-griene-ierde-frederick-manfred</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545367/de-griene-ierde-frederick-manfred"/>
-        <updated>2027-01-01T15:30:27.253Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089545367?aid=kb-online-bibliotheek&sid=24&dts=1798817426609&sig=6c49853e51b47dd1337dfff0552fb828a6153a66e19f7e17d842239c09e7bee9&width=320" alt="Omslag van 'De griene ierde'" title="Omslag van 'De griene ierde'">
-<p>Autobiografisch getinte kroniek van een streng-christelijke boerenfamilie in Minnesota.</p>]]></content>
+        <title type="html"><![CDATA[Foar de lins]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543684/foar-de-lins-paulus-akkerman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543684/foar-de-lins-paulus-akkerman"/>
+        <updated>2027-01-02T14:11:59.450Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543684?aid=kb-online-bibliotheek&sid=24&dts=1798899118642&sig=06e76c57aeb68076dc152b7d6b28a13eb926565df8044605d97dfe31e812c847&width=320" alt="Omslag van 'Foar de lins'" title="Omslag van 'Foar de lins'">
+<p>De ferhalen `Foar de lins fan Paulus Akkerman yn de `Sneon en Snein-bylage fan de Ljouwerter Krante ha fan 'e miet ôf oan - dat wie 9 oktober 1965 - in grut en tankber lêzerspublyk fûn. Net allinne de âlderein, dy't harsels faken werom fynt yn dizze ferhalen, is der sljocht nei, mar ek de jongerein, want Akkerman is in smoute forteller en in skerpe opmerker, ek fan de moderne tiid. Paulus Akkerman nimt yn syn ferhalen de minske foar de lins. Benammen de lytse man, de ferhûddûke minske, dy't tamtearre en gnjirde wurdt troch de maatskippij, dy't te lider slein wurdt troch libben en lot, dy't net mear past yn `it systeem, dy't der oer rekket. It binne boer en arbeider, winkelman en skipper dy't it paad romje moatte foar sanearing, ruilferkaveling, krotopromming, yndustrialisaasje en útwreidingsplannen. Hy tekent dy minske op 'e drompel fan de âlde nei de nije tiid mei in skerp each foar it detail, mei in tûk ear foar it praat fan `gewoane minsken en mei in mylde, faken wat mankelike humor. De skilder P.H. van Asperen út Ljouwert hat sfear en toan fan Akkerman syn ferhalen tige goed oanfield en treflik fêstlein yn syn tekeningen. Hy is sels 73 jier en kin dus de tastannen en figueren, dy't Akkerman beskriuwt, út 'e pinne. Syn `Evert winkelman op it omslach is wol symboalysk foar de minsken, dy't yn dit boekje foar de lins lâns komme. Mei dizze kar hopet de Ljouwerter Krante de tûzenen lêzers fan `Foar de lins in deugd te dwaan en tagelyk in lyts minsklik dokumint to jaan fan in Fryslân, dat sa hurd oan it feroarjen is. Paulus Akkerman (1908 - 1982) groeide op yn in ienfâldich, grifformeard middenstânsmiljeu en wie bakker yn Marrum en kassier fan in bank op Skiermûntseach. Hy wie in tige populêre folksskriuwer en publisearre san tweintich romans en hûnderten sketsen, kursyfkes en koarte ferhalen. Yn 1971 krige er de Gysbert Japicxpriis foar syn roman It roer út hannen en de beide bondels kursyfkes Foar de lins en Dat sadwaende. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
         <author>
-            <name>Frederick Manfred</name>
+            <name>Paulus Akkerman</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tussen Maas en Moezel]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789464244304/tussen-maas-en-moezel-j-h-j--andriessen</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789464244304/tussen-maas-en-moezel-j-h-j--andriessen"/>
-        <updated>2027-01-01T15:30:27.868Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789464244304?aid=kb-online-bibliotheek&sid=24&dts=1798338836030&sig=5a32f6bde9fb0c7947333e027925f6e48fec5c4bd7b83251bec5baf391f50e82&width=320" alt="Omslag van 'Tussen Maas en Moezel'" title="Omslag van 'Tussen Maas en Moezel'">
-<p>Duitse fotoreportage over oorlogsschade in en rond Elzas-Lotharingen tijdens het begin van de Eerste Wereldoorlog.</p>]]></content>
+        <title type="html"><![CDATA[It freark jabiks folk]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543714/it-freark-jabiks-folk-paulus-akkerman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543714/it-freark-jabiks-folk-paulus-akkerman"/>
+        <updated>2027-01-02T14:12:00.317Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543714?aid=kb-online-bibliotheek&sid=24&dts=1798899119572&sig=2787ac8fef62caeee000a926fbfb5479b0a8fb65052ddd8569a9f4a0d8d41f85&width=320" alt="Omslag van 'It freark jabiks folk'" title="Omslag van 'It freark jabiks folk'">
+<p>De levensloop van de kinderen van een schipper.</p>]]></content>
         <author>
-            <name>J.H.J. Andriessen</name>
+            <name>Paulus Akkerman</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De pest]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545039/de-pest-albert-camus</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089545039/de-pest-albert-camus"/>
-        <updated>2027-01-01T15:30:28.531Z</updated>
-        <summary type="html"><![CDATA[allegory fan in beset lan]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089545039?aid=kb-online-bibliotheek&sid=24&dts=1798331638582&sig=8b0bedabacb22cbf38d97a67a645390ab1b2393bb77fee6d9af9422029758234&width=320" alt="Omslag van 'De pest'" title="Omslag van 'De pest'">
-<p>Het uitbreken van een pestepidemie in een Noord-Afrikaanse stad met als gevolg het totale isolement stelt de bewoners voor fundamentele vragen over goed en kwaad.</p>]]></content>
+        <title type="html"><![CDATA[De oare helte]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544025/de-oare-helte-tineke-j--steenmeijer-wielenga</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544025/de-oare-helte-tineke-j--steenmeijer-wielenga"/>
+        <updated>2027-01-02T14:12:01.242Z</updated>
+        <summary type="html"><![CDATA[nynke fan Hichtum, de frou fan Piter Jelles]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544025?aid=kb-online-bibliotheek&sid=24&dts=1798244698340&sig=7c55d5bca70e5124219c7dacb10466096c2d7820817b7c0c6cca70fe12a84f31&width=320" alt="Omslag van 'De oare helte'" title="Omslag van 'De oare helte'">
+<p>Terugblik van Sjoukje Troelstra-Bokma de Boer (1860-1939) op haar leven, vooral op haar relatie met Pieter Jelles Troelstra, de revolutionaire politicus, met wie ze in 1888 trouwde en van wie ze in 1907 scheidde.</p>]]></content>
         <author>
-            <name>Albert Camus</name>
+            <name>Tineke J. Steenmeijer-Wielenga</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[De keet fan Annawald]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089546029/de-keet-fan-annawald-freddy-scheltema</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089546029/de-keet-fan-annawald-freddy-scheltema"/>
-        <updated>2027-01-01T15:30:29.129Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089546029?aid=kb-online-bibliotheek&sid=24&dts=1798735639018&sig=2aaa8000d858b7be55128c439599dd56fa8d571594224e83cb2a080b509a8a40&width=320" alt="Omslag van 'De keet fan Annawald'" title="Omslag van 'De keet fan Annawald'">
-<p>Omdat er voor een groepje jongeren in een klein Fries dorp weinig te beleven is, maken ze van een stavaracan een jeugdhonk. Vanaf ca. 15 jaar.</p>]]></content>
+        <title type="html"><![CDATA[De wylde boerinne]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543837/de-wylde-boerinne-t-e--holtrop</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543837/de-wylde-boerinne-t-e--holtrop"/>
+        <updated>2027-01-02T14:12:02.237Z</updated>
+        <summary type="html"><![CDATA[en oar wurk]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543837?aid=kb-online-bibliotheek&sid=24&dts=1798899121377&sig=84c45a1892e4a303cea82ffbb1e200ab02af798b94c1227accae210fc9682db1&width=320" alt="Omslag van 'De wylde boerinne'" title="Omslag van 'De wylde boerinne'">
+<p>Bloemlezing uit het werk van de Friese schrijver en dichter (1865-1925)</p>]]></content>
         <author>
-            <name>Freddy Scheltema</name>
+            <name>T.E. Holtrop</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Blomlezing ut e Spaanse poezij]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089546593/blomlezing-ut-e-spaanse-poezij--</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089546593/blomlezing-ut-e-spaanse-poezij--"/>
-        <updated>2027-01-01T15:30:29.866Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089546593?aid=kb-online-bibliotheek&sid=24&dts=1798817429248&sig=dffb7b3460510a8607ef22fb6c5e1dac04d2b7ce3c08cff5799b440bb8023a67&width=320" alt="Omslag van 'Blomlezing ut e Spaanse poezij'" title="Omslag van 'Blomlezing ut e Spaanse poezij'">
-<p>"Mar in hantsjefol oersettings besteane der yn it Frysk fan Spaanstalige poëzij. Dizze bondel foeget dêr gâns in tal fersen oan ta. Klaas Bruinsma lit de lêzer yn ús eigen memmetaal genietsje fan al it prachtige dat Spaanse dichters troch de ieuwen hinne skreaun hawwe, yn krêftige, linige fersrigels. De earste gedichten binne al út it iere begjin fan de sechstjinde ieu, en geande troch de tiid hinne einet de oersetter mei in noch libbene dichter út Nicaragua, dyt yn syn eigen lân sjoen wurdt as `de belangrykste dichter op dit stuit yn Latyns-Amerika. De treflike, wieldrige Spaanse gedichten binne in genot om te lêzen en de skientme fan de Fryske fertalingen foeget der in diminsje fan eigenens oan ta. Al mei al in oanwinst foar ús hieltyd waaksjende Fryske bibleteek. Klaas Bruinsma hat in grut tal Fryske oersettings op syn namme stean, û.o. út it Latyn, Gryks, Ingels, Dúts, Middelnederlâns."</p>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Shit my mar lek]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543653/shit-my-mar-lek-meindert-bylsma</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543653/shit-my-mar-lek-meindert-bylsma"/>
-        <updated>2027-01-01T15:30:30.619Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543653?aid=kb-online-bibliotheek&sid=24&dts=1798757654989&sig=c2d38a9703f98c97d4467ebc2398b30f16a8c6bc5c0d99dc1d3f41279fc300eb&width=320" alt="Omslag van 'Shit my mar lek'" title="Omslag van 'Shit my mar lek'">
-<p>Speelse variant op de detectiveroman, waarin drie moorden op Friese activisten worden onderzocht.</p>]]></content>
+        <title type="html"><![CDATA[Sa'n tuzen blauwe skriften]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544018/sa-n-tuzen-blauwe-skriften-doeke-sijens</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544018/sa-n-tuzen-blauwe-skriften-doeke-sijens"/>
+        <updated>2027-01-02T14:12:03.128Z</updated>
+        <summary type="html"><![CDATA[biografy fan Reinder Brolsma]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544018?aid=kb-online-bibliotheek&sid=24&dts=1798899122362&sig=c30803c6d05c88f1f3bd551b6d6be7edd9a01bcadb05de89201abf91bac59edf&width=320" alt="Omslag van 'Sa'n tuzen blauwe skriften'" title="Omslag van 'Sa'n tuzen blauwe skriften'">
+<p>"Yn dit boek wurdt it libben beskreaun fan Reinder Brolsma (1882-1953), ien fan de grutte Fryske skriuwers fan de tweintichste ieu. Ferneamd om syn wurk, bleau syn persoanlik libben oant no ta fierhinne ûnbekend. De biograaf hat tagong krigen ta famyljedokuminten en petearen hân mei Brolsma syn dochter, syn pakesizzers en oare famylje en kunde. Sa is in boek ûntstien dat in rykdom oan ynformaasje jout oer Brolsma syn libben en wurk. De skriuwer waard berne te Stiens en swalke as ferversfeint hiel Fryslân troch, ear't er ferversbaas waard, earst yn Lichtaard en letter yn Akkrum. Dêrnei slagge er yn Ljouwert oan wurk, wylst er syn liddige oeren wol sa'n tûzen blauwe skriften folskeau. Omtrint yn alle Fryske tydskriften wie wurk fan syn hân te finen. Net earder as yn 1936 koe er de kwaste dellizze en waard er sjoernalist. Benammen troch syn rubriken yn de Hepkema-kranten wie er de meastlêzen skriuwer fan syn tiid. Troch syn skriuwerskip moast er yn 'e oarloch kieze. Hy sleat him oan by de Fryske Rie en oanfurdige de Harmen-Sytstrapriis út hannen fan de besetters. Foar syn kar krige hy nei de oarloch in publikaasjeferbod fan oardel jier. By de lêzers en syn kollega's bleau syn wurk populêr sa't by de huldiging ta gelegenheid fan syn santichste jierdei yn 1952 dúdlik nei foaren kaam. Sa'n tûzen blauwe skriften is in moderne skriuwersbiografy dy't troch de treflike dosearring fan de ynformaasje noflik lêst. It is in `must' foar elkenien dy't niget hat oan 'e Fryske literatuer."</p>]]></content>
         <author>
-            <name>Meindert Bylsma</name>
+            <name>Doeke Sijens</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Godfried Danneels]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463100618/godfried-danneels-karim-schelkens</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463100618/godfried-danneels-karim-schelkens"/>
-        <updated>2027-01-01T15:30:31.360Z</updated>
-        <summary type="html"><![CDATA[biographie]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463100618?aid=kb-online-bibliotheek&sid=24&dts=1798817430762&sig=603cbe1fc1a00d773fc7cb746f3e385cdb41fc5d29451117734d4263cc88d401&width=320" alt="Omslag van 'Godfried Danneels'" title="Omslag van 'Godfried Danneels'">
-<p>Godfried Danneels (1933) a incarné, au fil des décennies écoulées, le visage de l'Église en Belgique. Le parcours de vie de cet homme affable et énigmatique se déroule de Kanegem à Rome et bien au-delà. En tant que professeur, prêtre et prélat, Godfried Danneels a vécu de très près les changements intervenus dans notre société. Il est moins connu pour son rôle de diplomate ecclésiastique de haut rang. Ses biographes Karim Schelkens et Jürgen Mettepenningen ont dépouillé un trésor de documentation, ont interrogé des dizaines de témoins dont le chemin a croisé celui du cardinal et ont obtenu l'accès exclusif à ses archives privées. Il en résulte une image surprenante et critique d'un observateur privilégié de l'histoire de la Belgique et de l'Église universelle. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De smearlappen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544155/de-smearlappen-anne-wadman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544155/de-smearlappen-anne-wadman"/>
+        <updated>2027-01-02T14:12:04.062Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544155?aid=kb-online-bibliotheek&sid=24&dts=1798899123274&sig=7a1638eb87c0dbdf0747a551895542fbbcd2cd5208b53952105d34156a304d37&width=320" alt="Omslag van 'De smearlappen'" title="Omslag van 'De smearlappen'">
+<p>Een jonge boerendochter wordt door haar omgeving misbruikt</p>]]></content>
         <author>
-            <name>Karim Schelkens</name>
-        </author>
-        <author>
-            <name>Jürgen Mettepenningen</name>
+            <name>Anne Wadman</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Allegearre snie]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089547712/allegearre-snie-meindert-bylsma</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089547712/allegearre-snie-meindert-bylsma"/>
-        <updated>2027-01-01T15:30:32.097Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089547712?aid=kb-online-bibliotheek&sid=24&dts=1798817431501&sig=d26faf1be0a6cebbf3b7168e888c5e1cc31fff87797aa03b76310671c2baa16d&width=320" alt="Omslag van 'Allegearre snie'" title="Omslag van 'Allegearre snie'">
-<p>De biljertklup 'Krijt op tijd' wachtet op Bareld. Ek al is dy mar ûnderhâldsmonteur op in plestikfabryk, dêr’t er gjin topynkommen hat, hy is altyd goed foar in rûntsje foar alle leden fan ’e klup. Bareld is meastal op ’e tiid, mar diskear is er frij let. As er syn partij spile hat en eefkes nei bûten is om in sigret te smoken, komt der in frommis mei read hier nei binnen en freget nei Bareld. Se stjoere har efter Bareld oan. Dy sil dus beskie jaan moatte as er werom komt. Mar hy komt net werom. It wurdt in plysjesaak. De resjersjeurs Liuwe Bekkema en Lukas Roosjen wurde op ’e saak set. Se kinne as de blommen en wurde op it buro dan ek 'de Blomkes' neamd. Der komt in hiel ferburgen libben oan it ljocht en, al filosofearjend, sa’t de gewoante is fan 'de Blomkes', komme se ta ferrassende ûntdekkingen. In fermaaklike misdiedroman. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De frou yn 'e flesse]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544100/de-frou-yn--e-flesse-anne-wadman</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544100/de-frou-yn--e-flesse-anne-wadman"/>
+        <updated>2027-01-02T14:12:04.733Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544100?aid=kb-online-bibliotheek&sid=24&dts=1798872555371&sig=cd35ab57684ced17c872c3344e7eaac81abe7f11de4f9406f29dee7c58cd779a&width=320" alt="Omslag van 'De frou yn 'e flesse'" title="Omslag van 'De frou yn 'e flesse'">
+<p>Een lerares van een middelbare school en een leerling vertellen over elkaar en hun wederzijdse kennissen.</p>]]></content>
         <author>
-            <name>Meindert Bylsma</name>
+            <name>Anne Wadman</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tao Te Ching]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548160/tao-te-ching-lao-tse</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548160/tao-te-ching-lao-tse"/>
-        <updated>2027-01-01T15:30:32.814Z</updated>
-        <summary type="html"><![CDATA[het boek van de weg en de deugd/It boek fan de wei en de deugd]]></summary>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089548160?aid=kb-online-bibliotheek&sid=24&dts=1798817432224&sig=aefa4843c2dc61d62edbfec04f7039863209c8f992ad346b9ff22f0bbd2a54ec&width=320" alt="Omslag van 'Tao Te Ching'" title="Omslag van 'Tao Te Ching'">
-<p>Een bundel van 81 korte teksten gebaseerd op de belangrijkste geschriften van het Taoïsme.</p>]]></content>
+        <title type="html"><![CDATA[De froulju fan de fetweider]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543868/de-froulju-fan-de-fetweider-douwe-hermans-kiestra</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543868/de-froulju-fan-de-fetweider-douwe-hermans-kiestra"/>
+        <updated>2027-01-02T14:12:05.533Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543868?aid=kb-online-bibliotheek&sid=24&dts=1798899124851&sig=08655df6d9dc0543cc5e4989af1194a327108125bb9c6e729f3f5146edeaa697&width=320" alt="Omslag van 'De froulju fan de fetweider'" title="Omslag van 'De froulju fan de fetweider'">
+<p>De dochters van een Friese boer komen heel verschillend terecht.</p>]]></content>
         <author>
-            <name>Lao tse</name>
+            <name>Douwe Hermans Kiestra</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[David Copperfield]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089547583/david-copperfield-charles-dickens</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089547583/david-copperfield-charles-dickens"/>
-        <updated>2027-01-01T15:30:33.440Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089547583?aid=kb-online-bibliotheek&sid=24&dts=1798508643782&sig=d0cd145a1bb1b64dc60a273c42f04208ba4a568b12cd1eb6fa16020b2490ee8d&width=320" alt="Omslag van 'David Copperfield'" title="Omslag van 'David Copperfield'">
-<p>DAVID COPPERFIELD (1850) is mij fan al myn boeken it dierberst, skreau Charles Dickens sels (1812-1870). Dat hat grif te krijen mei syn eigen bernetiid, doe’t er him, krekt as syn haadpersoan David, as lyts jonkje ferret fielde troch de folwoeksenen, dy’t him beskermje moasten, mar dat net dienen. David Copperfield is in typys boek út dy tiid, mei in bûnte samling persoanen. De strange ûngefoelige styfheit Murdstone, mar ek David syn ienfâldige bernefaam Peggotty, dy’t him har hiele libben trou bliuwt. De rike, flotte en yn it earste oankommen sympatike Steerforth, dy’t David as jongste learling op de kostskoalle ûnder syn hoede nimt, mar dy’t (wat David pas folle letter sjocht) folslein egosintrys is en oare minsken brûkt en misbrûkt. De eksintrike âldmuoike, juffer Betsey Trotwood, dy’t David letter ûnder har hoede nimt, sa’t sij ek ‘menear Dick’ ûnder har hoede nommen hat, en dêrmei rêdt fan opsluting yn it kranksinnigegesticht. Ien fan de grutste smychten fan de 19e ieu, de altyd ‘nederige’ Uriah Heep, dy fluenske fraudeur en oplichter. De meast útwrydske persoan is de deftich pratende healwize, mar toch sympatike Wilkins Micawber (baseard op Dickens syn eigen heit), de erflik yn skulden sittende, blykber foar neat dogende heit fan fjouwer bern, dy’t djip yn ’e lytse loege sittend altyd binnen de minút ien fan de meast optimistise minsken op ierde wurde kin – en oarsom. En dan de ‘lytse Em’ly’, ferlieden troch Steerforth, dy’t as ‘fallen frou’ de ferskoveling fan de mienskip wurdt, mar troch dy oare styfheit, de broer fan Peggotty, noait opjûn wurdt. En dy earme Dora, earste frou fan David, sa kreas, sa leaf, sa nayf en sa wrâldfrjemd. En fansels David Copperfield, as tsienjierrich jonkje de hurde wrâld ynskopt, dy’t út syn geastdeadzjend wurk fuortrint en te foet fan Londen nei Dover reizget, nei syn âldmuoike, om har beskerming te freegjen, mar dy’t ek in oare lange reis ôflizze moat om lang om let ta selskennis te kommen, om einliks te beseffen watfoar frou werklik al dy tiid echt fan him holden hat: de rêstige, serene en harsels weisiferjende Agnes. Dit bekendste boek fan de 19e ieu giet oer ferrie fan fertrouwen, it ûnthâlden fan leafde, it misbrûken fan macht oer swakkeren. Mar ek oer in sterkere macht, de macht fan suverens fan motiven en betingstloaze tawijing, tagedienens en leafde, sa’t wij dy sjogge yn de ûnferjitlike bernefaam Clara Peggotty, de âldmuoike Betsey Trotwood, de styfheit fan Em’ly, en David syn skoalkammeraat Tommy Traddles. En, yn de wurden fan Dickens sels: hoe kinne wij leare fan de earste ferkearde ynjouwingen fan ús ûnbelearde hart? In ûnferjitlik boek. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De Kaartlizzer]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544070/de-kaartlizzer-hjerre-gjerrits-van-der-veen</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544070/de-kaartlizzer-hjerre-gjerrits-van-der-veen"/>
+        <updated>2027-01-02T14:12:06.213Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544070?aid=kb-online-bibliotheek&sid=24&dts=1798873123128&sig=4c6345cd2ba23946edc5cf3b4bc3b676da91b25ff8e53d97b1c0b2f866b4e3d8&width=320" alt="Omslag van 'De Kaartlizzer'" title="Omslag van 'De Kaartlizzer'">
+<p>"De Kaartlizzer (1856) fertelt in skiednis fan begearte en bedroch dy't him ôfspilet yn in broeiske sfear fan rabberij, byleauwe en erotyk. It is it ferhaal fan in groeiende spjalt tusken man en wiif. Hy in bolderbast dy't it leauwe ôfsward hat, sy fynynlein, from foar de hân, bang en byleauwich. In kaartlizzer hat har foarsein dat har man stjerre en sy boerinne wurde sil, en dan begjint se út te sjen nei de dea fan har man. Troch it tapassen fan flashbacks en toanieldialogen en troch it efterhâlden fan ynformaasje liket it ferhaal ynearsten in puzzel dy't de lezer oplosse moat. Oan 'e ein falle de stikken teplak yn in flymskerp portret."</p>]]></content>
         <author>
-            <name>Charles Dickens</name>
+            <name>Hjerre Gjerrits van der Veen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tichtby]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089547736/tichtby-jan-schokker</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089547736/tichtby-jan-schokker"/>
-        <updated>2027-01-01T15:30:34.124Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089547736?aid=kb-online-bibliotheek&sid=24&dts=1798817433556&sig=f2a33588964d8523cb2b841799a79a01d2c08cfe5796bce2b764c7958f9eceaf&width=320" alt="Omslag van 'Tichtby'" title="Omslag van 'Tichtby'">
-<p>De kop fluitet en kreaket him. Freegjen is in belangryk part fan syn wurk, mar hy hat ynienen gjin fragen mear. Hy pakt Ryk by de skouders en se ferwart har no net. Trochelkoar skodzje wol er har, mar docht it net. Ynstee dêrfan lûkt er har tsjin him oan. Soks docht er oars net. It is begrutsjen, miskien wanhoop, in meilibjen, in ynlibjen. ‘Moatst my helpe Ale,’ seit se mei in smoard lûd. ‘Wêr is lytse Lutzen?’ Plysjeman Ale Alema rekket diskear djip betize yn de leafde en yn de misdied. Syn hûs wurdt wer opboud nei in ferwoastgjende brân, mar der is mei in steger knoeid, wêrtroch’t dy ynstoart. En letter krijt Ale in foto tastjoerd, fan Nanke, syn freondinne, dy’t leit te sliepen. Kin hiel tichtby komme! stiet op it briefke dat der by sit. Letter krijt er noch ien, fan syn kollega Wytske, ek sliepend, mei itselde drigemint. Ek wurdt syn bankrekken leechhelle, troch Tichtby bv. Wa hat it op him foarsjoen? Op advys fan de ofsier fan justysje dûke Nanke en Ale in skoftsje ûnder en geane nei Bergen yn Noarwegen. Kinne se tagelyk wat mear útsykje oer de ferdwining fan Lutzen Terberg, de man fan Nanke, dy’t yn Bergen foar ’t lêst sjoen is, jierren ferlyn. Mar is Nanke wol wa’t se seit dat se is? Se docht hiel frjemd. En dan komt Ale pas echt yn gefaar. Yntusken is Wytske dwaande mei de moard op in 75-jierrige soere resinsint yn in hûs fol boeken. En dat hat ek wer mei har Bontebokker kollega te krijen. In spannend en ferrassend Alema-mystearje. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Komme dy kepers? / Boef fan Rys]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543899/komme-dy-kepers----boef-fan-rys-r-r--van-der-leest</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543899/komme-dy-kepers----boef-fan-rys-r-r--van-der-leest"/>
+        <updated>2027-01-02T14:12:07.069Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543899?aid=kb-online-bibliotheek&sid=24&dts=1798899126329&sig=42d98d8db6f0e1359bca02a99f8fc918a553aa70ec6273c4e33712d982b9b95e&width=320" alt="Omslag van 'Komme dy kepers? / Boef fan Rys'" title="Omslag van 'Komme dy kepers? / Boef fan Rys'">
+<p>"Mei Komme dy kepers? (1969) en Boef fan Rys (1972) foege Van der Leest in nij sjenre ta oan de Fryske literatuer. Yn de boartlike detektiveferhalen oer Nier Hinnebruier en Dynte Planteit lit er syn personaazjes gâns wylde avontoeren belibje. Hja ferkeare derby yn lúkse fermiddens sa't dy net earder beskreaun wiene yn it Frysk. Boppedat moetsje hja de meast nuveraardige typen dy't - lykas hjasels - gauris mear wei hawwe fan stripfigueren as fan minsken."</p>]]></content>
         <author>
-            <name>Jan Schokker</name>
+            <name>R.R. van der Leest</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mi Biblia tiene un hilo rojo]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789462788930/mi-biblia-tiene-un-hilo-rojo-peter-van-olst</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789462788930/mi-biblia-tiene-un-hilo-rojo-peter-van-olst"/>
-        <updated>2027-01-01T15:30:34.770Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789462788930?aid=kb-online-bibliotheek&sid=24&dts=1798790997391&sig=c92fcce7639d86d670449f08bfedaf33f94d6071d56ba86ffef340ece2fefa91&width=320" alt="Omslag van 'Mi Biblia tiene un hilo rojo'" title="Omslag van 'Mi Biblia tiene un hilo rojo'">
-<p>Con tu Biblia tienes puro oro en las manos. Es el oro de la revelación de Dios a los hombres, también a ti. Lamentablemente muchas veces no nos damos cuenta de esto. Ya la cerramos demasiado rápido – si es que la abrimos aún. El oro no se reconoce, no es valorado como tal. Este libro quiere ayudarte a estudiar los 66 libros de la Biblia y a descubrir su hilo rojo. El hilo rojo de Jesucristo. Para él se prepara lugar en el Antiguo Testamento; en el Nuevo Testamento te es presentado directamente. Fue prometido y vino. Él es el gran Contenido del libro de Dios. Peter van Olst estudió ciencias políticas y teología. Ocho años trabajó como periodista para un periódico cristiano en Holanda. Desde el 2005 es evangelista de la Misión Holandesa Maranatha en el Ecuador. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Swart mar leaflik]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543745/swart-mar-leaflik-watse-cuperus</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543745/swart-mar-leaflik-watse-cuperus"/>
+        <updated>2027-01-02T14:12:07.928Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543745?aid=kb-online-bibliotheek&sid=24&dts=1798822554083&sig=848367ba571f8a20a4a379b1cc09f51823824063b5c3d93c6dd1bbdaf1df736d&width=320" alt="Omslag van 'Swart mar leaflik'" title="Omslag van 'Swart mar leaflik'">
+<p>Een eigenzinnige jonge vrouw probeert in het calvinistische en arme noorden van Friesland aan het eind van de 19e eeuw een bestaan op te bouwen.</p>]]></content>
         <author>
-            <name>Peter van Olst</name>
+            <name>Watse Cuperus</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kabel en Tou]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548986/kabel-en-tou-jan-schokker</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548986/kabel-en-tou-jan-schokker"/>
-        <updated>2027-01-01T15:30:35.567Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089548986?aid=kb-online-bibliotheek&sid=24&dts=1798817434912&sig=6df7dc2c6620a1a01db79d9029f665a5a53e7c6ced83f813161942592f7c6a25&width=320" alt="Omslag van 'Kabel en Tou'" title="Omslag van 'Kabel en Tou'">
-<p>Fiifentweintich jier lyn hat Abe it toufabryk, syn âlden en freonen achter him litten nei't syn twillingbroer Jelle syn freondinne ferovere hat en mei har troud is. Hy is fan hûs weirûn en yn Noarwegen telâne kaam. Yn in opstiging giet er, tegearre mei syn dochter, werom nei Fryslân en as earste nei it famyljebedriuw. Hy liket sa bot op syn broer, dat se meiïnoar ferwiksele wurde. Jelle is no direkteur fan it fabryk en liket fiergeande plannen mei it bedriuw te hawwen. Dat jout in protte ûnrêst ûnder it personiel. En giet it thús wol allegear sa't it moat? Abe fernimt dat Doet him noch net fergetten is. Hy komt foar nuvere ferrassingen te stean. En hy is net de iennichste dy't noch wat mei it ferline te ferrekkenjen hat. Jan Schokker hat in rige fan fiif flotte en fermaaklike misdiedromans skreaun. Dit boek is it earste yn in nij sjenre, yn deselde humoristyske styl. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Ut 'e underste lagen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543790/ut--e-underste-lagen-s-k--feitsma</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543790/ut--e-underste-lagen-s-k--feitsma"/>
+        <updated>2027-01-02T14:12:08.738Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543790?aid=kb-online-bibliotheek&sid=24&dts=1798281677235&sig=67cbd9fd114d1b463ce6f41116bfed502aa5dbc5db70b7f3a399d9e06745c1ac&width=320" alt="Omslag van 'Ut 'e underste lagen'" title="Omslag van 'Ut 'e underste lagen'">
+<p>"Feitsma hie al aardich wat ferhalen en ferskes vn de folksaardige trant publyk makke, doe't er ûnder de tsjoen rekke fan it Naturalisme, in streaming dy't yn Frankrvk ûntstien wie en syn wei fûn hie nei Dútslân en Nederlân. It Naturalisme wol de wrâld mei `wittenskiplike' krektens útbyldzje: giin sedeprekerij, mar wierheid. Likemin as oare naturalistyske skriuwers bekroadet Feitsma him om de grinzen fan fatsoen en earberheid dy't earder vn 'e literatuer yn acht nommen waarden. De skriuwer mei neat ferhimmelje en fermoaikje, ek net as de earklikheid dy't er beskriuwt ôfstjittend is. Sa ûntstie in rige fan seis ferhalen oer lju `út 'e ûnderste lagen', minsken dy't fan earmoede de kruk fan 'e doar net fine kinne en dy't it mei de seden net altiten like nau nimme."</p>]]></content>
         <author>
-            <name>Jan Schokker</name>
+            <name>S.K. Feitsma</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[In reis nei de moanne]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548405/in-reis-nei-de-moanne-jules-verne</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548405/in-reis-nei-de-moanne-jules-verne"/>
-        <updated>2027-01-01T15:30:36.184Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089548405?aid=kb-online-bibliotheek&sid=24&dts=1798801174619&sig=72c206872f580801547fe35e081f8d042a91119d2d43e65282fcae90750950e8&width=320" alt="Omslag van 'In reis nei de moanne'" title="Omslag van 'In reis nei de moanne'">
-<p>In de jaren zestig van de 19e eeuw ondernemen drie mannen een gewaagde ontdekkingsreis per kogel.</p>]]></content>
+        <title type="html"><![CDATA[De boumaster fan de aldehou]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544032/de-boumaster-fan-de-aldehou-d-a--tamminga</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089544032/de-boumaster-fan-de-aldehou-d-a--tamminga"/>
+        <updated>2027-01-02T14:12:09.590Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089544032?aid=kb-online-bibliotheek&sid=24&dts=1798899128881&sig=dbe54e8e76ecb11b21ce77fae3fc16316d0f25d03f84d371ad4966ebddf3411b&width=320" alt="Omslag van 'De boumaster fan de aldehou'" title="Omslag van 'De boumaster fan de aldehou'">
+<p>Rond de bouw van de Oldehove in Leeuwarden, in 1529 begonnen, spelen zich velerlei verwikkelingen af.</p>]]></content>
         <author>
-            <name>Jules Verne</name>
+            <name>D.A. Tamminga</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Frisum Trilogy]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548801/frisum-trilogy-hilda-talsma</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089548801/frisum-trilogy-hilda-talsma"/>
-        <updated>2027-01-01T15:30:36.999Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089548801?aid=kb-online-bibliotheek&sid=24&dts=1798817436307&sig=7ec353b442cfcde4aecd5eed7628a72c5f8639add015784afcdf2066ca6a356e&width=320" alt="Omslag van 'Frisum Trilogy'" title="Omslag van 'Frisum Trilogy'">
-<p>Yn dizze trilogy binne de trije boeken fan Hilda Talsma oer it doarp Frisum bondele. It earste diel, De twadde hûd, begjint mei it ferhaal fan Elske, dy't tinkt dat in lytse poppe har libben kompleet meitsje sil. Dat kin lykwols net mei har man Sjoerd, want dy is ûnfruchtber. En dan stiet dy bekende âlde karavan op it merketerrein, mei har jeugdleafde Ronny. Yn it twadde diel, Flammen, is Elske dwaande mei de tariedings foar har houlik. Yn in opstiging freget se Betty om har tsjûge te wêzen. Dêr spuit har famylje raar guod fan, fanwege Betty har reputaasje yn it doarp. It wurdt yn mear as ien opsicht in ûnferjitlike dei. Yn it tredde diel, It geloksbern, stiet Betty sintraal. As Betty nei in lang ferbliuw yn it sikehûs wer thúskomt, wol se earst neat fan har freon Evert en dochter Ymkje witte. Elske besiket har wat op te fleurjen en ek har oare freonen dogge der alles oan om har te helpen. Betty begjint pas echt op te libjen as se tegearre mei har âlde leafde Hindrik in konsert fan De Hûnekop organisearret. Dit boek is geskikt foar in breed publyk: meinimmend, humoristysk en mei in oansprekkende styl. Hilda Talsma nimt de lêzer mei fleur en faasje mei yn it libben fan de ynwenners fan it moaie doarpke Frisum. In doarp lykas safolle oare doarpen yn Fryslân. De minsken hâlde wol fan in fersetsje, en as it dan feest is wolle de oars sa deeglike maskers noch wolris weifalle en wurdt der hjir en dêr flink bûten de stringen stapt. Dat leveret bytiden hilaryske sitewaasjes op, mar ek pynlike mominten, dy't foar elk werkenber binne. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Simmer]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543820/simmer-nyckle-j--haisma</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543820/simmer-nyckle-j--haisma"/>
+        <updated>2027-01-02T14:12:10.532Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543820?aid=kb-online-bibliotheek&sid=24&dts=1798899129718&sig=1badd593f21a51a63004f29dbbe8353de43fef9de8c7fa99f42bcfdbdc445e15&width=320" alt="Omslag van 'Simmer'" title="Omslag van 'Simmer'">
+<p>Als een man na een kwart eeuw uit het buitenland terugkeert naar zijn geboorteplaats op het Friese platteland, beleeft hij een intense zomer.</p>]]></content>
         <author>
-            <name>Hilda Talsma</name>
+            <name>Nyckle J. Haisma</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Einum]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463650113/einum-froon-akker</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463650113/einum-froon-akker"/>
-        <updated>2027-01-01T15:30:37.681Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463650113?aid=kb-online-bibliotheek&sid=24&dts=1798210657658&sig=021065b1bcedd72963a1a814942b0bd48563e655856792fefcee296599dfe60b&width=320" alt="Omslag van 'Einum'" title="Omslag van 'Einum'">
-<p>Het wel en wee van 18 Einumer dorpelingen.</p>]]></content>
+        <title type="html"><![CDATA[Skiednis fan de Fryske biweging]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543981/skiednis-fan-de-fryske-biweging-sjoerd-van-der-schaaf</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543981/skiednis-fan-de-fryske-biweging-sjoerd-van-der-schaaf"/>
+        <updated>2027-01-02T14:12:11.307Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543981?aid=kb-online-bibliotheek&sid=24&dts=1798869154332&sig=e4790d67325dd6c39071f12e879377b4b582255e5171b843cdf6c109694d16aa&width=320" alt="Omslag van 'Skiednis fan de Fryske biweging'" title="Omslag van 'Skiednis fan de Fryske biweging'">
+<p>Geschiedenis van de Friese beweging.</p>]]></content>
         <author>
-            <name>Froon Akker</name>
+            <name>Sjoerd van der Schaaf</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[It geheim fan Lord Jim]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089549808/it-geheim-fan-lord-jim-joseph-conrad</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089549808/it-geheim-fan-lord-jim-joseph-conrad"/>
-        <updated>2027-01-01T15:30:38.408Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089549808?aid=kb-online-bibliotheek&sid=24&dts=1798817437806&sig=80e1d457e4c6e4e95f693f4ed82f3a9d9e9dc15d9394fcee6e99f181ce115ebc&width=320" alt="Omslag van 'It geheim fan Lord Jim'" title="Omslag van 'It geheim fan Lord Jim'">
-<p>LORD JIM (1900) Stel, jo binne (noch mar sa'n 23-24 jier âld) earste stjurman oan board fan in rustich âld stoomboat op de Indise Oseaan op wei nei Mekka, mei 800 pelgrims oan board. Underweis stjit dat skip midden yn de nacht lek troch in oanfaring mei in ûnder wetter driuwend heal-sonken wrak en der ûntstiet in gat oan de foarkant. It foarste kompartimint rint fol wetter en it wettertichte skud, ek al ien en al rust, bûcht gefaarlik troch. De bemanning beseft dat it skip elk momint sinke kin, dat der yn de rêdingssloepen mar plak is foar sa'n 300 minsken, en dat der toch al gjin tiid wêze sil om dy krapoan 300 minsken yn de sloepen te krijen. Se binne ek bang dat der dan ferskriklike fjuchtpartijen ûntstean sille. Fjouwer fan de fiif blanke bemanningsleden wolle stikem yn ien fan de sloepen útnaaie sûnder de pelgrims wekker te meitsjen. De fyfde, Jim, wol earst net, want dat is tsjin alle regels fan de skipfeart en wat de beskaafde wrâld fan in bemanning ferwachtet. Mar as de sloep mei de oaren al nêst it skip leit, en der ek noch in swiere tropise buoi driget, springt er toch. Suver sûnder it sels te wollen of te beseffen. Dy sprong bepaalt it fierdere ferrin fan syn libben. Want letter docht bliken dat dat skip, de Patna, wûnder boppe wûnder net sonken is, mar troch in Frânse kanûnearboat fûn en achterstefoaren nei Aden sleept is. Jim is de iennige dy't yn it besef fan syn fout de rjuchtsaak bijwenje wol. Hij ferliest úteinlik net inkeld syn stjurmansdiploma, mar folle slimmer noch: syn eargefoel. Hij hat fersomme te dwaan wat de mienskip fan him ferwachte. It boek It geheim fan Lord Jim is de spannende en skerpsinnige analyze fan hoe't Jim besiket om te gean mei dat foar him ferskriklike ferlies fan syn eargefoel. En hoe't er letter, as er fynt dat er de ferwachting fan de mienskip wér beskamme hat, der net foar weromskrillet om de uterste konsekwinsje te akseptearen. Lord Jim is yn 1965 ferfilme troch Richard Brooks, mei yn de haadrol Peter O'Toole. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[De bijekening]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543974/de-bijekening-sjoerd-van-der-schaaf</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543974/de-bijekening-sjoerd-van-der-schaaf"/>
+        <updated>2027-01-02T14:12:12.340Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543974?aid=kb-online-bibliotheek&sid=24&dts=1798899131439&sig=cea637a0f5f81d09fe789a1dc273a16a9a0766e1f54ff3c45d9cb293b43579f1&width=320" alt="Omslag van 'De bijekening'" title="Omslag van 'De bijekening'">
+<p>Een zonderling is uitvinder van een aan bijen onttrokken levenselixer, dat een eind kan maken aan alle ziekte, ongeluk en oorlog.</p>]]></content>
         <author>
-            <name>Joseph Conrad</name>
+            <name>Sjoerd van der Schaaf</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Libben en dea neffens Jelke Bos]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089549952/libben-en-dea-neffens-jelke-bos-tr--riemersma</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089549952/libben-en-dea-neffens-jelke-bos-tr--riemersma"/>
-        <updated>2027-01-01T15:30:39.115Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089549952?aid=kb-online-bibliotheek&sid=24&dts=1798817438530&sig=21baabd5fd9505ca1ab3210217a54d1f3e97c01176b44525c9b35b12ac2de6a8&width=320" alt="Omslag van 'Libben en dea neffens Jelke Bos'" title="Omslag van 'Libben en dea neffens Jelke Bos'">
-<p>Labrador Jelke Bos is oan it skriuwen rekke troch in hast-dea-ûnderfining: hy woe de bal dy't syn baas yn de sleat keild hie ophelje - en doe barde it. Hy koe ynienen neat mear en fielde himsels út it libben weiglydzjen. En dat wie eins net iens sa slim. Dat syn baas yn de sleat stapte en him derút helle, koe Jelke wol begripe. Mar efternei hie er leaver hân dat er doe op dat stuit yn alle frede stoarn wie. En dêr prakkesearret er no oer en skriuwt it op. Tagelyk jout er kommentaar op it libben fan de minsken yn it algemien en dat fan syn baas Omkoal yn it bysûnder. Jelke rekkenet derop dat it manuskript mei syn tinzen oer it libben en oer de dea wol troch Omkoal fûn wurde sil. 'Ik skink him it kopijrjocht, dan kin er ek nochris in buossint oan my fertsjinje.' 'Fansels kinne wy hûnen wol prate, alle hûnen kinne prate al fan âlde tiden ôf oant hjoeddedei ta. Mar wy dogge it net. Wy sille wol gek wêze. As minsken yn 'e rekken krije dat wy prate kinne, dan is dat foar har in bewiis dat wy yntelligint binne en dan skêkelje se ús helendal yn it arbeidsproses yn.' 'Mar no't ik sels dwaande bin myn libben oer te eidzjen, haw ik spitigernôch gjin oare termen om myn fielingen mei te beneamen as de minsklike. Wy hûnen prate noait oer soks. En ik wit net oars of ik moat in wat grynderige toan oanslaan. No, dat liket my op fleanen, ik wol nofteren prate oer it libben en de dea en dat dwaan yn gewoane wurden.' </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Cap Sud]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543882/cap-sud-r-r-r--van-der-leest</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543882/cap-sud-r-r-r--van-der-leest"/>
+        <updated>2027-01-02T14:12:13.199Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543882?aid=kb-online-bibliotheek&sid=24&dts=1798899132457&sig=0667b89c34f7be278959bbc8c3872fc581ff9a289bea8f09bbc0ffb59eebde41&width=320" alt="Omslag van 'Cap Sud'" title="Omslag van 'Cap Sud'">
+<p>Gerl gaat met zijn aanstaande zwager Ruerd in Frankrijk op zoek naar zijn vriend Diderik. In een visioen heeft Gerl gezien dat er iets ergs met zijn vriend lijkt te gebeuren. Gerl wil hem waarschuwen. Vanaf ca. 14 jaar.</p>]]></content>
         <author>
-            <name>Tr. Riemersma</name>
+            <name>R.R.R. van der Leest</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nachtflecht]]></title>
-        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789463650014/nachtflecht-antoine-de-saint-exup%C3%A9ry</id>
-        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789463650014/nachtflecht-antoine-de-saint-exup%C3%A9ry"/>
-        <updated>2027-01-01T15:30:39.857Z</updated>
-        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789463650014?aid=kb-online-bibliotheek&sid=24&dts=1798817439236&sig=760ada206a7e9bf98e637c62da731e94bd0caf6a0b63961166806db3e6c0daff&width=320" alt="Omslag van 'Nachtflecht'" title="Omslag van 'Nachtflecht'">
-<p>'Alles wat Saint-Exupéry fertelt docht er mei kennis fan saken. Dat er persoanlik hieltyd mar weroan yn nuodlike situaasjes in oplossing sykje moat, jout syn boek in autentike en ûnneifolgbere bekoaring. Dit ferhaal bewûnderje ik om syn literêre wearde en om't it in weardefol dokumint is. Dy beide kwaliteiten dy't op sa'n ûnferwachte wize gearfoege binne, jouwe oan Nachtflecht syn bûtengewoane betsjutting.' André Gide Vol de nuit is de ferneamdste roman fan De St. Exupéry en waard yn 1941 bekroand mei de Prix Femina. It boek giet oer de striid fan in piloat dy't út it neat yn in orkaan terjochte komt en de psychologyske spanningen by de direkteur fan de luchtfeartmaatskippij dy't him de nacht ynstjoerd hat. Syt Bakker-Palma sette it oer út it Frânsk yn hjoeddeisk Frysk. </p><p><small>Bron: Flaptekst, uitgeversinformatie</small></p>]]></content>
+        <title type="html"><![CDATA[Koarte skiednis fan de Fryske skriftekennisse]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543936/koarte-skiednis-fan-de-fryske-skriftekennisse-jan-tjittes-piebenga</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543936/koarte-skiednis-fan-de-fryske-skriftekennisse-jan-tjittes-piebenga"/>
+        <updated>2027-01-02T14:12:13.994Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543936?aid=kb-online-bibliotheek&sid=24&dts=1798871053386&sig=5b598f5bc398ab69a790eafc1c7470668da1bfd400511870374122fc70d220c1&width=320" alt="Omslag van 'Koarte skiednis fan de Fryske skriftekennisse'" title="Omslag van 'Koarte skiednis fan de Fryske skriftekennisse'">
+<p>Geschiedenis van de Friestalige literatuur tot 1955.</p>]]></content>
         <author>
-            <name>Antoine de Saint-Exupéry</name>
+            <name>Jan Tjittes Piebenga</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sunder garansje]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543721/sunder-garansje-froukje-annema</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543721/sunder-garansje-froukje-annema"/>
+        <updated>2027-01-02T14:12:14.777Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543721?aid=kb-online-bibliotheek&sid=24&dts=1798483801764&sig=891fa4bf7a15b6ac885906b4395a851db003d88c7de5267ef36abf48824cbaaa&width=320" alt="Omslag van 'Sunder garansje'" title="Omslag van 'Sunder garansje'">
+<p>Als bij een vrouw borstkanker geconstateerd wordt, gaat zij een moeilijke periode tegemoet.</p>]]></content>
+        <author>
+            <name>Froukje Annema</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[In fatsoenlik famke]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543776/in-fatsoenlik-famke-ypk-fan-der-fear</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543776/in-fatsoenlik-famke-ypk-fan-der-fear"/>
+        <updated>2027-01-02T14:12:15.571Z</updated>
+        <summary type="html"><![CDATA[autobiografi]]></summary>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543776?aid=kb-online-bibliotheek&sid=24&dts=1798244633178&sig=7a52a472f66d5226b99d940937b72252bc0e2ec1b41203eb21bb4cb89798bb2f&width=320" alt="Omslag van 'In fatsoenlik famke'" title="Omslag van 'In fatsoenlik famke'">
+<p>Autobiografisch relaas van de Friese schrijfster (1908-1983) over haar eerste twintig levensjaren.</p>]]></content>
+        <author>
+            <name>Ypk fan der Fear</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Eilan fan de silligen]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543769/eilan-fan-de-silligen-ypk-fan-der-fear</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543769/eilan-fan-de-silligen-ypk-fan-der-fear"/>
+        <updated>2027-01-02T14:12:16.411Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543769?aid=kb-online-bibliotheek&sid=24&dts=1798899135702&sig=75925e637c764d77f9decb034b6eeca251b5cf6772a6d23bc12595b7a1b6f58c&width=320" alt="Omslag van 'Eilan fan de silligen'" title="Omslag van 'Eilan fan de silligen'">
+<p>Het levensverhaal van de 17e eeuwse godsdienstige leidster Antoinnette Bourignon.</p>]]></content>
+        <author>
+            <name>Ypk fan der Fear</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Minskrotten - rotminsken]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543950/minskrotten---rotminsken-trinus-riemersma</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543950/minskrotten---rotminsken-trinus-riemersma"/>
+        <updated>2027-01-02T14:12:17.273Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543950?aid=kb-online-bibliotheek&sid=24&dts=1798244641290&sig=77652cff46a07fd4debbb534561543192cfad0aa7ead59c518f89155427db2f2&width=320" alt="Omslag van 'Minskrotten - rotminsken'" title="Omslag van 'Minskrotten - rotminsken'">
+<p>"Minskrotten-Rotminsken is it meast aparte en fernijende boek dat Riemersma oan de Fryske literatuer bydroegen hat. Hy hat syn nocht fan de roman, hy wol net langer de slaaf fan it ferhaal weze en dêrom siket er it yn spontane ynfallen en oprispingen. Mar de rotten meitsje har baas en soargje derfoar dat der dochs in ferhaal yn it boek komt."</p>]]></content>
+        <author>
+            <name>Trinus Riemersma</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[De reade bwarre]]></title>
+        <id>https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543967/de-reade-bwarre-trinus-riemersma</id>
+        <link href="https://www.onlinebibliotheek.nl/catalogus/isbn/9789089543967/de-reade-bwarre-trinus-riemersma"/>
+        <updated>2027-01-02T14:12:18.085Z</updated>
+        <content type="html"><![CDATA[<img src="https://leibniz.zbkb.nl/assets/id/ISBN%3A9789089543967?aid=kb-online-bibliotheek&sid=24&dts=1798899137395&sig=6ab1576e6346fae8da265cefb5bf95224dc7fefcc20ff216aa9be82397503ab4&width=320" alt="Omslag van 'De reade bwarre'" title="Omslag van 'De reade bwarre'">
+<p>Experimenteel relaas van de ontwikkelingsgang van een jongen in een klein Fries dorp.</p>]]></content>
+        <author>
+            <name>Trinus Riemersma</name>
         </author>
     </entry>
 </feed>
